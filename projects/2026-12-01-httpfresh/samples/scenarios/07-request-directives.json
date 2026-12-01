@@ -1,0 +1,22 @@
+{
+  "name": "client request directives and conditional requests",
+  "steps": [
+    {"request": {"url": "http://api.test/report"},
+     "origin": {"status": 200, "headers": {"Cache-Control": "max-age=100", "ETag": "W/\"r1\""}, "body": "report"}},
+    {"advance": 40},
+    {"request": {"url": "http://api.test/report", "headers": {"Cache-Control": "max-age=30"}}, "note": "client wants something at most 30s old",
+     "origin": {"status": 304, "headers": {"ETag": "W/\"r1\""}}},
+    {"advance": 50},
+    {"request": {"url": "http://api.test/report", "headers": {"Cache-Control": "min-fresh=60"}}, "note": "only 50s of freshness left, client needs 60",
+     "origin": {"status": 304, "headers": {"ETag": "W/\"r1\""}}},
+    {"request": {"url": "http://api.test/report", "headers": {"If-None-Match": "\"r1\""}}, "note": "client's own conditional answered locally with 304 (weak match)"},
+    {"advance": 200},
+    {"request": {"url": "http://api.test/report", "headers": {"Cache-Control": "max-stale=200"}}, "note": "150s stale, client accepts up to 200"},
+    {"request": {"url": "http://api.test/report", "headers": {"Cache-Control": "only-if-cached"}}, "note": "stale and only-if-cached -> 504 without contacting origin"},
+    {"request": {"url": "http://api.test/never-seen", "headers": {"Cache-Control": "only-if-cached"}}},
+    {"request": {"url": "http://api.test/report", "headers": {"Pragma": "no-cache"}}, "note": "HTTP/1.0 Pragma: no-cache forces validation",
+     "origin": {"status": 304, "headers": {"ETag": "W/\"r1\"", "Cache-Control": "max-age=100"}}},
+    {"request": {"url": "http://api.test/report", "headers": {"Cache-Control": "no-store"}}, "note": "request no-store can still be served from cache"},
+    {"request": {"method": "HEAD", "url": "http://api.test/report"}, "note": "HEAD served from the stored GET response, no body"}
+  ]
+}

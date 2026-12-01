@@ -1,0 +1,13 @@
+# max-age expiry, ETag revalidation, 304 header refresh
+step  1  t=+0s  GET http://api.test/products/1 -> 200 MISS  age=-  origin=200  body='widget v1'
+          Cache-Status: httpfresh; fwd=uri-miss; stored
+step  3  t=+30s  GET http://api.test/products/1 -> 200 HIT  age=30  origin=-  body='widget v1'
+          Cache-Status: httpfresh; hit; ttl=30
+step  5  t=+75s  GET http://api.test/products/1 -> 200 REVALIDATED  age=0  origin=304 [If-None-Match: "v1"]  body='widget v1'
+          Cache-Status: httpfresh; fwd=stale; fwd-status=304; stored; ttl=120
+step  7  t=+175s  GET http://api.test/products/1 -> 200 HIT  age=100  origin=-  body='widget v1'
+          Cache-Status: httpfresh; hit; ttl=20
+step  9  t=+205s  GET http://api.test/products/1 -> 200 REFRESHED  age=-  origin=200 [If-None-Match: "v1"]  body='widget v2'
+          Cache-Status: httpfresh; fwd=stale; fwd-status=200; stored
+step 10  t=+205s  GET HTTP://API.test:80/products/1#reviews -> 200 HIT  age=0  origin=-  body='widget v2'
+          Cache-Status: httpfresh; hit; ttl=60

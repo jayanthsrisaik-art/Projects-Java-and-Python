@@ -1,0 +1,21 @@
+# client request directives and conditional requests
+step  1  t=+0s  GET http://api.test/report -> 200 MISS  age=-  origin=200  body='report'
+          Cache-Status: httpfresh; fwd=uri-miss; stored
+step  3  t=+40s  GET http://api.test/report -> 200 REVALIDATED  age=0  origin=304 [If-None-Match: W/"r1"]  body='report'
+          Cache-Status: httpfresh; fwd=request; fwd-status=304; stored; ttl=100
+step  5  t=+90s  GET http://api.test/report -> 200 REVALIDATED  age=0  origin=304 [If-None-Match: W/"r1"]  body='report'
+          Cache-Status: httpfresh; fwd=request; fwd-status=304; stored; ttl=100
+step  6  t=+90s  GET http://api.test/report -> 304 HIT  age=0  origin=-  body=''
+          Cache-Status: httpfresh; hit; ttl=100
+step  8  t=+290s  GET http://api.test/report -> 200 STALE  age=200  origin=-  body='report'
+          Cache-Status: httpfresh; hit; ttl=-100; detail="stale"
+step  9  t=+290s  GET http://api.test/report -> 504 ONLY_IF_CACHED  age=-  origin=-  body='504 Gateway Timeout (cache)\n'
+          Cache-Status: httpfresh; detail="only-if-cached"
+step 10  t=+290s  GET http://api.test/never-seen -> 504 ONLY_IF_CACHED  age=-  origin=-  body='504 Gateway Timeout (cache)\n'
+          Cache-Status: httpfresh; detail="only-if-cached"
+step 11  t=+290s  GET http://api.test/report -> 200 REVALIDATED  age=0  origin=304 [If-None-Match: W/"r1"]  body='report'
+          Cache-Status: httpfresh; fwd=request; fwd-status=304; stored; ttl=100
+step 12  t=+290s  GET http://api.test/report -> 200 HIT  age=0  origin=-  body='report'
+          Cache-Status: httpfresh; hit; ttl=100
+step 13  t=+290s  HEAD http://api.test/report -> 200 HIT  age=0  origin=-  body=''
+          Cache-Status: httpfresh; hit; ttl=100

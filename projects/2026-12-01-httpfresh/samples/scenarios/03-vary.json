@@ -1,0 +1,18 @@
+{
+  "name": "Vary: one stored variant per Accept-Language",
+  "steps": [
+    {"request": {"url": "http://shop.test/home", "headers": {"Accept-Language": "en"}},
+     "origin": {"status": 200, "headers": {"Cache-Control": "max-age=300", "Vary": "Accept-Language"}, "body": "Hello"}},
+    {"request": {"url": "http://shop.test/home", "headers": {"Accept-Language": "fr"}}, "note": "different variant -> vary-miss",
+     "origin": {"status": 200, "headers": {"Cache-Control": "max-age=300", "Vary": "Accept-Language"}, "body": "Bonjour"}},
+    {"advance": 10},
+    {"request": {"url": "http://shop.test/home", "headers": {"Accept-Language": "en"}}},
+    {"request": {"url": "http://shop.test/home", "headers": {"Accept-Language": "fr"}}},
+    {"request": {"url": "http://shop.test/home"}, "note": "no Accept-Language at all is its own variant",
+     "origin": {"status": 200, "headers": {"Cache-Control": "max-age=300", "Vary": "Accept-Language"}, "body": "Hello (default)"}},
+    {"request": {"url": "http://shop.test/cart"}, "note": "Vary: * is never reused",
+     "origin": {"status": 200, "headers": {"Cache-Control": "max-age=300", "Vary": "*"}, "body": "cart 1"}},
+    {"request": {"url": "http://shop.test/cart"},
+     "origin": {"status": 200, "headers": {"Cache-Control": "max-age=300", "Vary": "*"}, "body": "cart 2"}}
+  ]
+}

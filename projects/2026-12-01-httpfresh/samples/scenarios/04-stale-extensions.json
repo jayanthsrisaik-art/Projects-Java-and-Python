@@ -1,0 +1,19 @@
+{
+  "name": "RFC 5861 stale-while-revalidate and stale-if-error",
+  "steps": [
+    {"request": {"url": "http://api.test/feed"},
+     "origin": {"status": 200, "headers": {"Cache-Control": "max-age=60, stale-while-revalidate=30, stale-if-error=600", "ETag": "\"f1\""}, "body": "feed 1"}},
+    {"advance": 75},
+    {"request": {"url": "http://api.test/feed"}, "note": "15s stale, inside SWR window: stale copy served, refresh runs in background",
+     "origin": {"status": 200, "headers": {"Cache-Control": "max-age=60, stale-while-revalidate=30, stale-if-error=600", "ETag": "\"f2\""}, "body": "feed 2"}},
+    {"request": {"url": "http://api.test/feed"}, "note": "the background refresh stored feed 2"},
+    {"advance": 200},
+    {"request": {"url": "http://api.test/feed"}, "note": "140s stale: outside SWR, origin returns 503 -> stale-if-error",
+     "origin": {"status": 503, "headers": {}, "body": "down"}},
+    {"request": {"url": "http://api.test/feed"}, "note": "origin unreachable -> stale-if-error",
+     "origin": {"error": "connection refused"}},
+    {"advance": 600},
+    {"request": {"url": "http://api.test/feed"}, "note": "740s stale: beyond stale-if-error, the 503 is passed through",
+     "origin": {"status": 503, "headers": {}, "body": "down"}}
+  ]
+}

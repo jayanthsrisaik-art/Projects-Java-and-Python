@@ -1,0 +1,15 @@
+# Vary: one stored variant per Accept-Language
+step  1  t=+0s  GET http://shop.test/home -> 200 MISS  age=-  origin=200  body='Hello'
+          Cache-Status: httpfresh; fwd=uri-miss; stored
+step  2  t=+0s  GET http://shop.test/home -> 200 MISS  age=-  origin=200  body='Bonjour'
+          Cache-Status: httpfresh; fwd=vary-miss; stored
+step  4  t=+10s  GET http://shop.test/home -> 200 HIT  age=10  origin=-  body='Hello'
+          Cache-Status: httpfresh; hit; ttl=290
+step  5  t=+10s  GET http://shop.test/home -> 200 HIT  age=10  origin=-  body='Bonjour'
+          Cache-Status: httpfresh; hit; ttl=290
+step  6  t=+10s  GET http://shop.test/home -> 200 MISS  age=-  origin=200  body='Hello (default)'
+          Cache-Status: httpfresh; fwd=vary-miss; stored
+step  7  t=+10s  GET http://shop.test/cart -> 200 MISS  age=-  origin=200  body='cart 1'
+          Cache-Status: httpfresh; fwd=uri-miss
+step  8  t=+10s  GET http://shop.test/cart -> 200 MISS  age=-  origin=200  body='cart 2'
+          Cache-Status: httpfresh; fwd=uri-miss

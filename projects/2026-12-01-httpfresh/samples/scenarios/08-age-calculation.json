@@ -1,0 +1,21 @@
+{
+  "name": "Age header, response delay and clock skew",
+  "steps": [
+    {"request": {"url": "http://edge.test/a"}, "note": "an upstream cache already held it for 50s",
+     "origin": {"status": 200, "headers": {"Cache-Control": "max-age=60", "Age": "50"}, "body": "a"}},
+    {"advance": 5},
+    {"request": {"url": "http://edge.test/a"}, "note": "age 55 < 60: hit"},
+    {"advance": 6},
+    {"request": {"url": "http://edge.test/a"}, "note": "age 61: stale, no validator -> unconditional refetch",
+     "origin": {"status": 200, "headers": {"Cache-Control": "max-age=60"}, "body": "a2"}},
+    {"request": {"url": "http://edge.test/slow"}, "note": "8s network delay counts toward age (corrected_age_value)",
+     "origin": {"status": 200, "headers": {"Cache-Control": "max-age=10", "Date": "@+0"}, "delay": 8, "body": "slow"}},
+    {"advance": 3},
+    {"request": {"url": "http://edge.test/slow"}, "note": "8 + 3 = 11 > 10: stale",
+     "origin": {"status": 200, "headers": {"Cache-Control": "max-age=10"}, "body": "slow2"}},
+    {"request": {"url": "http://edge.test/skew"}, "note": "origin clock 120s behind: apparent_age makes it stale on arrival",
+     "origin": {"status": 200, "headers": {"Cache-Control": "max-age=60", "Date": "@-120"}, "body": "skewed"}},
+    {"request": {"url": "http://edge.test/skew"},
+     "origin": {"status": 200, "headers": {"Cache-Control": "max-age=60"}, "body": "fixed"}}
+  ]
+}

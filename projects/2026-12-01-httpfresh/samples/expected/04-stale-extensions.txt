@@ -1,0 +1,13 @@
+# RFC 5861 stale-while-revalidate and stale-if-error
+step  1  t=+0s  GET http://api.test/feed -> 200 MISS  age=-  origin=200  body='feed 1'
+          Cache-Status: httpfresh; fwd=uri-miss; stored
+step  3  t=+75s  GET http://api.test/feed -> 200 STALE_WHILE_REVALIDATE  age=75  origin=200 [If-None-Match: "f1"]  body='feed 1'
+          Cache-Status: httpfresh; hit; ttl=-15; detail="stale-while-revalidate"
+step  4  t=+75s  GET http://api.test/feed -> 200 HIT  age=0  origin=-  body='feed 2'
+          Cache-Status: httpfresh; hit; ttl=60
+step  6  t=+275s  GET http://api.test/feed -> 200 STALE_IF_ERROR  age=200  origin=503 [If-None-Match: "f2"]  body='feed 2'
+          Cache-Status: httpfresh; fwd=stale; fwd-status=503; detail="stale-if-error"
+step  7  t=+275s  GET http://api.test/feed -> 200 STALE_IF_ERROR  age=200  origin=unreachable [If-None-Match: "f2"]  body='feed 2'
+          Cache-Status: httpfresh; fwd=stale; detail="stale-if-error"
+step  9  t=+875s  GET http://api.test/feed -> 503 REFRESHED  age=-  origin=503 [If-None-Match: "f2"]  body='down'
+          Cache-Status: httpfresh; fwd=stale; fwd-status=503

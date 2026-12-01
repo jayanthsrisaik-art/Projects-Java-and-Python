@@ -1,0 +1,22 @@
+{
+  "name": "heuristic freshness from Last-Modified, If-Modified-Since validation",
+  "steps": [
+    {"request": {"url": "http://cdn.test/docs/guide.html"}, "note": "no explicit expiry; modified 10h ago -> 10% = 1h heuristic lifetime",
+     "origin": {"status": 200, "headers": {"Last-Modified": "@-36000"}, "body": "<h1>guide</h1>"}},
+    {"advance": 3000},
+    {"request": {"url": "http://cdn.test/docs/guide.html"}, "note": "50 min old: still fresh"},
+    {"advance": 700},
+    {"request": {"url": "http://cdn.test/docs/guide.html"}, "note": "61+ min: stale, validated with If-Modified-Since",
+     "origin": {"status": 304, "headers": {}}},
+    {"request": {"url": "http://cdn.test/api/thing"}, "note": "201 is not heuristically cacheable and has no explicit freshness -> not stored",
+     "origin": {"status": 201, "headers": {"Last-Modified": "@-36000"}, "body": "created"}},
+    {"request": {"url": "http://cdn.test/api/thing"},
+     "origin": {"status": 201, "headers": {}, "body": "created again"}},
+    {"request": {"url": "http://cdn.test/old"}, "note": "Expires in the past (and an invalid Expires) mean stale on arrival",
+     "origin": {"status": 200, "headers": {"Expires": "0", "ETag": "\"e\""}, "body": "old"}},
+    {"request": {"url": "http://cdn.test/old"},
+     "origin": {"status": 304, "headers": {"ETag": "\"e\"", "Expires": "@+600"}}},
+    {"advance": 300},
+    {"request": {"url": "http://cdn.test/old"}, "note": "Expires from the 304 (Date + 600s) now applies"}
+  ]
+}

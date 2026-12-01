@@ -1,0 +1,3 @@
+# Core cache (httpfresh/*.py except httpx_transport.py) is Python 3.10+ stdlib only.
+httpx>=0.27,<0.29      # CacheTransport adapter + `get` CLI command
+pytest>=8.0,<10.0      # tests

@@ -1,0 +1,23 @@
+{
+  "name": "no-cache, must-revalidate and offline behaviour",
+  "steps": [
+    {"request": {"url": "http://bank.test/balance"},
+     "origin": {"status": 200, "headers": {"Cache-Control": "no-cache", "ETag": "\"b1\""}, "body": "100.00"}},
+    {"request": {"url": "http://bank.test/balance"}, "note": "no-cache: stored but validated on every use",
+     "origin": {"status": 304, "headers": {"ETag": "\"b1\""}}},
+    {"request": {"url": "http://bank.test/balance"}, "note": "304 with a different ETag does not match: refetch unconditionally",
+     "origin": [{"status": 304, "headers": {"ETag": "\"other\""}}, {"status": 200, "headers": {"Cache-Control": "no-cache", "ETag": "\"b2\""}, "body": "75.00"}]},
+    {"request": {"url": "http://bank.test/statement"},
+     "origin": {"status": 200, "headers": {"Cache-Control": "max-age=10, must-revalidate, stale-if-error=999", "ETag": "\"s1\""}, "body": "statement"}},
+    {"advance": 20},
+    {"request": {"url": "http://bank.test/statement"}, "note": "must-revalidate beats stale-if-error: 504 instead of stale data",
+     "origin": {"error": "timeout"}},
+    {"request": {"url": "http://bank.test/statement", "headers": {"Cache-Control": "max-stale"}}, "note": "must-revalidate also beats the client's max-stale",
+     "origin": {"status": 304, "headers": {"ETag": "\"s1\""}}},
+    {"request": {"url": "http://bank.test/rates"},
+     "origin": {"status": 200, "headers": {"Cache-Control": "max-age=10"}, "body": "rates"}},
+    {"advance": 20},
+    {"request": {"url": "http://bank.test/rates"}, "note": "stale, no validator, no stale-if-error, origin down: error surfaces to the client",
+     "origin": {"error": "connection refused"}}
+  ]
+}

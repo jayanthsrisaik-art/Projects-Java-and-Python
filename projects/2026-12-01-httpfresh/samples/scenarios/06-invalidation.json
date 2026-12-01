@@ -1,0 +1,21 @@
+{
+  "name": "unsafe methods invalidate cached URLs",
+  "steps": [
+    {"request": {"url": "http://api.test/orders/7"},
+     "origin": {"status": 200, "headers": {"Cache-Control": "max-age=600"}, "body": "order 7: open"}},
+    {"request": {"url": "http://api.test/orders"},
+     "origin": {"status": 200, "headers": {"Cache-Control": "max-age=600"}, "body": "[7]"}},
+    {"request": {"url": "http://api.test/orders/7"}},
+    {"request": {"method": "PUT", "url": "http://api.test/orders/7", "body": "{\"state\":\"paid\"}"}, "note": "successful PUT invalidates /orders/7",
+     "origin": {"status": 204, "headers": {}}},
+    {"request": {"url": "http://api.test/orders/7"},
+     "origin": {"status": 200, "headers": {"Cache-Control": "max-age=600"}, "body": "order 7: paid"}},
+    {"request": {"method": "POST", "url": "http://api.test/orders/7/items"}, "note": "Location on the same origin is invalidated too; cross-origin is not",
+     "origin": {"status": 201, "headers": {"Location": "/orders", "Content-Location": "http://evil.test/orders"}}},
+    {"request": {"url": "http://api.test/orders"},
+     "origin": {"status": 200, "headers": {"Cache-Control": "max-age=600"}, "body": "[7, 8]"}},
+    {"request": {"method": "DELETE", "url": "http://api.test/orders/7"}, "note": "failed DELETE (409) leaves the cache alone",
+     "origin": {"status": 409, "headers": {}}},
+    {"request": {"url": "http://api.test/orders/7"}}
+  ]
+}

@@ -1,0 +1,17 @@
+# heuristic freshness from Last-Modified, If-Modified-Since validation
+step  1  t=+0s  GET http://cdn.test/docs/guide.html -> 200 MISS  age=-  origin=200  body='<h1>guide</h1>'
+          Cache-Status: httpfresh; fwd=uri-miss; stored
+step  3  t=+3000s  GET http://cdn.test/docs/guide.html -> 200 HIT  age=3000  origin=-  body='<h1>guide</h1>'
+          Cache-Status: httpfresh; hit; ttl=600
+step  5  t=+3700s  GET http://cdn.test/docs/guide.html -> 200 REVALIDATED  age=0  origin=304 [If-Modified-Since: Mon, 30 Nov 2026 14:00:00 GMT]  body='<h1>guide</h1>'
+          Cache-Status: httpfresh; fwd=stale; fwd-status=304; stored; ttl=3970
+step  6  t=+3700s  GET http://cdn.test/api/thing -> 201 MISS  age=-  origin=201  body='created'
+          Cache-Status: httpfresh; fwd=uri-miss
+step  7  t=+3700s  GET http://cdn.test/api/thing -> 201 MISS  age=-  origin=201  body='created again'
+          Cache-Status: httpfresh; fwd=uri-miss
+step  8  t=+3700s  GET http://cdn.test/old -> 200 MISS  age=-  origin=200  body='old'
+          Cache-Status: httpfresh; fwd=uri-miss; stored
+step  9  t=+3700s  GET http://cdn.test/old -> 200 REVALIDATED  age=0  origin=304 [If-None-Match: "e"]  body='old'
+          Cache-Status: httpfresh; fwd=stale; fwd-status=304; stored; ttl=600
+step 11  t=+4000s  GET http://cdn.test/old -> 200 HIT  age=300  origin=-  body='old'
+          Cache-Status: httpfresh; hit; ttl=300

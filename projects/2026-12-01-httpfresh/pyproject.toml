@@ -1,0 +1,20 @@
+[project]
+name = "httpfresh"
+version = "0.1.0"
+description = "RFC 9111 private HTTP cache with a deterministic core, RFC 9211 Cache-Status and an httpx transport"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+httpx = ["httpx>=0.27,<0.29"]
+test = ["httpx>=0.27,<0.29", "pytest>=8.0,<10.0"]
+
+[project.scripts]
+httpfresh = "httpfresh.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["httpfresh"]

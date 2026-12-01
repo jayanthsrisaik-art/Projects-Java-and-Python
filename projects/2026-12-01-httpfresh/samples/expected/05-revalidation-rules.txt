@@ -1,0 +1,17 @@
+# no-cache, must-revalidate and offline behaviour
+step  1  t=+0s  GET http://bank.test/balance -> 200 MISS  age=-  origin=200  body='100.00'
+          Cache-Status: httpfresh; fwd=uri-miss; stored
+step  2  t=+0s  GET http://bank.test/balance -> 200 REVALIDATED  age=0  origin=304 [If-None-Match: "b1"]  body='100.00'
+          Cache-Status: httpfresh; fwd=stale; fwd-status=304; stored; ttl=0
+step  3  t=+0s  GET http://bank.test/balance -> 200 REFRESHED  age=-  origin=304 [If-None-Match: "b1"] ; 200  body='75.00'
+          Cache-Status: httpfresh; fwd=stale; fwd-status=200; stored
+step  4  t=+0s  GET http://bank.test/statement -> 200 MISS  age=-  origin=200  body='statement'
+          Cache-Status: httpfresh; fwd=uri-miss; stored
+step  6  t=+20s  GET http://bank.test/statement -> 504 GATEWAY_TIMEOUT  age=-  origin=unreachable [If-None-Match: "s1"]  body='504 Gateway Timeout (cache)\n'
+          Cache-Status: httpfresh; fwd=stale; detail="gateway-timeout"
+step  7  t=+20s  GET http://bank.test/statement -> 200 REVALIDATED  age=0  origin=304 [If-None-Match: "s1"]  body='statement'
+          Cache-Status: httpfresh; fwd=stale; fwd-status=304; stored; ttl=10
+step  8  t=+20s  GET http://bank.test/rates -> 200 MISS  age=-  origin=200  body='rates'
+          Cache-Status: httpfresh; fwd=uri-miss; stored
+step 10  t=+40s  GET http://bank.test/rates -> 0 ERROR  age=-  origin=unreachable  body=''
+          Cache-Status: (origin unreachable, no stored response may be used)

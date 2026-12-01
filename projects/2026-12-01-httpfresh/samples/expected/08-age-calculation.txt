@@ -1,0 +1,15 @@
+# Age header, response delay and clock skew
+step  1  t=+0s  GET http://edge.test/a -> 200 MISS  age=50  origin=200  body='a'
+          Cache-Status: httpfresh; fwd=uri-miss; stored
+step  3  t=+5s  GET http://edge.test/a -> 200 HIT  age=55  origin=-  body='a'
+          Cache-Status: httpfresh; hit; ttl=5
+step  5  t=+11s  GET http://edge.test/a -> 200 REFRESHED  age=-  origin=200  body='a2'
+          Cache-Status: httpfresh; fwd=stale; fwd-status=200; stored
+step  6  t=+19s  GET http://edge.test/slow -> 200 MISS  age=-  origin=200  body='slow'
+          Cache-Status: httpfresh; fwd=uri-miss; stored
+step  8  t=+22s  GET http://edge.test/slow -> 200 REFRESHED  age=-  origin=200  body='slow2'
+          Cache-Status: httpfresh; fwd=stale; fwd-status=200; stored
+step  9  t=+22s  GET http://edge.test/skew -> 200 MISS  age=-  origin=200  body='skewed'
+          Cache-Status: httpfresh; fwd=uri-miss; stored
+step 10  t=+22s  GET http://edge.test/skew -> 200 REFRESHED  age=-  origin=200  body='fixed'
+          Cache-Status: httpfresh; fwd=stale; fwd-status=200; stored

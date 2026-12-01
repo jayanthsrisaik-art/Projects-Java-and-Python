@@ -1,0 +1,18 @@
+{
+  "name": "max-age expiry, ETag revalidation, 304 header refresh",
+  "steps": [
+    {"request": {"url": "http://api.test/products/1"},
+     "origin": {"status": 200, "headers": {"Cache-Control": "max-age=60", "ETag": "\"v1\"", "Content-Type": "text/plain"}, "body": "widget v1"}},
+    {"advance": 30},
+    {"request": {"url": "http://api.test/products/1"}, "note": "fresh: served from cache, Age=30"},
+    {"advance": 45},
+    {"request": {"url": "http://api.test/products/1"}, "note": "stale (age 75 > 60): conditional GET, origin says 304 with a new max-age",
+     "origin": {"status": 304, "headers": {"Cache-Control": "max-age=120", "ETag": "\"v1\""}}},
+    {"advance": 100},
+    {"request": {"url": "http://api.test/products/1"}, "note": "fresh again thanks to the max-age carried by the 304"},
+    {"advance": 30},
+    {"request": {"url": "http://api.test/products/1"}, "note": "stale; resource changed, origin sends a full 200",
+     "origin": {"status": 200, "headers": {"Cache-Control": "max-age=60", "ETag": "\"v2\""}, "body": "widget v2"}},
+    {"request": {"url": "HTTP://API.test:80/products/1#reviews"}, "note": "same cache key after URL normalisation"}
+  ]
+}
