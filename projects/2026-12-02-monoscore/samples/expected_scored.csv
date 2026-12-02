@@ -1,0 +1,11 @@
+application_id,score,pd,decision,reason_codes,reasons
+S01,632.7,0.0064,approve,,
+S02,577.2,0.0422,approve,,
+S03,453.8,0.7603,decline,R02;R03;R04;R05,Debt-to-income ratio too high | Proportion of revolving balances to limits too high | Delinquent past or present credit obligations | Length of credit history insufficient
+S04,532.3,0.1728,decline,R05;R08;R01;R02,Length of credit history insufficient | Length of employment insufficient | Income insufficient for amount of credit requested | Debt-to-income ratio too high
+S05,516.7,0.2643,decline,R02;R03;R06;R04,Debt-to-income ratio too high | Proportion of revolving balances to limits too high | Too many recent credit inquiries | Delinquent past or present credit obligations
+S06,554.6,0.0881,approve,,
+S07,555.0,0.0868,approve,,
+S08,634.6,0.006,approve,,
+S09,497.1,0.4144,decline,R03;R02;R01;R06,Proportion of revolving balances to limits too high | Debt-to-income ratio too high | Income insufficient for amount of credit requested | Too many recent credit inquiries
+S10,552.7,0.0933,approve,,
