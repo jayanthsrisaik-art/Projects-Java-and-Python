@@ -1,0 +1,357 @@
+{
+ "schema_version": 1,
+ "params": {
+  "max_bins": 10,
+  "min_bin_frac": 0.05,
+  "min_iv": 0.02,
+  "C": 1.0,
+  "base_score": 600.0,
+  "base_odds": 50.0,
+  "pdo": 20.0,
+  "approval_rate": 0.7
+ },
+ "features": [
+  "annual_income",
+  "dti",
+  "revolving_utilization",
+  "delinquencies_2y",
+  "credit_history_months",
+  "inquiries_6m",
+  "employment_years"
+ ],
+ "coef": {
+  "annual_income": -1.0727000154,
+  "dti": -1.1086827951,
+  "revolving_utilization": -0.8619466121,
+  "delinquencies_2y": -0.8004918781,
+  "credit_history_months": -1.0945069589,
+  "inquiries_6m": -1.0583741738,
+  "employment_years": -1.1290887219
+ },
+ "intercept": -2.2700038407,
+ "cutoff": 550.4290774836,
+ "dropped": {
+  "loan_amount": "information value 0.0000 < 0.02"
+ },
+ "binners": {
+  "annual_income": {
+   "name": "annual_income",
+   "direction": -1,
+   "cuts": [
+    30600.0,
+    44600.0,
+    51100.0,
+    57700.0,
+    65700.0,
+    75200.0,
+    88000.0
+   ],
+   "woe": [
+    -0.486558343,
+    -0.1866693689,
+    -0.1441347088,
+    0.0076078306,
+    0.118643096,
+    0.1439386575,
+    0.2692392181,
+    0.3822626251
+   ],
+   "counts": [
+    2250,
+    4510,
+    2241,
+    2215,
+    2261,
+    2229,
+    2243,
+    4477
+   ],
+   "bads": [
+    324,
+    500,
+    239,
+    206,
+    190,
+    183,
+    164,
+    295
+   ],
+   "missing_woe": -0.486558343,
+   "missing_count": 0,
+   "missing_bads": 0,
+   "missing_policy": "riskiest_bin",
+   "iv": 0.0734424757
+  },
+  "dti": {
+   "name": "dti",
+   "direction": 1,
+   "cuts": [
+    8.8,
+    11.5,
+    13.9,
+    16.1,
+    18.5,
+    21.0,
+    23.8,
+    27.5,
+    33.5
+   ],
+   "woe": [
+    0.4820594049,
+    0.4208982537,
+    0.4133376492,
+    0.3534315352,
+    0.1823195242,
+    0.0503009421,
+    0.0462712149,
+    -0.0423730552,
+    -0.4022442068,
+    -0.8408879653
+   ],
+   "counts": [
+    2286,
+    2237,
+    2268,
+    2233,
+    2283,
+    2246,
+    2160,
+    2229,
+    2262,
+    2222
+   ],
+   "bads": [
+    137,
+    142,
+    145,
+    151,
+    181,
+    201,
+    194,
+    217,
+    303,
+    430
+   ],
+   "missing_woe": -0.8408879653,
+   "missing_count": 0,
+   "missing_bads": 0,
+   "missing_policy": "riskiest_bin",
+   "iv": 0.1805172579
+  },
+  "revolving_utilization": {
+   "name": "revolving_utilization",
+   "direction": 1,
+   "cuts": [
+    0.179,
+    0.267,
+    0.34,
+    0.557,
+    0.729,
+    0.847
+   ],
+   "woe": [
+    0.358621544,
+    0.3251128593,
+    0.2557262174,
+    0.2514342441,
+    0.113682897,
+    -0.3620311172,
+    -0.9140688724
+   ],
+   "counts": [
+    2260,
+    2248,
+    2229,
+    6743,
+    4462,
+    2251,
+    2233
+   ],
+   "bads": [
+    152,
+    156,
+    165,
+    502,
+    377,
+    291,
+    458
+   ],
+   "missing_woe": -0.9140688724,
+   "missing_count": 0,
+   "missing_bads": 0,
+   "missing_policy": "riskiest_bin",
+   "iv": 0.1805168897
+  },
+  "delinquencies_2y": {
+   "name": "delinquencies_2y",
+   "direction": 1,
+   "cuts": [
+    0.0,
+    1.0
+   ],
+   "woe": [
+    0.2828764857,
+    -0.1926492152,
+    -0.9914040552
+   ],
+   "counts": [
+    14761,
+    5971,
+    1694
+   ],
+   "bads": [
+    1067,
+    665,
+    369
+   ],
+   "missing_woe": -0.9914040552,
+   "missing_count": 0,
+   "missing_bads": 0,
+   "missing_policy": "riskiest_bin",
+   "iv": 0.1672246358
+  },
+  "credit_history_months": {
+   "name": "credit_history_months",
+   "direction": -1,
+   "cuts": [
+    44.0,
+    61.0,
+    77.0,
+    92.0,
+    107.0,
+    144.0,
+    213.0
+   ],
+   "woe": [
+    -0.4138340856,
+    -0.1675980763,
+    -0.0033773988,
+    0.1014714621,
+    0.2118507862,
+    0.2784956328,
+    0.3442738,
+    0.5595629921
+   ],
+   "counts": [
+    2166,
+    2020,
+    2182,
+    2050,
+    2049,
+    4174,
+    4174,
+    2066
+   ],
+   "bads": [
+    293,
+    220,
+    205,
+    175,
+    158,
+    303,
+    285,
+    115
+   ],
+   "missing_woe": -1.0294586757,
+   "missing_count": 1545,
+   "missing_bads": 347,
+   "missing_policy": "own_bin",
+   "iv": 0.1912365857
+  },
+  "inquiries_6m": {
+   "name": "inquiries_6m",
+   "direction": 1,
+   "cuts": [
+    0.0,
+    1.0,
+    2.0
+   ],
+   "woe": [
+    0.2666905313,
+    -0.0279027262,
+    -0.1638544753,
+    -0.3039402806
+   ],
+   "counts": [
+    7524,
+    8116,
+    4514,
+    2272
+   ],
+   "bads": [
+    552,
+    780,
+    490,
+    279
+   ],
+   "missing_woe": -0.3039402806,
+   "missing_count": 0,
+   "missing_bads": 0,
+   "missing_policy": "riskiest_bin",
+   "iv": 0.0380626754
+  },
+  "loan_amount": {
+   "name": "loan_amount",
+   "direction": 1,
+   "cuts": [],
+   "woe": [
+    0.0
+   ],
+   "counts": [
+    22426
+   ],
+   "bads": [
+    2101
+   ],
+   "missing_woe": 0.0,
+   "missing_count": 0,
+   "missing_bads": 0,
+   "missing_policy": "riskiest_bin",
+   "iv": 0.0
+  },
+  "employment_years": {
+   "name": "employment_years",
+   "direction": -1,
+   "cuts": [
+    1.8,
+    2.5,
+    3.5,
+    4.6,
+    8.0,
+    11.3
+   ],
+   "woe": [
+    -0.1816153582,
+    -0.1111145692,
+    -0.0763275372,
+    -0.0443840522,
+    0.1445096572,
+    0.2500835319,
+    0.4143333357
+   ],
+   "counts": [
+    6958,
+    2029,
+    2372,
+    2216,
+    4371,
+    2271,
+    2209
+   ],
+   "bads": [
+    768,
+    210,
+    238,
+    216,
+    359,
+    169,
+    141
+   ],
+   "missing_woe": -0.1816153582,
+   "missing_count": 0,
+   "missing_bads": 0,
+   "missing_policy": "riskiest_bin",
+   "iv": 0.0368795468
+  }
+ }
+}
