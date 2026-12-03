@@ -1,0 +1,1777 @@
+{
+  "profile": "standard",
+  "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110
+  ],
+  "per_seed": {
+    "101": {
+      "payoutrec": {
+        "order_links": {
+          "tp": 1382,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "deposit_links": {
+          "tp": 27,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "exceptions": {
+          "tp": 32,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "exceptions_by_type": {
+          "amount_mismatch": {
+            "tp": 6,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "charge_without_order": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "duplicate_charge": {
+            "tp": 6,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "order_without_charge": {
+            "tp": 15,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "payout_not_deposited": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "payout_total_mismatch": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "unexplained_deposit": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          }
+        }
+      },
+      "baseline": {
+        "order_links": {
+          "tp": 838,
+          "fp": 0,
+          "fn": 544,
+          "precision": 1.0,
+          "recall": 0.6064
+        },
+        "deposit_links": {
+          "tp": 19,
+          "fp": 0,
+          "fn": 8,
+          "precision": 1.0,
+          "recall": 0.7037
+        },
+        "exceptions": {
+          "tp": 25,
+          "fp": 1106,
+          "fn": 7,
+          "precision": 0.0221,
+          "recall": 0.7812
+        },
+        "exceptions_by_type": {
+          "amount_mismatch": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.8333
+          },
+          "charge_without_order": {
+            "tp": 2,
+            "fp": 546,
+            "fn": 0,
+            "precision": 0.0036,
+            "recall": 1.0
+          },
+          "duplicate_charge": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 6,
+            "precision": 1.0,
+            "recall": 0.0
+          },
+          "order_without_charge": {
+            "tp": 15,
+            "fp": 544,
+            "fn": 0,
+            "precision": 0.0268,
+            "recall": 1.0
+          },
+          "payout_not_deposited": {
+            "tp": 1,
+            "fp": 8,
+            "fn": 0,
+            "precision": 0.1111,
+            "recall": 1.0
+          },
+          "payout_total_mismatch": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "unexplained_deposit": {
+            "tp": 1,
+            "fp": 8,
+            "fn": 0,
+            "precision": 0.1111,
+            "recall": 1.0
+          }
+        }
+      },
+      "n_orders": 1397,
+      "n_payouts": 29,
+      "n_true_exceptions": 32
+    },
+    "102": {
+      "payoutrec": {
+        "order_links": {
+          "tp": 1336,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "deposit_links": {
+          "tp": 27,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "exceptions": {
+          "tp": 32,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "exceptions_by_type": {
+          "amount_mismatch": {
+            "tp": 10,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "charge_without_order": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "deposit_amount_mismatch": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "duplicate_charge": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "order_without_charge": {
+            "tp": 11,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "payout_not_deposited": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "payout_total_mismatch": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "unexplained_deposit": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          }
+        }
+      },
+      "baseline": {
+        "order_links": {
+          "tp": 781,
+          "fp": 0,
+          "fn": 555,
+          "precision": 1.0,
+          "recall": 0.5846
+        },
+        "deposit_links": {
+          "tp": 20,
+          "fp": 0,
+          "fn": 7,
+          "precision": 1.0,
+          "recall": 0.7407
+        },
+        "exceptions": {
+          "tp": 24,
+          "fp": 1120,
+          "fn": 8,
+          "precision": 0.021,
+          "recall": 0.75
+        },
+        "exceptions_by_type": {
+          "amount_mismatch": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 3,
+            "precision": 1.0,
+            "recall": 0.7
+          },
+          "charge_without_order": {
+            "tp": 2,
+            "fp": 556,
+            "fn": 0,
+            "precision": 0.0036,
+            "recall": 1.0
+          },
+          "deposit_amount_mismatch": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.0
+          },
+          "duplicate_charge": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 4,
+            "precision": 1.0,
+            "recall": 0.0
+          },
+          "order_without_charge": {
+            "tp": 11,
+            "fp": 555,
+            "fn": 0,
+            "precision": 0.0194,
+            "recall": 1.0
+          },
+          "payout_not_deposited": {
+            "tp": 1,
+            "fp": 4,
+            "fn": 0,
+            "precision": 0.2,
+            "recall": 1.0
+          },
+          "payout_total_mismatch": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "unexplained_deposit": {
+            "tp": 1,
+            "fp": 5,
+            "fn": 0,
+            "precision": 0.1667,
+            "recall": 1.0
+          }
+        }
+      },
+      "n_orders": 1347,
+      "n_payouts": 29,
+      "n_true_exceptions": 32
+    },
+    "103": {
+      "payoutrec": {
+        "order_links": {
+          "tp": 1339,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "deposit_links": {
+          "tp": 27,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "exceptions": {
+          "tp": 37,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "exceptions_by_type": {
+          "amount_mismatch": {
+            "tp": 9,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "charge_without_order": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "deposit_amount_mismatch": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "duplicate_charge": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "order_without_charge": {
+            "tp": 14,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "payout_not_deposited": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "payout_total_mismatch": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "unexplained_deposit": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          }
+        }
+      },
+      "baseline": {
+        "order_links": {
+          "tp": 790,
+          "fp": 0,
+          "fn": 549,
+          "precision": 1.0,
+          "recall": 0.59
+        },
+        "deposit_links": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 13,
+          "precision": 1.0,
+          "recall": 0.5185
+        },
+        "exceptions": {
+          "tp": 25,
+          "fp": 1121,
+          "fn": 12,
+          "precision": 0.0218,
+          "recall": 0.6757
+        },
+        "exceptions_by_type": {
+          "amount_mismatch": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 4,
+            "precision": 1.0,
+            "recall": 0.5556
+          },
+          "charge_without_order": {
+            "tp": 2,
+            "fp": 552,
+            "fn": 0,
+            "precision": 0.0036,
+            "recall": 1.0
+          },
+          "deposit_amount_mismatch": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.0
+          },
+          "duplicate_charge": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 7,
+            "precision": 1.0,
+            "recall": 0.0
+          },
+          "order_without_charge": {
+            "tp": 14,
+            "fp": 549,
+            "fn": 0,
+            "precision": 0.0249,
+            "recall": 1.0
+          },
+          "payout_not_deposited": {
+            "tp": 1,
+            "fp": 11,
+            "fn": 0,
+            "precision": 0.0833,
+            "recall": 1.0
+          },
+          "payout_total_mismatch": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "unexplained_deposit": {
+            "tp": 1,
+            "fp": 9,
+            "fn": 0,
+            "precision": 0.1,
+            "recall": 1.0
+          }
+        }
+      },
+      "n_orders": 1353,
+      "n_payouts": 29,
+      "n_true_exceptions": 37
+    },
+    "104": {
+      "payoutrec": {
+        "order_links": {
+          "tp": 1353,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "deposit_links": {
+          "tp": 27,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "exceptions": {
+          "tp": 29,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "exceptions_by_type": {
+          "amount_mismatch": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "charge_without_order": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "deposit_amount_mismatch": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "duplicate_charge": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "order_without_charge": {
+            "tp": 10,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "payout_not_deposited": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "unexplained_deposit": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          }
+        }
+      },
+      "baseline": {
+        "order_links": {
+          "tp": 822,
+          "fp": 0,
+          "fn": 531,
+          "precision": 1.0,
+          "recall": 0.6075
+        },
+        "deposit_links": {
+          "tp": 22,
+          "fp": 0,
+          "fn": 5,
+          "precision": 1.0,
+          "recall": 0.8148
+        },
+        "exceptions": {
+          "tp": 19,
+          "fp": 1074,
+          "fn": 10,
+          "precision": 0.0174,
+          "recall": 0.6552
+        },
+        "exceptions_by_type": {
+          "amount_mismatch": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 2,
+            "precision": 1.0,
+            "recall": 0.7143
+          },
+          "charge_without_order": {
+            "tp": 2,
+            "fp": 533,
+            "fn": 0,
+            "precision": 0.0037,
+            "recall": 1.0
+          },
+          "deposit_amount_mismatch": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.0
+          },
+          "duplicate_charge": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 7,
+            "precision": 1.0,
+            "recall": 0.0
+          },
+          "order_without_charge": {
+            "tp": 10,
+            "fp": 531,
+            "fn": 0,
+            "precision": 0.0185,
+            "recall": 1.0
+          },
+          "payout_not_deposited": {
+            "tp": 1,
+            "fp": 5,
+            "fn": 0,
+            "precision": 0.1667,
+            "recall": 1.0
+          },
+          "unexplained_deposit": {
+            "tp": 1,
+            "fp": 5,
+            "fn": 0,
+            "precision": 0.1667,
+            "recall": 1.0
+          }
+        }
+      },
+      "n_orders": 1363,
+      "n_payouts": 29,
+      "n_true_exceptions": 29
+    },
+    "105": {
+      "payoutrec": {
+        "order_links": {
+          "tp": 1360,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "deposit_links": {
+          "tp": 27,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "exceptions": {
+          "tp": 30,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "exceptions_by_type": {
+          "amount_mismatch": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "charge_without_order": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "duplicate_charge": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "order_without_charge": {
+            "tp": 15,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "payout_not_deposited": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "payout_total_mismatch": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "unexplained_deposit": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          }
+        }
+      },
+      "baseline": {
+        "order_links": {
+          "tp": 823,
+          "fp": 0,
+          "fn": 537,
+          "precision": 1.0,
+          "recall": 0.6051
+        },
+        "deposit_links": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 3,
+          "precision": 1.0,
+          "recall": 0.8889
+        },
+        "exceptions": {
+          "tp": 21,
+          "fp": 1081,
+          "fn": 9,
+          "precision": 0.0191,
+          "recall": 0.7
+        },
+        "exceptions_by_type": {
+          "amount_mismatch": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 4,
+            "precision": 1.0,
+            "recall": 0.2
+          },
+          "charge_without_order": {
+            "tp": 2,
+            "fp": 538,
+            "fn": 0,
+            "precision": 0.0037,
+            "recall": 1.0
+          },
+          "duplicate_charge": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 5,
+            "precision": 1.0,
+            "recall": 0.0
+          },
+          "order_without_charge": {
+            "tp": 15,
+            "fp": 537,
+            "fn": 0,
+            "precision": 0.0272,
+            "recall": 1.0
+          },
+          "payout_not_deposited": {
+            "tp": 1,
+            "fp": 3,
+            "fn": 0,
+            "precision": 0.25,
+            "recall": 1.0
+          },
+          "payout_total_mismatch": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "unexplained_deposit": {
+            "tp": 1,
+            "fp": 3,
+            "fn": 0,
+            "precision": 0.25,
+            "recall": 1.0
+          }
+        }
+      },
+      "n_orders": 1375,
+      "n_payouts": 29,
+      "n_true_exceptions": 30
+    },
+    "106": {
+      "payoutrec": {
+        "order_links": {
+          "tp": 1315,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "deposit_links": {
+          "tp": 27,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "exceptions": {
+          "tp": 38,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "exceptions_by_type": {
+          "amount_mismatch": {
+            "tp": 10,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "charge_without_order": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "deposit_amount_mismatch": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "duplicate_charge": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "order_without_charge": {
+            "tp": 13,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "payout_not_deposited": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "payout_total_mismatch": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "unexplained_deposit": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          }
+        }
+      },
+      "baseline": {
+        "order_links": {
+          "tp": 778,
+          "fp": 0,
+          "fn": 537,
+          "precision": 1.0,
+          "recall": 0.5916
+        },
+        "deposit_links": {
+          "tp": 18,
+          "fp": 0,
+          "fn": 9,
+          "precision": 1.0,
+          "recall": 0.6667
+        },
+        "exceptions": {
+          "tp": 27,
+          "fp": 1089,
+          "fn": 11,
+          "precision": 0.0242,
+          "recall": 0.7105
+        },
+        "exceptions_by_type": {
+          "amount_mismatch": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 3,
+            "precision": 1.0,
+            "recall": 0.7
+          },
+          "charge_without_order": {
+            "tp": 2,
+            "fp": 538,
+            "fn": 0,
+            "precision": 0.0037,
+            "recall": 1.0
+          },
+          "deposit_amount_mismatch": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.0
+          },
+          "duplicate_charge": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 7,
+            "precision": 1.0,
+            "recall": 0.0
+          },
+          "order_without_charge": {
+            "tp": 13,
+            "fp": 537,
+            "fn": 0,
+            "precision": 0.0236,
+            "recall": 1.0
+          },
+          "payout_not_deposited": {
+            "tp": 1,
+            "fp": 7,
+            "fn": 0,
+            "precision": 0.125,
+            "recall": 1.0
+          },
+          "payout_total_mismatch": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "unexplained_deposit": {
+            "tp": 1,
+            "fp": 7,
+            "fn": 0,
+            "precision": 0.125,
+            "recall": 1.0
+          }
+        }
+      },
+      "n_orders": 1328,
+      "n_payouts": 29,
+      "n_true_exceptions": 38
+    },
+    "107": {
+      "payoutrec": {
+        "order_links": {
+          "tp": 1348,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "deposit_links": {
+          "tp": 27,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "exceptions": {
+          "tp": 31,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "exceptions_by_type": {
+          "amount_mismatch": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "charge_without_order": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "deposit_amount_mismatch": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "duplicate_charge": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "order_without_charge": {
+            "tp": 17,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "payout_not_deposited": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "payout_total_mismatch": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "unexplained_deposit": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          }
+        }
+      },
+      "baseline": {
+        "order_links": {
+          "tp": 792,
+          "fp": 0,
+          "fn": 556,
+          "precision": 1.0,
+          "recall": 0.5875
+        },
+        "deposit_links": {
+          "tp": 19,
+          "fp": 0,
+          "fn": 8,
+          "precision": 1.0,
+          "recall": 0.7037
+        },
+        "exceptions": {
+          "tp": 26,
+          "fp": 1128,
+          "fn": 5,
+          "precision": 0.0225,
+          "recall": 0.8387
+        },
+        "exceptions_by_type": {
+          "amount_mismatch": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "charge_without_order": {
+            "tp": 2,
+            "fp": 557,
+            "fn": 0,
+            "precision": 0.0036,
+            "recall": 1.0
+          },
+          "deposit_amount_mismatch": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "precision": 1.0,
+            "recall": 0.0
+          },
+          "duplicate_charge": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "precision": 1.0,
+            "recall": 0.0
+          },
+          "order_without_charge": {
+            "tp": 17,
+            "fp": 556,
+            "fn": 0,
+            "precision": 0.0297,
+            "recall": 1.0
+          },
+          "payout_not_deposited": {
+            "tp": 1,
+            "fp": 8,
+            "fn": 0,
+            "precision": 0.1111,
+            "recall": 1.0
+          },
+          "payout_total_mismatch": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "unexplained_deposit": {
+            "tp": 1,
+            "fp": 7,
+            "fn": 0,
+            "precision": 0.125,
+            "recall": 1.0
+          }
+        }
+      },
+      "n_orders": 1365,
+      "n_payouts": 29,
+      "n_true_exceptions": 31
+    },
+    "108": {
+      "payoutrec": {
+        "order_links": {
+          "tp": 1338,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "deposit_links": {
+          "tp": 27,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "exceptions": {
+          "tp": 40,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "exceptions_by_type": {
+          "amount_mismatch": {
+            "tp": 9,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "charge_without_order": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "deposit_amount_mismatch": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "duplicate_charge": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "order_without_charge": {
+            "tp": 16,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "payout_not_deposited": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "payout_total_mismatch": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "unexplained_deposit": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          }
+        }
+      },
+      "baseline": {
+        "order_links": {
+          "tp": 774,
+          "fp": 1,
+          "fn": 564,
+          "precision": 0.9987,
+          "recall": 0.5785
+        },
+        "deposit_links": {
+          "tp": 19,
+          "fp": 0,
+          "fn": 8,
+          "precision": 1.0,
+          "recall": 0.7037
+        },
+        "exceptions": {
+          "tp": 27,
+          "fp": 1144,
+          "fn": 13,
+          "precision": 0.0231,
+          "recall": 0.675
+        },
+        "exceptions_by_type": {
+          "amount_mismatch": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 4,
+            "precision": 1.0,
+            "recall": 0.5556
+          },
+          "charge_without_order": {
+            "tp": 2,
+            "fp": 566,
+            "fn": 0,
+            "precision": 0.0035,
+            "recall": 1.0
+          },
+          "deposit_amount_mismatch": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "precision": 1.0,
+            "recall": 0.0
+          },
+          "duplicate_charge": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 7,
+            "precision": 1.0,
+            "recall": 0.0
+          },
+          "order_without_charge": {
+            "tp": 16,
+            "fp": 563,
+            "fn": 0,
+            "precision": 0.0276,
+            "recall": 1.0
+          },
+          "payout_not_deposited": {
+            "tp": 1,
+            "fp": 8,
+            "fn": 0,
+            "precision": 0.1111,
+            "recall": 1.0
+          },
+          "payout_total_mismatch": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "unexplained_deposit": {
+            "tp": 1,
+            "fp": 7,
+            "fn": 0,
+            "precision": 0.125,
+            "recall": 1.0
+          }
+        }
+      },
+      "n_orders": 1354,
+      "n_payouts": 29,
+      "n_true_exceptions": 40
+    },
+    "109": {
+      "payoutrec": {
+        "order_links": {
+          "tp": 1323,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "deposit_links": {
+          "tp": 27,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "exceptions": {
+          "tp": 39,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "exceptions_by_type": {
+          "amount_mismatch": {
+            "tp": 8,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "charge_without_order": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "deposit_amount_mismatch": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "duplicate_charge": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "order_without_charge": {
+            "tp": 21,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "payout_not_deposited": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "unexplained_deposit": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          }
+        }
+      },
+      "baseline": {
+        "order_links": {
+          "tp": 803,
+          "fp": 0,
+          "fn": 520,
+          "precision": 1.0,
+          "recall": 0.607
+        },
+        "deposit_links": {
+          "tp": 20,
+          "fp": 0,
+          "fn": 7,
+          "precision": 1.0,
+          "recall": 0.7407
+        },
+        "exceptions": {
+          "tp": 32,
+          "fp": 1054,
+          "fn": 7,
+          "precision": 0.0295,
+          "recall": 0.8205
+        },
+        "exceptions_by_type": {
+          "amount_mismatch": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.875
+          },
+          "charge_without_order": {
+            "tp": 2,
+            "fp": 522,
+            "fn": 0,
+            "precision": 0.0038,
+            "recall": 1.0
+          },
+          "deposit_amount_mismatch": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "precision": 1.0,
+            "recall": 0.0
+          },
+          "duplicate_charge": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "precision": 1.0,
+            "recall": 0.0
+          },
+          "order_without_charge": {
+            "tp": 21,
+            "fp": 520,
+            "fn": 0,
+            "precision": 0.0388,
+            "recall": 1.0
+          },
+          "payout_not_deposited": {
+            "tp": 1,
+            "fp": 6,
+            "fn": 0,
+            "precision": 0.1429,
+            "recall": 1.0
+          },
+          "unexplained_deposit": {
+            "tp": 1,
+            "fp": 6,
+            "fn": 0,
+            "precision": 0.1429,
+            "recall": 1.0
+          }
+        }
+      },
+      "n_orders": 1344,
+      "n_payouts": 29,
+      "n_true_exceptions": 39
+    },
+    "110": {
+      "payoutrec": {
+        "order_links": {
+          "tp": 1400,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "deposit_links": {
+          "tp": 27,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "exceptions": {
+          "tp": 31,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "exceptions_by_type": {
+          "amount_mismatch": {
+            "tp": 8,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "charge_without_order": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "duplicate_charge": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "order_without_charge": {
+            "tp": 16,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "payout_not_deposited": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "payout_total_mismatch": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "unexplained_deposit": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          }
+        }
+      },
+      "baseline": {
+        "order_links": {
+          "tp": 836,
+          "fp": 0,
+          "fn": 564,
+          "precision": 1.0,
+          "recall": 0.5971
+        },
+        "deposit_links": {
+          "tp": 15,
+          "fp": 0,
+          "fn": 12,
+          "precision": 1.0,
+          "recall": 0.5556
+        },
+        "exceptions": {
+          "tp": 29,
+          "fp": 1149,
+          "fn": 2,
+          "precision": 0.0246,
+          "recall": 0.9355
+        },
+        "exceptions_by_type": {
+          "amount_mismatch": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.875
+          },
+          "charge_without_order": {
+            "tp": 2,
+            "fp": 564,
+            "fn": 0,
+            "precision": 0.0035,
+            "recall": 1.0
+          },
+          "duplicate_charge": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.0
+          },
+          "order_without_charge": {
+            "tp": 16,
+            "fp": 564,
+            "fn": 0,
+            "precision": 0.0276,
+            "recall": 1.0
+          },
+          "payout_not_deposited": {
+            "tp": 1,
+            "fp": 11,
+            "fn": 0,
+            "precision": 0.0833,
+            "recall": 1.0
+          },
+          "payout_total_mismatch": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "unexplained_deposit": {
+            "tp": 1,
+            "fp": 10,
+            "fn": 0,
+            "precision": 0.0909,
+            "recall": 1.0
+          }
+        }
+      },
+      "n_orders": 1416,
+      "n_payouts": 29,
+      "n_true_exceptions": 31
+    }
+  },
+  "aggregate": {
+    "payoutrec": {
+      "deposit_links": {
+        "tp": 270,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "exc:amount_mismatch": {
+        "tp": 75,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "exc:charge_without_order": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "exc:deposit_amount_mismatch": {
+        "tp": 11,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "exc:duplicate_charge": {
+        "tp": 50,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "exc:order_without_charge": {
+        "tp": 148,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "exc:payout_not_deposited": {
+        "tp": 10,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "exc:payout_total_mismatch": {
+        "tp": 15,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "exc:unexplained_deposit": {
+        "tp": 10,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "exceptions": {
+        "tp": 339,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "order_links": {
+        "tp": 13494,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      }
+    },
+    "baseline": {
+      "deposit_links": {
+        "tp": 190,
+        "fp": 0,
+        "fn": 80,
+        "precision": 1.0,
+        "recall": 0.7037
+      },
+      "exc:amount_mismatch": {
+        "tp": 52,
+        "fp": 0,
+        "fn": 23,
+        "precision": 1.0,
+        "recall": 0.6933
+      },
+      "exc:charge_without_order": {
+        "tp": 20,
+        "fp": 5472,
+        "fn": 0,
+        "precision": 0.0036,
+        "recall": 1.0
+      },
+      "exc:deposit_amount_mismatch": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 11,
+        "precision": 1.0,
+        "recall": 0.0
+      },
+      "exc:duplicate_charge": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 50,
+        "precision": 1.0,
+        "recall": 0.0
+      },
+      "exc:order_without_charge": {
+        "tp": 148,
+        "fp": 5456,
+        "fn": 0,
+        "precision": 0.0264,
+        "recall": 1.0
+      },
+      "exc:payout_not_deposited": {
+        "tp": 10,
+        "fp": 71,
+        "fn": 0,
+        "precision": 0.1235,
+        "recall": 1.0
+      },
+      "exc:payout_total_mismatch": {
+        "tp": 15,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "exc:unexplained_deposit": {
+        "tp": 10,
+        "fp": 67,
+        "fn": 0,
+        "precision": 0.1299,
+        "recall": 1.0
+      },
+      "exceptions": {
+        "tp": 255,
+        "fp": 11066,
+        "fn": 84,
+        "precision": 0.0225,
+        "recall": 0.7522
+      },
+      "order_links": {
+        "tp": 8037,
+        "fp": 1,
+        "fn": 5457,
+        "precision": 0.9999,
+        "recall": 0.5956
+      }
+    }
+  }
+}

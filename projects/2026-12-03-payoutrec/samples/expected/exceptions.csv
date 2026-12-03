@@ -1,0 +1,13 @@
+type,key,amount_cents,detail
+amount_mismatch,ORD-000089,-678,order 8000 vs charge 7322 (txn_000091)
+charge_without_order,txn_000151,5000,reference 'ORD-963587' matches no order and no customer/time candidate
+charge_without_order,txn_000152,5000,reference 'ORD-970438' matches no order and no customer/time candidate
+deposit_amount_mismatch,po_UhBmxozhKcy8u8,-1500,payout 16387 vs bank 14887 on BL00027
+deposit_amount_mismatch,po_xBNZNRQk7yT0T2,-1500,payout 22213 vs bank 20713 on BL00002
+duplicate_charge,ORD-000109,10000,"charged 2 times: txn_000111, txn_000112"
+order_without_charge,ORD-000058,10000,no processor charge found
+order_without_charge,ORD-000111,1500,no processor charge found
+payout_not_deposited,po_LjnwpReXHBloC8,27583,"expected 2026-10-05 (+3 business days), no matching credit by 2026-10-15"
+payout_total_mismatch,po_I73ouu8lcB5PBy,2252,payout 38782 vs 7 exported txns netting 36530
+payout_total_mismatch,po_QeKF56EovAqnxB,-709,payout 13796 vs 2 exported txns netting 14505
+unexplained_deposit,BL00029,40788,processor credit 'STRIPE TRANSFER ST-YEHEREER' matches no payout

@@ -1,0 +1,6 @@
+{
+  "as_of": "2026-10-15",
+  "processor_pattern": "\\bSTRIPE\\b",
+  "max_posting_lag_bdays": 3,
+  "fallback_window_minutes": 15
+}

@@ -1,0 +1,56 @@
+{
+  "loaded": {
+    "orders": 147,
+    "txns": 152,
+    "payouts": 29,
+    "bank": 46,
+    "rejects": 0
+  },
+  "orders_linked": 145,
+  "order_link_methods": {
+    "customer_time": 58,
+    "reference": 87
+  },
+  "payouts_by_status": {
+    "deposited": 27,
+    "in_transit": 1,
+    "missing": 1
+  },
+  "deposit_link_methods": {
+    "amount_window": 17,
+    "batched": 6,
+    "reference": 4
+  },
+  "exceptions_by_type": {
+    "amount_mismatch": 1,
+    "charge_without_order": 2,
+    "deposit_amount_mismatch": 2,
+    "duplicate_charge": 1,
+    "order_without_charge": 2,
+    "payout_not_deposited": 1,
+    "payout_total_mismatch": 2,
+    "unexplained_deposit": 1
+  },
+  "waterfall_cents": {
+    "gross_charges": 975822,
+    "refunds": -25691,
+    "disputes": -5000,
+    "fees": -34240,
+    "net_activity": 910891,
+    "net_in_payouts": 886715,
+    "unpaid_balance": 24176,
+    "payout_adjustments_unexplained": 1543,
+    "paid_out": 888258,
+    "deposited_payouts": 846655,
+    "in_transit": 14020,
+    "missing_or_ambiguous": 27583,
+    "bank_credited_for_payouts": 843655,
+    "deposit_shortfall": -3000,
+    "checks": {
+      "activity_components": true,
+      "activity_split": true,
+      "payouts_explained": true,
+      "payout_status_complete": true
+    }
+  }
+}
