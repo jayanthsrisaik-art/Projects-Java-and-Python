@@ -1,0 +1,13 @@
+ballot_id,rank1,rank2
+t-01,Ash,Elm
+t-02,Ash,Elm
+t-03,Ash,Fir
+t-04,Elm,Ash
+t-05,Elm,Ash
+t-06,Elm,Fir
+t-07,Fir,Elm
+t-08,Fir,Elm
+t-09,Fir,Ash
+t-10,Gum,Fir
+t-11,Gum,Elm
+t-12,Gum,

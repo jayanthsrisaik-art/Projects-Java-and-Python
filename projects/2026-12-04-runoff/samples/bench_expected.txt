@@ -1,0 +1,5 @@
+[1] oracle cross-check: 5000 random elections, 15434 rounds, mismatches=0, tie-breaks previous_round=1207 lot=3501
+[2] store: 240 concurrent requests for 60 tokens -> accepted 60, ballots stored 60, extra ballots 0
+[2] naive: 240 concurrent requests for 60 tokens -> accepted 240, ballots stored 240, extra ballots 180
+[3] spatial 2-D, 5 candidates, 301 voters, rank up to 5: 1000 elections; IRV != plurality in 278; Condorcet winner exists in 997; IRV misses it in 137, plurality misses it in 341; mean exhausted share in final round 0.0%
+[3] spatial 2-D, 5 candidates, 301 voters, rank up to 2: 1000 elections; IRV != plurality in 208; Condorcet winner exists in 957; IRV misses it in 73, plurality misses it in 223; mean exhausted share in final round 10.7%

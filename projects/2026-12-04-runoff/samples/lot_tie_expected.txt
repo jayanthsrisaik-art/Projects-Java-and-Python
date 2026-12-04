@@ -1,0 +1,19 @@
+ballots: 12  (undervotes, no marks: 0)
+rules: max consecutive skips=1, overvote exhausts, tie-break seed='demo'
+
+                                 R1     R2     R3
+Ash                               3      3      -
+Elm                               3      4      6
+Fir                               3      4      5
+Gum                               3      -      -
+exhausted:overvote                0      0      0
+exhausted:skipped                 0      0      0
+exhausted:no_more_rankings        0      1      1
+continuing                       12     11     11
+to win (>50%)                     7      6      6
+
+round 1: eliminate Gum [tie Ash, Elm, Fir, Gum; decided by lot among Ash, Elm, Fir, Gum] -> Elm +1, Fir +1, no_more_rankings +1
+round 2: eliminate Ash -> Elm +2, Fir +1
+WINNER: Elm with 6 of 11 continuing ballots in round 3
+first-choice plurality leader: tie
+Condorcet winner: Elm

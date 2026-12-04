@@ -1,0 +1,19 @@
+ballots: 49  (undervotes, no marks: 1)
+rules: max consecutive skips=1, overvote exhausts, tie-break seed='council-2026'
+
+                                 R1     R2     R3
+Alder                            14     14     20
+Birch                            12     22     25
+Cedar                            10      -      -
+Dogwood                          11     11      -
+exhausted:overvote                1      1      2
+exhausted:skipped                 0      0      1
+exhausted:no_more_rankings        0      0      0
+continuing                       47     47     45
+to win (>50%)                    24     24     23
+
+round 1: eliminate Cedar -> Birch +10
+round 2: eliminate Dogwood -> Alder +6, Birch +3, overvote +1, skipped +1
+WINNER: Birch with 25 of 45 continuing ballots in round 3
+first-choice plurality leader: Alder
+Condorcet winner: none (cycle or tie)

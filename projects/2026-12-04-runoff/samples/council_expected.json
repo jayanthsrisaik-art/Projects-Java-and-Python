@@ -1,0 +1,102 @@
+{
+  "candidates": [
+    "Alder",
+    "Birch",
+    "Cedar",
+    "Dogwood"
+  ],
+  "winner": "Birch",
+  "ballots_total": 49,
+  "undervotes": 1,
+  "rules": {
+    "max_skips": 1,
+    "tiebreak_seed": "council-2026"
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "tallies": {
+        "Alder": 14,
+        "Birch": 12,
+        "Cedar": 10,
+        "Dogwood": 11
+      },
+      "continuing_ballots": 47,
+      "threshold": 24,
+      "exhausted": {
+        "overvote": 1,
+        "skipped": 0,
+        "no_more_rankings": 0
+      },
+      "eliminated": "Cedar",
+      "tiebreak": null,
+      "transfers": {
+        "Birch": 10
+      }
+    },
+    {
+      "round": 2,
+      "tallies": {
+        "Alder": 14,
+        "Birch": 22,
+        "Dogwood": 11
+      },
+      "continuing_ballots": 47,
+      "threshold": 24,
+      "exhausted": {
+        "overvote": 1,
+        "skipped": 0,
+        "no_more_rankings": 0
+      },
+      "eliminated": "Dogwood",
+      "tiebreak": null,
+      "transfers": {
+        "Alder": 6,
+        "Birch": 3,
+        "overvote": 1,
+        "skipped": 1
+      }
+    },
+    {
+      "round": 3,
+      "tallies": {
+        "Alder": 20,
+        "Birch": 25
+      },
+      "continuing_ballots": 45,
+      "threshold": 23,
+      "exhausted": {
+        "overvote": 2,
+        "skipped": 1,
+        "no_more_rankings": 0
+      },
+      "eliminated": null,
+      "tiebreak": null,
+      "transfers": {}
+    }
+  ],
+  "plurality_winner": "Alder",
+  "condorcet_winner": null,
+  "pairwise": {
+    "Alder": {
+      "Birch": 20,
+      "Cedar": 20,
+      "Dogwood": 29
+    },
+    "Birch": {
+      "Alder": 25,
+      "Cedar": 35,
+      "Dogwood": 22
+    },
+    "Cedar": {
+      "Alder": 22,
+      "Birch": 10,
+      "Dogwood": 22
+    },
+    "Dogwood": {
+      "Alder": 11,
+      "Birch": 25,
+      "Cedar": 25
+    }
+  }
+}
