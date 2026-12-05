@@ -1,0 +1,318 @@
+[
+  {
+    "id": "kestrel#0",
+    "tokens": 49,
+    "spans": [
+      [
+        0,
+        330
+      ]
+    ],
+    "prefix": "Kestrel Operations Guide",
+    "body": "# Kestrel Operations Guide\n\nThis guide describes how to operate Kestrel in production. It covers configuration defaults, troubleshooting steps and restart procedures for each component. Values listed here are the shipped defaults; site overrides take precedence. Read the component sections before changing any setting in Kestrel."
+  },
+  {
+    "id": "kestrel#1",
+    "tokens": 90,
+    "spans": [
+      [
+        332,
+        863
+      ]
+    ],
+    "prefix": "Kestrel Operations Guide > Http gateway",
+    "body": "## Http gateway\n\nThe HTTP gateway writes structured logs that include a request identifier and the caller. Most incidents involving the HTTP gateway are caused by exhausted connection limits. The HTTP gateway is deployed as a stateless set of replicas behind the internal load balancer. In this deployment the HTTP gateway listens on port 11404. The HTTP gateway exposes a readiness probe that the orchestrator checks before routing traffic. Capacity for the HTTP gateway is planned quarterly using the previous peak as a baseline."
+  },
+  {
+    "id": "kestrel#2",
+    "tokens": 135,
+    "spans": [
+      [
+        865,
+        1579
+      ]
+    ],
+    "prefix": "Kestrel Operations Guide > Http gateway > Configuration",
+    "body": "### Configuration\n\nThe table lists the shipped defaults for the HTTP gateway.\n\n| Parameter | Default | Notes |\n|---|---|---|\n| `batch_size` | 1916 | Shared by all tenants. |\n| `max_payload_kb` | 14888KB | Tune together with the retry budget. |\n| `tls_handshake_ms` | 7040ms | Applies per node. |\n| `queue_depth` | 36749 | Applies per node. |\n| `max_connections` | 1944 | Reloaded without restart. |\n| `backoff_base_ms` | 58ms | Applies per node. |\n| `flush_interval_ms` | 5377ms | Applies per node. |\n| `idle_timeout_s` | 564s | Shared by all tenants. |\n| `pool_size` | 133 | Applies per node. |\n| `timeout_ms` | 29380ms | Set to the vendor recommendation. |\n| `health_interval_s` | 213s | Shared by all tenants. |"
+  },
+  {
+    "id": "kestrel#3",
+    "tokens": 37,
+    "spans": [
+      [
+        944,
+        989
+      ],
+      [
+        1580,
+        1689
+      ]
+    ],
+    "prefix": "Kestrel Operations Guide > Http gateway > Configuration",
+    "body": "| Parameter | Default | Notes |\n|---|---|---|\n| `max_retries` | 10 | Shared by all tenants. |\n| `worker_threads` | 47 | Set to the vendor recommendation. |"
+  },
+  {
+    "id": "kestrel#4",
+    "tokens": 57,
+    "spans": [
+      [
+        1691,
+        2003
+      ]
+    ],
+    "prefix": "Kestrel Operations Guide > Http gateway > Troubleshooting",
+    "body": "### Troubleshooting\n\n1. Capture a thread dump before restarting anything.\n2. Escalate to the owning team if errors persist for fifteen minutes.\n3. Look for configuration changes merged in the last hour.\n4. Drain one replica and watch whether errors follow it.\n5. Verify that upstream dependencies report healthy."
+  },
+  {
+    "id": "kestrel#5",
+    "tokens": 30,
+    "spans": [
+      [
+        2005,
+        2152
+      ]
+    ],
+    "prefix": "Kestrel Operations Guide > Http gateway > Restart",
+    "body": "### Restart\n\nRestart the HTTP gateway with a graceful drain so in-flight requests complete:\n\n```\nkestrelctl restart gateway --grace 90s --drain\n```"
+  },
+  {
+    "id": "kestrel#6",
+    "tokens": 86,
+    "spans": [
+      [
+        2154,
+        2677
+      ]
+    ],
+    "prefix": "Kestrel Operations Guide > Database pool",
+    "body": "## Database pool\n\nConfiguration for the database pool lives in the shared settings repository. The database pool exposes a readiness probe that the orchestrator checks before routing traffic. Capacity for the database pool is planned quarterly using the previous peak as a baseline. In this deployment the database pool listens on port 59987. Alerts for the database pool page the on-call engineer after five minutes of sustained errors. Most incidents involving the database pool are caused by exhausted connection limits."
+  },
+  {
+    "id": "kestrel#7",
+    "tokens": 133,
+    "spans": [
+      [
+        2679,
+        3404
+      ]
+    ],
+    "prefix": "Kestrel Operations Guide > Database pool > Configuration",
+    "body": "### Configuration\n\nThe table lists the shipped defaults for the database pool.\n\n| Parameter | Default | Notes |\n|---|---|---|\n| `worker_threads` | 35 | Set to the vendor recommendation. |\n| `tls_handshake_ms` | 5171ms | Requires a restart to change. |\n| `queue_depth` | 62757 | Tune together with the retry budget. |\n| `flush_interval_ms` | 5159ms | Reloaded without restart. |\n| `backoff_base_ms` | 1011ms | Shared by all tenants. |\n| `buffer_kb` | 3830KB | Lower values fail faster. |\n| `max_connections` | 2807 | Raise this under sustained load. |\n| `batch_size` | 1866 | Reloaded without restart. |\n| `health_interval_s` | 55s | Raise this under sustained load. |\n| `max_retries` | 10 | Raise this under sustained load. |"
+  },
+  {
+    "id": "kestrel#8",
+    "tokens": 71,
+    "spans": [
+      [
+        3406,
+        3790
+      ]
+    ],
+    "prefix": "Kestrel Operations Guide > Database pool > Troubleshooting",
+    "body": "### Troubleshooting\n\n1. Look for configuration changes merged in the last hour.\n2. Compare latency against the previous day at the same time.\n3. Verify that upstream dependencies report healthy.\n4. Escalate to the owning team if errors persist for fifteen minutes.\n5. Check the recent error rate on the database pool dashboard.\n6. Drain one replica and watch whether errors follow it."
+  },
+  {
+    "id": "kestrel#9",
+    "tokens": 30,
+    "spans": [
+      [
+        3792,
+        3938
+      ]
+    ],
+    "prefix": "Kestrel Operations Guide > Database pool > Restart",
+    "body": "### Restart\n\nRestart the database pool with a graceful drain so in-flight requests complete:\n\n```\nkestrelctl restart dbpool --grace 5s --drain\n```"
+  },
+  {
+    "id": "kestrel#10",
+    "tokens": 85,
+    "spans": [
+      [
+        3940,
+        4465
+      ]
+    ],
+    "prefix": "Kestrel Operations Guide > Search indexer",
+    "body": "## Search indexer\n\nThe search indexer is deployed as a stateless set of replicas behind the internal load balancer. Capacity for the search indexer is planned quarterly using the previous peak as a baseline. Configuration for the search indexer lives in the shared settings repository. In this deployment the search indexer listens on port 45115. Operators should review the search indexer dashboards after every configuration change. During maintenance windows the search indexer keeps serving reads while writes are queued."
+  },
+  {
+    "id": "kestrel#11",
+    "tokens": 109,
+    "spans": [
+      [
+        4467,
+        5045
+      ]
+    ],
+    "prefix": "Kestrel Operations Guide > Search indexer > Configuration",
+    "body": "### Configuration\n\nThe table lists the shipped defaults for the search indexer.\n\n| Parameter | Default | Notes |\n|---|---|---|\n| `max_retries` | 3 | Applies per node. |\n| `health_interval_s` | 268s | Raise this under sustained load. |\n| `timeout_ms` | 12734ms | Raise this under sustained load. |\n| `tls_handshake_ms` | 4160ms | Applies per node. |\n| `backoff_base_ms` | 1998ms | Raise this under sustained load. |\n| `max_connections` | 44 | Shared by all tenants. |\n| `idle_timeout_s` | 2525s | Lower values fail faster. |\n| `max_payload_kb` | 4702KB | Shared by all tenants. |"
+  },
+  {
+    "id": "kestrel#12",
+    "tokens": 69,
+    "spans": [
+      [
+        5047,
+        5428
+      ]
+    ],
+    "prefix": "Kestrel Operations Guide > Search indexer > Troubleshooting",
+    "body": "### Troubleshooting\n\n1. Verify that upstream dependencies report healthy.\n2. Escalate to the owning team if errors persist for fifteen minutes.\n3. Check the recent error rate on the search indexer dashboard.\n4. Compare latency against the previous day at the same time.\n5. Look for configuration changes merged in the last hour.\n6. Capture a thread dump before restarting anything."
+  },
+  {
+    "id": "kestrel#13",
+    "tokens": 30,
+    "spans": [
+      [
+        5430,
+        5579
+      ]
+    ],
+    "prefix": "Kestrel Operations Guide > Search indexer > Restart",
+    "body": "### Restart\n\nRestart the search indexer with a graceful drain so in-flight requests complete:\n\n```\nkestrelctl restart indexer --grace 90s --drain\n```"
+  },
+  {
+    "id": "kestrel#14",
+    "tokens": 86,
+    "spans": [
+      [
+        5581,
+        6086
+      ]
+    ],
+    "prefix": "Kestrel Operations Guide > Cache tier",
+    "body": "## Cache tier\n\nMost incidents involving the cache tier are caused by exhausted connection limits. Operators should review the cache tier dashboards after every configuration change. Capacity for the cache tier is planned quarterly using the previous peak as a baseline. In this deployment the cache tier listens on port 2611. During maintenance windows the cache tier keeps serving reads while writes are queued. The cache tier is deployed as a stateless set of replicas behind the internal load balancer."
+  },
+  {
+    "id": "kestrel#15",
+    "tokens": 119,
+    "spans": [
+      [
+        6088,
+        6718
+      ]
+    ],
+    "prefix": "Kestrel Operations Guide > Cache tier > Configuration",
+    "body": "### Configuration\n\nThe table lists the shipped defaults for the cache tier.\n\n| Parameter | Default | Notes |\n|---|---|---|\n| `queue_depth` | 16996 | Requires a restart to change. |\n| `worker_threads` | 54 | Raise this under sustained load. |\n| `batch_size` | 1440 | Applies per node. |\n| `flush_interval_ms` | 980ms | Requires a restart to change. |\n| `health_interval_s` | 18s | Applies per node. |\n| `max_connections` | 1330 | Applies per node. |\n| `pool_size` | 26 | Set to the vendor recommendation. |\n| `tls_handshake_ms` | 3895ms | Raise this under sustained load. |\n| `backoff_base_ms` | 515ms | Reloaded without restart. |"
+  },
+  {
+    "id": "kestrel#16",
+    "tokens": 68,
+    "spans": [
+      [
+        6720,
+        7094
+      ]
+    ],
+    "prefix": "Kestrel Operations Guide > Cache tier > Troubleshooting",
+    "body": "### Troubleshooting\n\n1. Look for configuration changes merged in the last hour.\n2. Escalate to the owning team if errors persist for fifteen minutes.\n3. Capture a thread dump before restarting anything.\n4. Compare latency against the previous day at the same time.\n5. Verify that upstream dependencies report healthy.\n6. Drain one replica and watch whether errors follow it."
+  },
+  {
+    "id": "kestrel#17",
+    "tokens": 30,
+    "spans": [
+      [
+        7096,
+        7239
+      ]
+    ],
+    "prefix": "Kestrel Operations Guide > Cache tier > Restart",
+    "body": "### Restart\n\nRestart the cache tier with a graceful drain so in-flight requests complete:\n\n```\nkestrelctl restart cache --grace 30s --drain\n```"
+  },
+  {
+    "id": "kestrel#18",
+    "tokens": 88,
+    "spans": [
+      [
+        7241,
+        7755
+      ]
+    ],
+    "prefix": "Kestrel Operations Guide > Object store",
+    "body": "## Object store\n\nConfiguration for the object store lives in the shared settings repository. The object store is deployed as a stateless set of replicas behind the internal load balancer. Changes to the object store are rolled out region by region to limit the blast radius. In this deployment the object store listens on port 27811. The object store exposes a readiness probe that the orchestrator checks before routing traffic. Most incidents involving the object store are caused by exhausted connection limits."
+  },
+  {
+    "id": "kestrel#19",
+    "tokens": 112,
+    "spans": [
+      [
+        7757,
+        8365
+      ]
+    ],
+    "prefix": "Kestrel Operations Guide > Object store > Configuration",
+    "body": "### Configuration\n\nThe table lists the shipped defaults for the object store.\n\n| Parameter | Default | Notes |\n|---|---|---|\n| `queue_depth` | 49206 | Reloaded without restart. |\n| `tls_handshake_ms` | 1823ms | Reloaded without restart. |\n| `max_retries` | 1 | Set to the vendor recommendation. |\n| `buffer_kb` | 1863KB | Requires a restart to change. |\n| `max_payload_kb` | 8790KB | Tune together with the retry budget. |\n| `worker_threads` | 28 | Reloaded without restart. |\n| `timeout_ms` | 23985ms | Tune together with the retry budget. |\n| `health_interval_s` | 218s | Raise this under sustained load. |"
+  },
+  {
+    "id": "kestrel#20",
+    "tokens": 50,
+    "spans": [
+      [
+        8367,
+        8621
+      ]
+    ],
+    "prefix": "Kestrel Operations Guide > Object store > Troubleshooting",
+    "body": "### Troubleshooting\n\n1. Check the recent error rate on the object store dashboard.\n2. Capture a thread dump before restarting anything.\n3. Drain one replica and watch whether errors follow it.\n4. Compare latency against the previous day at the same time."
+  },
+  {
+    "id": "kestrel#21",
+    "tokens": 30,
+    "spans": [
+      [
+        8623,
+        8767
+      ]
+    ],
+    "prefix": "Kestrel Operations Guide > Object store > Restart",
+    "body": "### Restart\n\nRestart the object store with a graceful drain so in-flight requests complete:\n\n```\nkestrelctl restart store --grace 5s --drain\n```"
+  },
+  {
+    "id": "kestrel#22",
+    "tokens": 87,
+    "spans": [
+      [
+        8769,
+        9284
+      ]
+    ],
+    "prefix": "Kestrel Operations Guide > Job scheduler",
+    "body": "## Job scheduler\n\nConfiguration for the job scheduler lives in the shared settings repository. Operators should review the job scheduler dashboards after every configuration change. Capacity for the job scheduler is planned quarterly using the previous peak as a baseline. In this deployment the job scheduler listens on port 62133. Changes to the job scheduler are rolled out region by region to limit the blast radius. Alerts for the job scheduler page the on-call engineer after five minutes of sustained errors."
+  },
+  {
+    "id": "kestrel#23",
+    "tokens": 133,
+    "spans": [
+      [
+        9286,
+        10003
+      ]
+    ],
+    "prefix": "Kestrel Operations Guide > Job scheduler > Configuration",
+    "body": "### Configuration\n\nThe table lists the shipped defaults for the job scheduler.\n\n| Parameter | Default | Notes |\n|---|---|---|\n| `timeout_ms` | 26709ms | Set to the vendor recommendation. |\n| `backoff_base_ms` | 132ms | Tune together with the retry budget. |\n| `batch_size` | 1313 | Set to the vendor recommendation. |\n| `max_retries` | 8 | Reloaded without restart. |\n| `max_payload_kb` | 14590KB | Lower values fail faster. |\n| `idle_timeout_s` | 26s | Requires a restart to change. |\n| `buffer_kb` | 102KB | Shared by all tenants. |\n| `tls_handshake_ms` | 5110ms | Lower values fail faster. |\n| `max_connections` | 1805 | Set to the vendor recommendation. |\n| `health_interval_s` | 99s | Lower values fail faster. |"
+  },
+  {
+    "id": "kestrel#24",
+    "tokens": 59,
+    "spans": [
+      [
+        10005,
+        10319
+      ]
+    ],
+    "prefix": "Kestrel Operations Guide > Job scheduler > Troubleshooting",
+    "body": "### Troubleshooting\n\n1. Look for configuration changes merged in the last hour.\n2. Compare latency against the previous day at the same time.\n3. Drain one replica and watch whether errors follow it.\n4. Check the recent error rate on the job scheduler dashboard.\n5. Verify that upstream dependencies report healthy."
+  },
+  {
+    "id": "kestrel#25",
+    "tokens": 30,
+    "spans": [
+      [
+        10321,
+        10471
+      ]
+    ],
+    "prefix": "Kestrel Operations Guide > Job scheduler > Restart",
+    "body": "### Restart\n\nRestart the job scheduler with a graceful drain so in-flight requests complete:\n\n```\nkestrelctl restart scheduler --grace 10s --drain\n```"
+  }
+]

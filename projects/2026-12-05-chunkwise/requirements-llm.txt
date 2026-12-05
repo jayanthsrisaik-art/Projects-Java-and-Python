@@ -1,0 +1,2 @@
+# Optional: answer with Claude instead of the offline reader (`--llm claude`).
+anthropic>=0.80
