@@ -1,0 +1,74 @@
+[
+ {
+  "source": "estimated",
+  "annual_usd": {
+   "low": 141956.92,
+   "mid": 175763.32,
+   "high": 204117.33
+  },
+  "interval_coverage_target": 0.8,
+  "parsed": {
+   "status": "undisclosed",
+   "kind": null,
+   "min": null,
+   "max": null,
+   "currency": null,
+   "period": null,
+   "annual_usd_min": null,
+   "annual_usd_max": null,
+   "annual_usd_mid": null,
+   "confidence": 0.0,
+   "notes": [
+    "no_amount"
+   ]
+  }
+ },
+ {
+  "source": "disclosed",
+  "annual_usd": {
+   "low": 120000.0,
+   "mid": 130000.0,
+   "high": 140000.0
+  },
+  "parsed": {
+   "status": "parsed",
+   "kind": "range",
+   "min": 120000.0,
+   "max": 140000.0,
+   "currency": "USD",
+   "period": "year",
+   "annual_usd_min": 120000.0,
+   "annual_usd_max": 140000.0,
+   "annual_usd_mid": 130000.0,
+   "confidence": 1.0,
+   "notes": [
+    "ignored_non_pay_number",
+    "period_inferred"
+   ]
+  }
+ },
+ {
+  "source": "estimated_with_bound",
+  "annual_usd": {
+   "low": 52577.32,
+   "mid": 65098.38,
+   "high": 75600.0
+  },
+  "interval_coverage_target": 0.8,
+  "parsed": {
+   "status": "parsed",
+   "kind": "up_to",
+   "min": null,
+   "max": 70000.0,
+   "currency": "EUR",
+   "period": "year",
+   "annual_usd_min": null,
+   "annual_usd_max": 75600.0,
+   "annual_usd_mid": null,
+   "confidence": 1.0,
+   "notes": [
+    "period_inferred"
+   ]
+  }
+ }
+]

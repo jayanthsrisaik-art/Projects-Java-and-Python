@@ -1,0 +1,151 @@
+{
+ "build_stats": {
+  "postings": 21,
+  "jobs": 12,
+  "salary_undisclosed": 8,
+  "salary_parsed": 13,
+  "jobs_with_salary": 8,
+  "salary_conflicts": 0
+ },
+ "dedupe_vs_truth": {
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "pred_clusters": 12,
+  "true_clusters": 12
+ },
+ "jobs": [
+  {
+   "job_id": "job-p23-00000",
+   "company": "Morarivex Health",
+   "title_norm": "customer support specialist",
+   "location": "San Francisco, CA",
+   "n_postings": 2,
+   "salary_kind": null,
+   "annual_usd_min": null,
+   "annual_usd_max": null,
+   "annual_usd_mid": null
+  },
+  {
+   "job_id": "job-p23-00002",
+   "company": "Zelquintor Labs",
+   "title_norm": "senior software engineer",
+   "location": "Remote (US)",
+   "n_postings": 1,
+   "salary_kind": "range",
+   "annual_usd_min": 142000.0,
+   "annual_usd_max": 169000.0,
+   "annual_usd_mid": 155500.0
+  },
+  {
+   "job_id": "job-p23-00003",
+   "company": "MORARIVEX HEALTH",
+   "title_norm": "senior warehouse associate",
+   "location": "San Francisco, CA",
+   "n_postings": 1,
+   "salary_kind": "range",
+   "annual_usd_min": 57200.0,
+   "annual_usd_max": 64480.0,
+   "annual_usd_mid": 60840.0
+  },
+  {
+   "job_id": "job-p23-00004",
+   "company": "Fenkaital Ltd",
+   "title_norm": "lead sales representative",
+   "location": "London",
+   "n_postings": 4,
+   "salary_kind": "range",
+   "annual_usd_min": 85090.0,
+   "annual_usd_max": 92710.0,
+   "annual_usd_mid": 88900.0
+  },
+  {
+   "job_id": "job-p23-00008",
+   "company": "Zelquintor Labs",
+   "title_norm": "customer support specialist",
+   "location": "Remote (US)",
+   "n_postings": 2,
+   "salary_kind": null,
+   "annual_usd_min": null,
+   "annual_usd_max": null,
+   "annual_usd_mid": null
+  },
+  {
+   "job_id": "job-p23-00010",
+   "company": "Fenkaital Ltd",
+   "title_norm": "senior marketing manager",
+   "location": "Manchester",
+   "n_postings": 1,
+   "salary_kind": "single",
+   "annual_usd_min": 81280.0,
+   "annual_usd_max": 81280.0,
+   "annual_usd_mid": 81280.0
+  },
+  {
+   "job_id": "job-p23-00011",
+   "company": "Zeltalmor Corp",
+   "title_norm": "junior software engineer",
+   "location": "Remote (US)",
+   "n_postings": 2,
+   "salary_kind": "range",
+   "annual_usd_min": 93000.0,
+   "annual_usd_max": 107000.0,
+   "annual_usd_mid": 100000.0
+  },
+  {
+   "job_id": "job-p23-00013",
+   "company": "Morkaikai Inc",
+   "title_norm": "junior data engineer",
+   "location": "Austin, TX",
+   "n_postings": 2,
+   "salary_kind": "range",
+   "annual_usd_min": 90000.0,
+   "annual_usd_max": 120000.0,
+   "annual_usd_mid": 105000.0
+  },
+  {
+   "job_id": "job-p23-00015",
+   "company": "Zelquintor Labs",
+   "title_norm": "devops engineer",
+   "location": "Remote (US)",
+   "n_postings": 1,
+   "salary_kind": "range",
+   "annual_usd_min": 128000.0,
+   "annual_usd_max": 159000.0,
+   "annual_usd_mid": 143500.0
+  },
+  {
+   "job_id": "job-p23-00016",
+   "company": "Fenkaital Ltd",
+   "title_norm": "data analyst",
+   "location": "Manchester",
+   "n_postings": 2,
+   "salary_kind": null,
+   "annual_usd_min": null,
+   "annual_usd_max": null,
+   "annual_usd_mid": null
+  },
+  {
+   "job_id": "job-p23-00018",
+   "company": "Taltalari BV 0",
+   "title_norm": "ux designer",
+   "location": "Amsterdam",
+   "n_postings": 2,
+   "salary_kind": null,
+   "annual_usd_min": null,
+   "annual_usd_max": null,
+   "annual_usd_mid": null
+  },
+  {
+   "job_id": "job-p23-00020",
+   "company": "Zelquintor Labs",
+   "title_norm": "registered nurse",
+   "location": "Remote (US)",
+   "n_postings": 1,
+   "salary_kind": "range",
+   "annual_usd_min": 89000.0,
+   "annual_usd_max": 111000.0,
+   "annual_usd_mid": 100000.0
+  }
+ ]
+}

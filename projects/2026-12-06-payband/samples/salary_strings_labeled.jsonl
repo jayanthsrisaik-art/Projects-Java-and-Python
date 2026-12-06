@@ -1,0 +1,40 @@
+{"text": "$65,000.00 - $80,000.00 a year", "country": "US", "expected": {"status": "parsed", "kind": "range", "min": 65000, "max": 80000, "currency": "USD", "period": "year"}}
+{"text": "Pay: $19.00 - $23.50 per hour", "country": "US", "expected": {"status": "parsed", "kind": "range", "min": 19, "max": 23.5, "currency": "USD", "period": "hour"}}
+{"text": "$145K - $175K/yr + equity", "country": "US", "expected": {"status": "parsed", "kind": "range", "min": 145000, "max": 175000, "currency": "USD", "period": "year"}}
+{"text": "USD 200k–240k base", "country": "US", "expected": {"status": "parsed", "kind": "range", "min": 200000, "max": 240000, "currency": "USD", "period": "year"}}
+{"text": "Salary range: 98,000 to 120,000 USD annually", "country": "US", "expected": {"status": "parsed", "kind": "range", "min": 98000, "max": 120000, "currency": "USD", "period": "year"}}
+{"text": "$5,000 - $6,500 per month", "country": "US", "expected": {"status": "parsed", "kind": "range", "min": 5000, "max": 6500, "currency": "USD", "period": "month"}}
+{"text": "$1,200/week", "country": "US", "expected": {"status": "parsed", "kind": "single", "min": 1200, "max": 1200, "currency": "USD", "period": "week"}}
+{"text": "Starting at $21/hour", "country": "US", "expected": {"status": "parsed", "kind": "from", "min": 21, "max": null, "currency": "USD", "period": "hour"}}
+{"text": "Up to $95k DOE", "country": "US", "expected": {"status": "parsed", "kind": "up_to", "min": null, "max": 95000, "currency": "USD", "period": "year"}}
+{"text": "$110,000+ depending on experience", "country": "US", "expected": {"status": "parsed", "kind": "from", "min": 110000, "max": null, "currency": "USD", "period": "year"}}
+{"text": "Competitive pay, 401(k), dental", "country": "US", "expected": {"status": "undisclosed"}}
+{"text": "$60,000 - $70,000 + 401k + 3 weeks PTO", "country": "US", "expected": {"status": "parsed", "kind": "range", "min": 60000, "max": 70000, "currency": "USD", "period": "year"}}
+{"text": "£28,000 - £32,000 per annum, 37.5 hours per week", "country": "GB", "expected": {"status": "parsed", "kind": "range", "min": 28000, "max": 32000, "currency": "GBP", "period": "year"}}
+{"text": "£40k - £50k + benefits", "country": "GB", "expected": {"status": "parsed", "kind": "range", "min": 40000, "max": 50000, "currency": "GBP", "period": "year"}}
+{"text": "£11.44 per hour", "country": "GB", "expected": {"status": "parsed", "kind": "single", "min": 11.44, "max": 11.44, "currency": "GBP", "period": "hour"}}
+{"text": "£600 - £700 p/d inside IR35", "country": "GB", "expected": {"status": "parsed", "kind": "range", "min": 600, "max": 700, "currency": "GBP", "period": "day"}}
+{"text": "Up to £85,000 + 15% bonus", "country": "GB", "expected": {"status": "parsed", "kind": "up_to", "min": null, "max": 85000, "currency": "GBP", "period": "year"}}
+{"text": "GBP 2,500 per month", "country": "GB", "expected": {"status": "parsed", "kind": "single", "min": 2500, "max": 2500, "currency": "GBP", "period": "month"}}
+{"text": "Salary: Negotiable", "country": "GB", "expected": {"status": "undisclosed"}}
+{"text": "€60.000 - €75.000 pro Jahr", "country": "DE", "expected": {"status": "parsed", "kind": "range", "min": 60000, "max": 75000, "currency": "EUR", "period": "year"}}
+{"text": "65.000 € bis 80.000 € brutto jährlich", "country": "DE", "expected": {"status": "parsed", "kind": "range", "min": 65000, "max": 80000, "currency": "EUR", "period": "year"}}
+{"text": "3.800 - 4.400 EUR / Monat", "country": "DE", "expected": {"status": "parsed", "kind": "range", "min": 3800, "max": 4400, "currency": "EUR", "period": "month"}}
+{"text": "Gehalt nach Vereinbarung", "country": "DE", "expected": {"status": "undisclosed"}}
+{"text": "45 000 € à 55 000 € par an", "country": "FR", "expected": {"status": "parsed", "kind": "range", "min": 45000, "max": 55000, "currency": "EUR", "period": "year"}}
+{"text": "€50,000-€62,000", "country": "NL", "expected": {"status": "parsed", "kind": "range", "min": 50000, "max": 62000, "currency": "EUR", "period": "year"}}
+{"text": "EUR 4,200 monthly", "country": "NL", "expected": {"status": "parsed", "kind": "single", "min": 4200, "max": 4200, "currency": "EUR", "period": "month"}}
+{"text": "CAD 85,000 - 100,000", "country": "CA", "expected": {"status": "parsed", "kind": "range", "min": 85000, "max": 100000, "currency": "CAD", "period": "year"}}
+{"text": "$28.50/hr", "country": "CA", "expected": {"status": "parsed", "kind": "single", "min": 28.5, "max": 28.5, "currency": "CAD", "period": "hour"}}
+{"text": "C$120k", "country": "CA", "expected": {"status": "parsed", "kind": "single", "min": 120000, "max": 120000, "currency": "CAD", "period": "year"}}
+{"text": "$130,000 – $150,000 + 11.5% super", "country": "AU", "expected": {"status": "parsed", "kind": "range", "min": 130000, "max": 150000, "currency": "AUD", "period": "year"}}
+{"text": "AUD 45 per hour", "country": "AU", "expected": {"status": "parsed", "kind": "single", "min": 45, "max": 45, "currency": "AUD", "period": "hour"}}
+{"text": "A$900 per day", "country": "AU", "expected": {"status": "parsed", "kind": "single", "min": 900, "max": 900, "currency": "AUD", "period": "day"}}
+{"text": "₹12,00,000 - ₹18,00,000 a year", "country": "IN", "expected": {"status": "parsed", "kind": "range", "min": 1200000, "max": 1800000, "currency": "INR", "period": "year"}}
+{"text": "12 LPA - 18 LPA", "country": "IN", "expected": {"status": "parsed", "kind": "range", "min": 1200000, "max": 1800000, "currency": "INR", "period": "year"}}
+{"text": "Rs. 35,000 - 45,000 per month", "country": "IN", "expected": {"status": "parsed", "kind": "range", "min": 35000, "max": 45000, "currency": "INR", "period": "month"}}
+{"text": "INR 25-30 lakhs per annum", "country": "IN", "expected": {"status": "parsed", "kind": "range", "min": 2500000, "max": 3000000, "currency": "INR", "period": "year"}}
+{"text": "₹1.2 Cr", "country": "IN", "expected": {"status": "parsed", "kind": "single", "min": 12000000, "max": 12000000, "currency": "INR", "period": "year"}}
+{"text": "Not disclosed", "country": "IN", "expected": {"status": "undisclosed"}}
+{"text": "", "country": "US", "expected": {"status": "undisclosed"}}
+{"text": "$120k - 140k", "country": "US", "expected": {"status": "parsed", "kind": "range", "min": 120000, "max": 140000, "currency": "USD", "period": "year"}}

@@ -1,0 +1,10 @@
+[
+ {"company": "Northwind Labs", "title": "Sr. Data Engineer", "location": "Austin, TX", "country": "US", "company_size": "mid",
+  "description": "Northwind Labs is hiring a Senior Data Engineer to join the platform team in Austin, TX. You will build batch and streaming pipelines, own data quality checks and tune slow queries. We look for experience with spark, airflow, kafka, sql.",
+  "salary_text": "Competitive"},
+ {"company": "Northwind Labs", "title": "Data Engineer", "location": "Austin, TX", "country": "US",
+  "description": "Build pipelines with spark and airflow.", "salary_text": "$120k - 140k + 401(k)"},
+ {"company": "Kestrel GmbH", "title": "Senior Software Engineer (m/w/d)", "location": "Berlin", "country": "DE", "company_size": "enterprise",
+  "description": "Kestrel GmbH is hiring a Senior Software Engineer to join the payments team in Berlin. You will build and ship backend services. We look for experience with go, kubernetes, aws.",
+  "salary_text": "bis zu 70.000 €"}
+]
