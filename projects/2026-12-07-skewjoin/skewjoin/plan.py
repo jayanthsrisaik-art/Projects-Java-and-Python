@@ -39,6 +39,7 @@ class SideProfile:
     sample_rate: float
     sample_counts: Counter
     exact: dict = field(default_factory=dict)  # exact counts for candidate keys
+    key: str = ""                              # key column the profile was built on
 
     def est(self, key: str) -> float:
         if key in self.exact:
@@ -65,7 +66,7 @@ def profile(table: Table, key_col: str, sample_rate: float = 0.1, seed: int = 0)
             continue
         if sample_rate >= 1 or rng.random() < sample_rate:
             counts[k] += 1
-    return SideProfile(len(table.rows), nulls, sample_rate, counts)
+    return SideProfile(len(table.rows), nulls, sample_rate, counts, key=key_col)
 
 
 def count_exact(table: Table, key_col: str, keys) -> dict:
@@ -99,8 +100,8 @@ def profile_pair(left: Table, left_key: str, right: Table, right_key: str,
     return lp, rp
 
 
-def key_work(l: float, r: float, output_weight: float) -> float:
-    return l + r + output_weight * l * r
+def key_work(n_left: float, n_right: float, output_weight: float) -> float:
+    return n_left + n_right + output_weight * n_left * n_right
 
 
 @dataclass
@@ -130,6 +131,9 @@ class Plan:
     est_partition_work: list[float] = field(default_factory=list)
     est_null_left: int = 0
     notes: list[str] = field(default_factory=list)
+    # Fingerprint of the inputs the plan was built from: {"left": {"rows", "key"}, "right": ...}.
+    # Empty for plans written before fingerprints existed (then no drift check runs).
+    inputs: dict = field(default_factory=dict)
 
     def to_json(self) -> str:
         d = asdict(self)
@@ -138,13 +142,39 @@ class Plan:
 
     @classmethod
     def from_json(cls, text: str) -> "Plan":
-        d = json.loads(text)
-        hot = {h["key"]: HotKey(**h) for h in d.pop("hot")}
-        plan = cls(**d, hot=hot)
+        try:
+            d = json.loads(text)
+            if not isinstance(d, dict):
+                raise TypeError("top level must be an object")
+            hot = {h["key"]: HotKey(**h) for h in d.pop("hot", [])}
+            plan = cls(**d, hot=hot)
+        except (json.JSONDecodeError, TypeError, KeyError, AttributeError) as exc:
+            raise ValueError(f"not a valid skewjoin plan: {exc}") from None
         plan.validate()
         return plan
 
+    def check_inputs(self, left_rows: int, left_key: str, right_rows: int, right_key: str,
+                     tolerance: float = 0.2) -> list[str]:
+        """Warnings when the tables being joined are not the ones the plan was
+        built from (other key column, or row counts drifted by more than
+        ``tolerance``).  A stale plan is still *correct* - routing never depends
+        on estimates - but its balance is no longer trustworthy."""
+        problems = []
+        for side, rows, key in (("left", left_rows, left_key), ("right", right_rows, right_key)):
+            fp = self.inputs.get(side)
+            if not fp:
+                continue
+            if fp.get("key") and fp["key"] != key:
+                problems.append(f"{side} key is {key!r} but the plan was built on {fp['key']!r}")
+            planned = fp.get("rows", 0)
+            if planned and abs(rows - planned) / planned > tolerance:
+                problems.append(f"{side} has {rows:,} rows but the plan was built on {planned:,} "
+                                f"({rows / planned - 1:+.0%})")
+        return problems
+
     def validate(self) -> None:
+        if not isinstance(self.partitions, int) or self.partitions < 1:
+            raise ValueError("partitions must be an integer >= 1")
         if self.join_type not in JOIN_TYPES:
             raise ValueError(f"unsupported join type {self.join_type!r}")
         for h in self.hot.values():
@@ -210,12 +240,20 @@ def build_plan(left: SideProfile, right: SideProfile, partitions: int, join_type
     return best
 
 
-def _build_plan(left: SideProfile, right: SideProfile, partitions: int, join_type: str,
-                output_weight: float, fragment_target: float, min_sample: int) -> Plan:
+def _check_args(partitions: int, join_type: str, output_weight: float, fragment_target: float) -> None:
     if join_type not in JOIN_TYPES:
         raise ValueError(f"join_type must be one of {JOIN_TYPES}")
     if partitions < 1:
         raise ValueError("partitions must be >= 1")
+    if output_weight < 0:
+        raise ValueError("output_weight must be >= 0")
+    if not 0 < fragment_target <= 1:
+        raise ValueError("fragment_target must be in (0, 1]")
+
+
+def _build_plan(left: SideProfile, right: SideProfile, partitions: int, join_type: str,
+                output_weight: float, fragment_target: float, min_sample: int) -> Plan:
+    _check_args(partitions, join_type, output_weight, fragment_target)
     ow = output_weight
     keys = set(left.sample_counts) | set(right.sample_counts)
     work = {k: key_work(left.est(k), right.est(k), ow) for k in keys}
@@ -225,7 +263,9 @@ def _build_plan(left: SideProfile, right: SideProfile, partitions: int, join_typ
     total = sum(work.values()) + null_work
     target = total / partitions if total else 0.0
     plan = Plan(partitions, join_type, ow, target, fragment_target,
-                est_null_left=left.null_rows if join_type == "left" else 0)
+                est_null_left=left.null_rows if join_type == "left" else 0,
+                inputs={"left": {"rows": left.rows, "key": left.key},
+                        "right": {"rows": right.rows, "key": right.key}})
 
     def evidence(k: str) -> int:
         if k in left.exact or k in right.exact:
@@ -237,33 +277,39 @@ def _build_plan(left: SideProfile, right: SideProfile, partitions: int, join_typ
     # that hashing spreads evenly instead of pinning noise to a partition.
     background = sum(w for k, w in work.items() if evidence(k) < min_sample)
     loads = [(null_work + background) / partitions] * partitions
-    sides = ("left", "right") if join_type == "inner" else ("left",)
-    hot_choices = []
-    for k in sorted(keys, key=lambda k: (-work[k], k)):
-        if evidence(k) < min_sample:
-            continue
-        w = work[k]
-        if w <= fragment_target * target:
-            loads[key_hash(k) % partitions] += w
-            continue
-        side, s, fw, extra = _choose_split(left.est(k), right.est(k), sides, partitions,
-                                           fragment_target, target, ow)
-        if s == 1:
-            loads[key_hash(k) % partitions] += w
-            if join_type == "left" and right.est(k) > left.est(k):
-                plan.notes.append(f"key {k!r} is hot on the right side but a LEFT join "
-                                  "cannot split it; left unsplit")
-            continue
-        hot_choices.append((k, side, s, fw, extra, w))
-
-    # LPT packing, biggest fragments first, distinct partitions per key.
-    for k, side, s, fw, extra, w in sorted(hot_choices, key=lambda c: (-c[3], c[0])):
-        used: list[int] = []
-        for _ in range(s):
-            p = min((p for p in range(partitions) if p not in used), key=lambda p: (loads[p], p))
-            used.append(p)
-            loads[p] += fw
-        plan.hot[k] = HotKey(k, left.est(k), right.est(k), side, used, w, fw, extra)
+    tracked = sorted((k for k in keys if evidence(k) >= min_sample), key=lambda k: (-work[k], k))
+    hot_choices = _classify(tracked, work, left, right, plan, loads)
+    _pack(hot_choices, left, right, plan, loads)
     plan.est_partition_work = loads
     plan.validate()
     return plan
+
+
+def _classify(tracked, work, left: SideProfile, right: SideProfile, plan: Plan, loads) -> list:
+    """Hash cold keys onto ``loads``; return the keys worth splitting."""
+    sides = ("left", "right") if plan.join_type == "inner" else ("left",)
+    hot_choices = []
+    for k in tracked:
+        w = work[k]
+        if w > plan.fragment_target * plan.target:
+            side, s, fw, extra = _choose_split(left.est(k), right.est(k), sides, plan.partitions,
+                                               plan.fragment_target, plan.target, plan.output_weight)
+            if s > 1:
+                hot_choices.append((k, side, s, fw, extra, w))
+                continue
+            if plan.join_type == "left" and right.est(k) > left.est(k):
+                plan.notes.append(f"key {k!r} is hot on the right side but a LEFT join "
+                                  "cannot split it; left unsplit")
+        loads[key_hash(k) % plan.partitions] += w
+    return hot_choices
+
+
+def _pack(hot_choices, left: SideProfile, right: SideProfile, plan: Plan, loads) -> None:
+    """LPT: biggest fragments first onto the least-loaded partition, distinct per key."""
+    for k, side, s, fw, extra, w in sorted(hot_choices, key=lambda c: (-c[3], c[0])):
+        used: list[int] = []
+        for _ in range(s):
+            p = min((p for p in range(plan.partitions) if p not in used), key=lambda p: (loads[p], p))
+            used.append(p)
+            loads[p] += fw
+        plan.hot[k] = HotKey(k, left.est(k), right.est(k), side, used, w, fw, extra)

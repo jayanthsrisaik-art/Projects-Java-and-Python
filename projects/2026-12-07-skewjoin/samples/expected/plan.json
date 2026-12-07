@@ -56,5 +56,15 @@
   "est_null_left": 50,
   "notes": [
     "fragment_target=0.25 chosen from [0.5, 0.25, 0.125]"
-  ]
+  ],
+  "inputs": {
+    "left": {
+      "rows": 400,
+      "key": "customer_id"
+    },
+    "right": {
+      "rows": 50,
+      "key": "customer_id"
+    }
+  }
 }

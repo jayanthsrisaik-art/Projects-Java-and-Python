@@ -68,19 +68,36 @@ def cmd_explain(a) -> int:
 
 def cmd_run(a) -> int:
     left, right = read_csv(a.left), read_csv(a.right)
+    plan = None
+    if a.plan and a.auto:
+        print("error: use either --plan or --auto, not both", file=sys.stderr)
+        return 2
     if a.plan:
         plan = Plan.from_json(Path(a.plan).read_text())
         if a.join and a.join != plan.join_type:
             print(f"error: plan is for a {plan.join_type} join", file=sys.stderr)
             return 2
-        router = PlanRouter(plan)
-    else:
-        router = HashRouter(a.partitions, a.join or "inner")
+        drift = plan.check_inputs(len(left), a.left_key, len(right), a.right_key)
+        for msg in drift:
+            print(f"warning: stale plan: {msg}", file=sys.stderr)
+        if drift and a.strict:
+            print("error: --strict and the plan does not match these inputs; re-run `plan`",
+                  file=sys.stderr)
+            return 3
+    elif a.auto:
+        lp, rp = profile_pair(left, a.left_key, right, a.right_key, a.sample_rate, a.seed)
+        plan = build_plan(lp, rp, a.partitions, a.join or "inner")
+        print(explain(plan), file=sys.stderr)
+    router = PlanRouter(plan) if plan else HashRouter(a.partitions, a.join or "inner")
     res = run_join(left, a.left_key, right, a.right_key, router, materialize=bool(a.out))
     summary = {"strategy": res.strategy, "join": router.join_type, "partitions": router.partitions,
                "output_rows": res.output_rows, "shuffled_rows": res.shuffled_rows,
                "imbalance": round(res.imbalance(), 4), "max_partition_work": res.max_work(),
                "partition_work": [s.work() for s in res.stats]}
+    if plan:
+        summary["hot_keys"] = len(plan.hot)
+        summary["est_max_partition_work"] = round(plan.est_max_work, 1)
+        summary["estimate_error"] = round(plan.est_max_work / res.max_work() - 1, 4) if res.max_work() else 0.0
     if a.verify:
         count, digest, _ = sqlite_join(left, a.left_key, right, a.right_key, router.join_type)
         summary["verified_against_sqlite"] = count == res.output_rows and digest == res.digest
@@ -123,9 +140,14 @@ def main(argv=None) -> int:
 
     r = sub.add_parser("run", help="execute a join (with a plan, or plain hash)")
     _join_args(r)
-    r.add_argument("--plan")
+    r.add_argument("--plan", help="plan JSON from `skewjoin plan`")
+    r.add_argument("--auto", action="store_true", help="profile and plan in memory, then run")
+    r.add_argument("--strict", action="store_true",
+                   help="fail (exit 3) if the inputs differ from what the plan was built on")
     r.add_argument("--join", choices=("inner", "left"))
-    r.add_argument("--partitions", type=int, default=16, help="only used without --plan")
+    r.add_argument("--partitions", type=int, default=16, help="ignored with --plan")
+    r.add_argument("--sample-rate", type=float, default=0.1, help="with --auto")
+    r.add_argument("--seed", type=int, default=0, help="with --auto")
     r.add_argument("--out", help="write joined rows (sorted) to CSV")
     r.add_argument("--verify", action="store_true", help="compare with a SQLite reference join")
     r.set_defaults(fn=cmd_run)
@@ -141,6 +163,9 @@ def main(argv=None) -> int:
         return a.fn(a)
     except (KeyError, ValueError) as exc:
         print(f"error: {exc}", file=sys.stderr)
+        return 2
+    except OSError as exc:
+        print(f"error: {exc.strerror or exc}: {exc.filename or ''}".rstrip(": "), file=sys.stderr)
         return 2
 
 

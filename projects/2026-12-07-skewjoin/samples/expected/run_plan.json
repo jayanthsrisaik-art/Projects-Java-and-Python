@@ -12,5 +12,8 @@
     217.0,
     201.0
   ],
+  "hot_keys": 3,
+  "est_max_partition_work": 237.2,
+  "estimate_error": 0.0139,
   "verified_against_sqlite": true
 }

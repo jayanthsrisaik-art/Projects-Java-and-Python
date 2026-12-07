@@ -68,8 +68,8 @@ What the numbers say:
   estimate collapses to 0. The slowest partition then rises from 29k to 39k,
   and the planner underestimates it by 30% (vs 3% with the pass).
 * The measured per-partition join time follows the work model. For the
-  fact–fact case, the slowest partition takes 0.43 s with hash vs about 0.05 s
-  with skewjoin. These are single-process timings and are noisy at the
+  fact–fact case, the slowest partition takes about 0.4 s with hash vs about
+  0.04 s with skewjoin. These are single-process timings and are noisy at the
   millisecond level; treat them as a straggler proxy, not as cluster
   wall-clock.
 
@@ -78,6 +78,7 @@ What the numbers say:
 ```bash
 cd projects/2026-12-07-skewjoin
 python -m pip install -r requirements.txt     # pytest only; runtime is stdlib
+# optional: `pip install .` adds a `skewjoin` command (same as `python -m skewjoin`)
 
 # Plan a join from CSVs (empty cell = NULL). Explanation goes to stderr.
 python -m skewjoin plan --left samples/orders.csv --left-key customer_id \
@@ -91,8 +92,15 @@ python -m skewjoin run --left samples/orders.csv --left-key customer_id \
   --right samples/customers.csv --right-key customer_id \
   --plan plan.json --verify --out joined.csv
 
+# One step: profile + plan in memory, then run (plan explanation on stderr)
+python -m skewjoin run --left samples/orders.csv --left-key customer_id \
+  --right samples/customers.csv --right-key customer_id \
+  --join left --partitions 4 --auto --sample-rate 0.1 --verify
+
 # Same join with a plain hash shuffle, for comparison
-python -m skewjoin run ... --join left --partitions 4 --verify
+python -m skewjoin run --left samples/orders.csv --left-key customer_id \
+  --right samples/customers.csv --right-key customer_id \
+  --join left --partitions 4 --verify
 
 # Synthetic scenarios and the benchmark (~45 s)
 python -m skewjoin gen factdim --out data/ --seed 0
@@ -100,6 +108,19 @@ python -m skewjoin bench --out reports
 
 python -m pytest -q
 ```
+
+When a plan is used, the `run` summary also reports `hot_keys`,
+`est_max_partition_work` and `estimate_error`, which compares the planner's
+estimate with the measured slowest partition.
+
+**Stale plans.** Each plan records the row counts and key columns it was built
+from (`inputs`). `run --plan` warns on stderr if the key column differs or a
+side's row count has drifted by more than 20%. With `--strict`, it refuses to
+run (exit code 3). A stale plan still produces the correct rows, because
+routing never depends on the estimates, but its balance is no longer
+trustworthy. Bad input gives a one-line error with exit code 2 instead of a
+traceback: a missing file, a malformed plan, zero partitions, or a negative
+output weight.
 
 Expected outputs for the sample inputs are in `samples/expected/`
 (`plan.json`, `explain.txt`, `run_plan.json`, `run_hash.json`, `joined.csv`),
@@ -120,13 +141,14 @@ hot 'C000024': left~118 right~1 work~237 -> split left into 4 on partitions [0, 
 skewjoin/
   table.py    CSV <-> Table (NULL handling, ragged-row errors), crc32 partition hash
   plan.py     profile / profile_pair (sample + exact candidate counts), cost model,
-              split-side choice, LPT fragment packing, fragment-target ladder, Plan JSON
+              split-side choice, LPT fragment packing, fragment-target ladder,
+              Plan JSON with input fingerprint + drift check
   execute.py  routers (hash, plan, blanket salt, broadcast) + shuffle + per-partition
               hash join with measured stats and an order-independent digest
   oracle.py   SQLite reference join (SELECT l.*, r.* FROM l [LEFT] JOIN r ON ...)
   data.py     synthetic scenarios: factdim, factfact, uniform
   bench.py    strategies x scenarios x seeds -> reports/benchmark.{md,json}
-  cli.py      gen | plan | explain | run | bench
+  cli.py      gen | plan | explain | run (--plan / --auto, --strict) | bench
 ```
 
 ## Design decisions
@@ -157,6 +179,11 @@ skewjoin/
   1/8 of the fair share. It keeps a finer threshold only when that cuts the
   estimated slowest partition by at least 5%, because finer splits replicate
   more rows.
+* **The digest is per process.** The order-independent result digest sums
+  Python `hash()` over the output tuples. Both the executor and the SQLite
+  oracle compute it in the same process, so they compare correctly. Python
+  salts string hashing per process, though, so the digest is not a stable
+  cross-run checksum; the sample tests compare the CSV rows instead.
 * **Deterministic.** Partitioning uses crc32 rather than Python's per-process
   salted `hash`, and both sampling and round-robin are seeded, so plans and
   sample outputs reproduce exactly.

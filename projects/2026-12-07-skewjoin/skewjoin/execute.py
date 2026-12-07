@@ -22,6 +22,8 @@ class Router:
     def __init__(self, partitions: int, join_type: str):
         if join_type not in JOIN_TYPES:
             raise ValueError(f"join_type must be one of {JOIN_TYPES}")
+        if not isinstance(partitions, int) or partitions < 1:
+            raise ValueError("partitions must be an integer >= 1")
         self.partitions = partitions
         self.join_type = join_type
         self._rr: dict = {}
@@ -81,6 +83,8 @@ class BlanketSaltRouter(Router):
 
     def __init__(self, partitions, join_type, salts: int = 8):
         super().__init__(partitions, join_type)
+        if salts < 1:
+            raise ValueError("salts must be >= 1")
         self.salts = min(salts, partitions)
 
     def _parts(self, key):
@@ -151,46 +155,58 @@ def output_header(left: Table, right: Table) -> list[str]:
     return lh + rh
 
 
-def run_join(left: Table, left_key: str, right: Table, right_key: str, router: Router,
-             materialize: bool = False) -> JoinResult:
-    li, ri = left.col(left_key), right.col(right_key)
-    n = router.partitions
-    parts_l: list[list[tuple]] = [[] for _ in range(n)]
-    parts_r: list[list[tuple]] = [[] for _ in range(n)]
+def _shuffle(left: Table, li: int, right: Table, ri: int, router: Router):
+    """Send every row to the partition(s) its router picks."""
+    parts_l: list[list[tuple]] = [[] for _ in range(router.partitions)]
+    parts_r: list[list[tuple]] = [[] for _ in range(router.partitions)]
     for side, table, idx, parts in (("right", right, ri, parts_r), ("left", left, li, parts_l)):
         for row in table.rows:
             k = row[idx]
-            dests = router.route_null(side) if k is None else router.route(side, k)
-            for p in dests:
+            for p in router.route_null(side) if k is None else router.route(side, k):
                 parts[p].append(row)
+    return parts_l, parts_r
 
+
+def _join_partition(lrows, rrows, li: int, ri: int, pad: tuple, preserve_left: bool, out):
+    """Hash join one partition: build on the right, probe with the left.
+    Returns (output_rows, digest); appends rows to ``out`` when it is a list."""
+    build: dict[str, list[tuple]] = {}
+    for r in rrows:
+        build.setdefault(r[ri], []).append(r)
+    cnt, dig = 0, 0
+    for lrow in lrows:
+        k = lrow[li]
+        matches = build.get(k) if k is not None else None
+        if matches:
+            produced = [lrow + r for r in matches]
+        elif preserve_left:
+            produced = [lrow + pad]
+        else:
+            continue
+        for o in produced:
+            dig += hash(o)
+        cnt += len(produced)
+        if out is not None:
+            out.extend(produced)
+    return cnt, dig
+
+
+def run_join(left: Table, left_key: str, right: Table, right_key: str, router: Router,
+             materialize: bool = False) -> JoinResult:
+    """Shuffle with ``router`` and join every partition.
+
+    The digest is an order-independent sum of Python ``hash`` values of the
+    output tuples: comparable within one process (the SQLite oracle uses the
+    same scheme), not across processes, because str hashing is salted."""
+    li, ri = left.col(left_key), right.col(right_key)
+    parts_l, parts_r = _shuffle(left, li, right, ri, router)
     pad = (None,) * len(right.header)
-    is_left = router.join_type == "left"
+    preserve_left = router.join_type == "left"
     stats, digest, total, out = [], 0, 0, [] if materialize else None
-    for p in range(n):
+    for lrows, rrows in zip(parts_l, parts_r):
         t0 = time.perf_counter()
-        build: dict[str, list[tuple]] = {}
-        for r in parts_r[p]:
-            build.setdefault(r[ri], []).append(r)
-        cnt, dig = 0, 0
-        for lrow in parts_l[p]:
-            k = lrow[li]
-            matches = build.get(k) if k is not None else None
-            if matches:
-                for r in matches:
-                    o = lrow + r
-                    dig += hash(o)
-                    cnt += 1
-                    if out is not None:
-                        out.append(o)
-            elif is_left:
-                o = lrow + pad
-                dig += hash(o)
-                cnt += 1
-                if out is not None:
-                    out.append(o)
-        secs = time.perf_counter() - t0
-        stats.append(PartitionStats(len(parts_l[p]), len(parts_r[p]), cnt, secs))
+        cnt, dig = _join_partition(lrows, rrows, li, ri, pad, preserve_left, out)
+        stats.append(PartitionStats(len(lrows), len(rrows), cnt, time.perf_counter() - t0))
         digest = (digest + dig) & MASK
         total += cnt
     return JoinResult(router.name, stats, total, digest, out, output_header(left, right))
