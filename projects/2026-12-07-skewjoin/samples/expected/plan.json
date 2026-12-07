@@ -1,0 +1,70 @@
+{
+  "partitions": 4,
+  "join_type": "left",
+  "output_weight": 1.0,
+  "target": 212.5,
+  "fragment_target": 0.25,
+  "hot": [
+    {
+      "key": "C000024",
+      "est_left": 118.0,
+      "est_right": 1.0,
+      "split_side": "left",
+      "partitions": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "est_work": 237.0,
+      "est_fragment_work": 60.0,
+      "extra_rows": 3.0
+    },
+    {
+      "key": "C000035",
+      "est_left": 41.0,
+      "est_right": 1.0,
+      "split_side": "left",
+      "partitions": [
+        0,
+        3
+      ],
+      "est_work": 83.0,
+      "est_fragment_work": 42.0,
+      "extra_rows": 1.0
+    },
+    {
+      "key": "C000014",
+      "est_left": 35.0,
+      "est_right": 1.0,
+      "split_side": "left",
+      "partitions": [
+        1,
+        0
+      ],
+      "est_work": 71.0,
+      "est_fragment_work": 36.0,
+      "extra_rows": 1.0
+    }
+  ],
+  "est_partition_work": [
+    237.25,
+    197.25,
+    219.25,
+    201.25
+  ],
+  "est_null_left": 50,
+  "notes": [
+    "fragment_target=0.25 chosen from [0.5, 0.25, 0.125]"
+  ],
+  "inputs": {
+    "left": {
+      "rows": 400,
+      "key": "customer_id"
+    },
+    "right": {
+      "rows": 50,
+      "key": "customer_id"
+    }
+  }
+}

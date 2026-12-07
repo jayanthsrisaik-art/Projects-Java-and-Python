@@ -1,0 +1,16 @@
+{
+  "strategy": "hash",
+  "join": "left",
+  "partitions": 4,
+  "output_rows": 400,
+  "shuffled_rows": 450,
+  "imbalance": 1.9106,
+  "max_partition_work": 406.0,
+  "partition_work": [
+    406.0,
+    81.0,
+    134.0,
+    229.0
+  ],
+  "verified_against_sqlite": true
+}

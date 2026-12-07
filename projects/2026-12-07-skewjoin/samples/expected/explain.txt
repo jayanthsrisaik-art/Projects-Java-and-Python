@@ -1,0 +1,6 @@
+LEFT join over 4 partitions; fair share 212 work units; est. slowest partition 237 (1.12x fair share)
+50 NULL-key left rows sprayed round-robin
+hot 'C000024': left~118 right~1 work~237 -> split left into 4 on partitions [0, 3, 1, 2], replicate right (+3 rows)
+hot 'C000035': left~41 right~1 work~83 -> split left into 2 on partitions [0, 3], replicate right (+1 rows)
+hot 'C000014': left~35 right~1 work~71 -> split left into 2 on partitions [1, 0], replicate right (+1 rows)
+fragment_target=0.25 chosen from [0.5, 0.25, 0.125]
