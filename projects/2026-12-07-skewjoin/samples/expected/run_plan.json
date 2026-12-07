@@ -1,0 +1,16 @@
+{
+  "strategy": "skewjoin",
+  "join": "left",
+  "partitions": 4,
+  "output_rows": 400,
+  "shuffled_rows": 455,
+  "imbalance": 1.0947,
+  "max_partition_work": 234.0,
+  "partition_work": [
+    234.0,
+    203.0,
+    217.0,
+    201.0
+  ],
+  "verified_against_sqlite": true
+}
