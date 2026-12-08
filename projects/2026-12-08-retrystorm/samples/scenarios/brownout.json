@@ -1,0 +1,12 @@
+{
+  "name": "brownout",
+  "description": "Service at 75% load; for 10 s every request becomes 5x slower (capacity 200 -> 40 req/s), then it is healthy again.",
+  "duration": 120,
+  "arrival_rate": 150,
+  "workers": 10,
+  "service_mean": 0.05,
+  "queue_limit": 2000,
+  "attempt_timeout": 1.0,
+  "call_deadline": 4.0,
+  "incidents": [{"start": 30, "end": 40, "slowdown": 5.0}]
+}

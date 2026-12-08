@@ -1,0 +1,12 @@
+{
+  "name": "brownout_small",
+  "description": "Short brownout used by the tests and as the golden sample: 75% load, 5x slowdown for 6 s.",
+  "duration": 40,
+  "arrival_rate": 150,
+  "workers": 10,
+  "service_mean": 0.05,
+  "queue_limit": 2000,
+  "attempt_timeout": 1.0,
+  "call_deadline": 4.0,
+  "incidents": [{"start": 10, "end": 16, "slowdown": 5.0}]
+}

@@ -1,0 +1,24 @@
+{
+  "scenario": "brownout_small",
+  "measured_until_s": 36.0,
+  "policy": "naive",
+  "calls": 5983,
+  "success_rate": 0.2589,
+  "goodput_rps": 38.73,
+  "attempts_sent": 19285,
+  "amplification": 3.223,
+  "rejected_queue_full": 10478,
+  "dropped_expired": 0,
+  "wasted_work_share": 0.828,
+  "latency_p50_ms": 47.4,
+  "latency_p99_ms": 682.8,
+  "outcomes": {
+    "max_attempts": 4434,
+    "success": 1549
+  },
+  "success_before": 1.0,
+  "success_during": 0.0447,
+  "success_after": 0.0,
+  "recovery_s": null,
+  "timeline": "██      "
+}

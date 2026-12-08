@@ -1,0 +1,12 @@
+{
+  "name": "flaky",
+  "description": "Plenty of headroom (50% load), but 10% of attempts fail independently with a fast retryable error the whole time.",
+  "duration": 60,
+  "arrival_rate": 100,
+  "workers": 10,
+  "service_mean": 0.05,
+  "queue_limit": 2000,
+  "attempt_timeout": 1.0,
+  "call_deadline": 4.0,
+  "base_error_rate": 0.1
+}

@@ -1,0 +1,94 @@
+{
+  "policies": [
+    {
+      "name": "no-retry",
+      "max_attempts": 1,
+      "description": "Single attempt; the baseline."
+    },
+    {
+      "name": "no-retry+deadline",
+      "max_attempts": 1,
+      "propagate_deadline": true,
+      "description": "Single attempt; the server drops attempts whose deadline has passed."
+    },
+    {
+      "name": "naive",
+      "max_attempts": 4,
+      "description": "Up to 4 attempts, retried immediately."
+    },
+    {
+      "name": "backoff",
+      "max_attempts": 4,
+      "backoff": {
+        "base": 0.1,
+        "cap": 2.0,
+        "jitter": "none"
+      },
+      "description": "Exponential backoff 0.1/0.2/0.4 s, no jitter."
+    },
+    {
+      "name": "backoff+jitter",
+      "max_attempts": 4,
+      "backoff": {
+        "base": 0.1,
+        "cap": 2.0,
+        "jitter": "full"
+      },
+      "description": "Exponential backoff with full jitter."
+    },
+    {
+      "name": "jitter+budget",
+      "max_attempts": 4,
+      "backoff": {
+        "base": 0.1,
+        "cap": 2.0,
+        "jitter": "full"
+      },
+      "budget": {
+        "ratio": 0.1,
+        "min_per_sec": 1.0,
+        "cap": 10.0
+      },
+      "description": "Full jitter plus a 10% retry budget."
+    },
+    {
+      "name": "jitter+breaker",
+      "max_attempts": 4,
+      "backoff": {
+        "base": 0.1,
+        "cap": 2.0,
+        "jitter": "full"
+      },
+      "breaker": {
+        "failure_threshold": 0.5,
+        "window": 50,
+        "min_calls": 20,
+        "open_seconds": 2.0,
+        "half_open_probes": 5
+      },
+      "description": "Full jitter plus a circuit breaker (no budget)."
+    },
+    {
+      "name": "naive+deadline",
+      "max_attempts": 4,
+      "propagate_deadline": true,
+      "description": "Immediate retries, but the server drops attempts whose deadline has passed."
+    },
+    {
+      "name": "jitter+budget+deadline",
+      "max_attempts": 4,
+      "backoff": {
+        "base": 0.1,
+        "cap": 2.0,
+        "jitter": "full"
+      },
+      "budget": {
+        "ratio": 0.1,
+        "min_per_sec": 1.0,
+        "cap": 10.0
+      },
+      "propagate_deadline": true,
+      "description": "Full jitter, 10% budget and server-side deadline drop."
+    }
+  ]
+}

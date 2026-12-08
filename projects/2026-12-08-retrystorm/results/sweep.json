@@ -1,0 +1,354 @@
+{
+  "scenario": "brownout",
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "lengths": [
+    0.5,
+    1,
+    1.5,
+    2,
+    3,
+    5,
+    10
+  ],
+  "policies": {
+    "no-retry": {
+      "0.5": {
+        "recovered": "5/5",
+        "recovery_s_median": 0.0,
+        "success_rate": 0.9999
+      },
+      "1": {
+        "recovered": "5/5",
+        "recovery_s_median": 0.0,
+        "success_rate": 0.9996
+      },
+      "1.5": {
+        "recovered": "5/5",
+        "recovery_s_median": 1.5,
+        "success_rate": 0.9851
+      },
+      "2": {
+        "recovered": "5/5",
+        "recovery_s_median": 2.0,
+        "success_rate": 0.9693
+      },
+      "3": {
+        "recovered": "5/5",
+        "recovery_s_median": 5.0,
+        "success_rate": 0.9418
+      },
+      "5": {
+        "recovered": "5/5",
+        "recovery_s_median": 8.0,
+        "success_rate": 0.8901
+      },
+      "10": {
+        "recovered": "5/5",
+        "recovery_s_median": 19.0,
+        "success_rate": 0.7623
+      }
+    },
+    "no-retry+deadline": {
+      "0.5": {
+        "recovered": "5/5",
+        "recovery_s_median": 0.0,
+        "success_rate": 0.9999
+      },
+      "1": {
+        "recovered": "5/5",
+        "recovery_s_median": 0.0,
+        "success_rate": 0.9996
+      },
+      "1.5": {
+        "recovered": "5/5",
+        "recovery_s_median": 0.0,
+        "success_rate": 0.9946
+      },
+      "2": {
+        "recovered": "5/5",
+        "recovery_s_median": 0.0,
+        "success_rate": 0.9897
+      },
+      "3": {
+        "recovered": "5/5",
+        "recovery_s_median": 0.0,
+        "success_rate": 0.9815
+      },
+      "5": {
+        "recovered": "5/5",
+        "recovery_s_median": 0.0,
+        "success_rate": 0.9633
+      },
+      "10": {
+        "recovered": "5/5",
+        "recovery_s_median": 0.0,
+        "success_rate": 0.9223
+      }
+    },
+    "naive": {
+      "0.5": {
+        "recovered": "5/5",
+        "recovery_s_median": 0.0,
+        "success_rate": 1.0
+      },
+      "1": {
+        "recovered": "5/5",
+        "recovery_s_median": 0.0,
+        "success_rate": 1.0
+      },
+      "1.5": {
+        "recovered": "0/5",
+        "recovery_s_median": null,
+        "success_rate": 0.2548
+      },
+      "2": {
+        "recovered": "0/5",
+        "recovery_s_median": null,
+        "success_rate": 0.2521
+      },
+      "3": {
+        "recovered": "0/5",
+        "recovery_s_median": null,
+        "success_rate": 0.2521
+      },
+      "5": {
+        "recovered": "0/5",
+        "recovery_s_median": null,
+        "success_rate": 0.2521
+      },
+      "10": {
+        "recovered": "0/5",
+        "recovery_s_median": null,
+        "success_rate": 0.2521
+      }
+    },
+    "backoff": {
+      "0.5": {
+        "recovered": "5/5",
+        "recovery_s_median": 0.0,
+        "success_rate": 1.0
+      },
+      "1": {
+        "recovered": "5/5",
+        "recovery_s_median": 0.0,
+        "success_rate": 1.0
+      },
+      "1.5": {
+        "recovered": "0/5",
+        "recovery_s_median": null,
+        "success_rate": 0.2567
+      },
+      "2": {
+        "recovered": "0/5",
+        "recovery_s_median": null,
+        "success_rate": 0.2521
+      },
+      "3": {
+        "recovered": "0/5",
+        "recovery_s_median": null,
+        "success_rate": 0.2521
+      },
+      "5": {
+        "recovered": "0/5",
+        "recovery_s_median": null,
+        "success_rate": 0.2521
+      },
+      "10": {
+        "recovered": "0/5",
+        "recovery_s_median": null,
+        "success_rate": 0.2521
+      }
+    },
+    "backoff+jitter": {
+      "0.5": {
+        "recovered": "5/5",
+        "recovery_s_median": 0.0,
+        "success_rate": 1.0
+      },
+      "1": {
+        "recovered": "5/5",
+        "recovery_s_median": 0.0,
+        "success_rate": 1.0
+      },
+      "1.5": {
+        "recovered": "0/5",
+        "recovery_s_median": null,
+        "success_rate": 0.2554
+      },
+      "2": {
+        "recovered": "0/5",
+        "recovery_s_median": null,
+        "success_rate": 0.2521
+      },
+      "3": {
+        "recovered": "0/5",
+        "recovery_s_median": null,
+        "success_rate": 0.2521
+      },
+      "5": {
+        "recovered": "0/5",
+        "recovery_s_median": null,
+        "success_rate": 0.2521
+      },
+      "10": {
+        "recovered": "0/5",
+        "recovery_s_median": null,
+        "success_rate": 0.2521
+      }
+    },
+    "jitter+budget": {
+      "0.5": {
+        "recovered": "5/5",
+        "recovery_s_median": 0.0,
+        "success_rate": 1.0
+      },
+      "1": {
+        "recovered": "5/5",
+        "recovery_s_median": 0.0,
+        "success_rate": 1.0
+      },
+      "1.5": {
+        "recovered": "5/5",
+        "recovery_s_median": 2.5,
+        "success_rate": 0.9764
+      },
+      "2": {
+        "recovered": "5/5",
+        "recovery_s_median": 5.0,
+        "success_rate": 0.9555
+      },
+      "3": {
+        "recovered": "5/5",
+        "recovery_s_median": 7.0,
+        "success_rate": 0.917
+      },
+      "5": {
+        "recovered": "5/5",
+        "recovery_s_median": 14.0,
+        "success_rate": 0.8505
+      },
+      "10": {
+        "recovered": "5/5",
+        "recovery_s_median": 32.0,
+        "success_rate": 0.6606
+      }
+    },
+    "jitter+breaker": {
+      "0.5": {
+        "recovered": "5/5",
+        "recovery_s_median": 0.0,
+        "success_rate": 1.0
+      },
+      "1": {
+        "recovered": "5/5",
+        "recovery_s_median": 0.0,
+        "success_rate": 1.0
+      },
+      "1.5": {
+        "recovered": "5/5",
+        "recovery_s_median": 2.5,
+        "success_rate": 0.9729
+      },
+      "2": {
+        "recovered": "5/5",
+        "recovery_s_median": 2.0,
+        "success_rate": 0.9713
+      },
+      "3": {
+        "recovered": "5/5",
+        "recovery_s_median": 1.0,
+        "success_rate": 0.9689
+      },
+      "5": {
+        "recovered": "5/5",
+        "recovery_s_median": 2.0,
+        "success_rate": 0.9461
+      },
+      "10": {
+        "recovered": "5/5",
+        "recovery_s_median": 1.0,
+        "success_rate": 0.9134
+      }
+    },
+    "naive+deadline": {
+      "0.5": {
+        "recovered": "5/5",
+        "recovery_s_median": 0.0,
+        "success_rate": 1.0
+      },
+      "1": {
+        "recovered": "5/5",
+        "recovery_s_median": 0.0,
+        "success_rate": 1.0
+      },
+      "1.5": {
+        "recovered": "1/5",
+        "recovery_s_median": 0.0,
+        "success_rate": 0.4332
+      },
+      "2": {
+        "recovered": "0/5",
+        "recovery_s_median": null,
+        "success_rate": 0.2866
+      },
+      "3": {
+        "recovered": "0/5",
+        "recovery_s_median": null,
+        "success_rate": 0.2841
+      },
+      "5": {
+        "recovered": "0/5",
+        "recovery_s_median": null,
+        "success_rate": 0.2822
+      },
+      "10": {
+        "recovered": "0/5",
+        "recovery_s_median": null,
+        "success_rate": 0.2804
+      }
+    },
+    "jitter+budget+deadline": {
+      "0.5": {
+        "recovered": "5/5",
+        "recovery_s_median": 0.0,
+        "success_rate": 1.0
+      },
+      "1": {
+        "recovered": "5/5",
+        "recovery_s_median": 0.0,
+        "success_rate": 1.0
+      },
+      "1.5": {
+        "recovered": "5/5",
+        "recovery_s_median": 0.0,
+        "success_rate": 0.9939
+      },
+      "2": {
+        "recovered": "5/5",
+        "recovery_s_median": 0.0,
+        "success_rate": 0.9888
+      },
+      "3": {
+        "recovered": "5/5",
+        "recovery_s_median": 0.0,
+        "success_rate": 0.9821
+      },
+      "5": {
+        "recovered": "5/5",
+        "recovery_s_median": 0.0,
+        "success_rate": 0.9638
+      },
+      "10": {
+        "recovered": "5/5",
+        "recovery_s_median": 0.0,
+        "success_rate": 0.922
+      }
+    }
+  }
+}

@@ -1,0 +1,2 @@
+# runtime: Python standard library only (3.10+)
+pytest>=8,<10

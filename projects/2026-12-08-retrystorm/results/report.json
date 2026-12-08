@@ -1,0 +1,1288 @@
+{
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "scenarios": {
+    "brownout": {
+      "description": "Service at 75% load; for 10 s every request becomes 5x slower (capacity 200 -> 40 req/s), then it is healthy again.",
+      "capacity_rps": 200.0,
+      "arrival_rate": 150,
+      "incidents": [
+        {
+          "start": 30,
+          "end": 40,
+          "slowdown": 5.0,
+          "error_rate": 0.0
+        }
+      ],
+      "policies": {
+        "no-retry": {
+          "seeds": 5,
+          "success_rate": 0.7623,
+          "success_rate_range": [
+            0.7475,
+            0.7891
+          ],
+          "goodput_rps": 113.93,
+          "goodput_rps_range": [
+            111.99,
+            118.79
+          ],
+          "amplification": 1.0,
+          "amplification_range": [
+            1.0,
+            1.0
+          ],
+          "wasted_work_share": 0.2932,
+          "wasted_work_share_range": [
+            0.2648,
+            0.3092
+          ],
+          "latency_p99_ms": 716.04,
+          "latency_p99_ms_range": [
+            655.2,
+            772.7
+          ],
+          "success_during": 0.0333,
+          "success_during_range": [
+            0.0289,
+            0.0456
+          ],
+          "success_after": 0.753,
+          "success_after_range": [
+            0.7335,
+            0.7871
+          ],
+          "recovered": "5/5",
+          "recovery_s_median": 19.0,
+          "recovery_s_all": [
+            19.0,
+            17.0,
+            20.0,
+            21.0,
+            19.0
+          ],
+          "timeline": "██████▁    ▂████████████",
+          "outcomes_total": {
+            "max_attempts": 21314,
+            "success": 68359
+          }
+        },
+        "no-retry+deadline": {
+          "seeds": 5,
+          "success_rate": 0.9223,
+          "success_rate_range": [
+            0.9168,
+            0.9271
+          ],
+          "goodput_rps": 137.838,
+          "goodput_rps_range": [
+            136.95,
+            139.57
+          ],
+          "amplification": 1.0,
+          "amplification_range": [
+            1.0,
+            1.0
+          ],
+          "wasted_work_share": 0.1054,
+          "wasted_work_share_range": [
+            0.1009,
+            0.1122
+          ],
+          "latency_p99_ms": 760.3,
+          "latency_p99_ms_range": [
+            583.4,
+            898.7
+          ],
+          "success_during": 0.0791,
+          "success_during_range": [
+            0.0655,
+            0.1058
+          ],
+          "success_after": 0.9996,
+          "success_after_range": [
+            0.9986,
+            1.0
+          ],
+          "recovered": "5/5",
+          "recovery_s_median": 0.0,
+          "recovery_s_all": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "timeline": "██████▁▁████████████████",
+          "outcomes_total": {
+            "max_attempts": 6970,
+            "success": 82703
+          }
+        },
+        "naive": {
+          "seeds": 5,
+          "success_rate": 0.2521,
+          "success_rate_range": [
+            0.2486,
+            0.2555
+          ],
+          "goodput_rps": 37.686,
+          "goodput_rps_range": [
+            36.98,
+            38.47
+          ],
+          "amplification": 3.2436,
+          "amplification_range": [
+            3.233,
+            3.254
+          ],
+          "wasted_work_share": 0.8109,
+          "wasted_work_share_range": [
+            0.8048,
+            0.8178
+          ],
+          "latency_p99_ms": 318.34,
+          "latency_p99_ms_range": [
+            296.5,
+            379.6
+          ],
+          "success_during": 0.0333,
+          "success_during_range": [
+            0.0289,
+            0.0456
+          ],
+          "success_after": 0.0,
+          "success_after_range": [
+            0.0,
+            0.0
+          ],
+          "recovered": "0/5",
+          "recovery_s_median": null,
+          "recovery_s_all": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "timeline": "██████▁                 ",
+          "outcomes_total": {
+            "max_attempts": 67061,
+            "success": 22612
+          }
+        },
+        "backoff": {
+          "seeds": 5,
+          "success_rate": 0.2521,
+          "success_rate_range": [
+            0.2486,
+            0.2555
+          ],
+          "goodput_rps": 37.686,
+          "goodput_rps_range": [
+            36.98,
+            38.47
+          ],
+          "amplification": 3.2436,
+          "amplification_range": [
+            3.233,
+            3.254
+          ],
+          "wasted_work_share": 0.8114,
+          "wasted_work_share_range": [
+            0.8053,
+            0.8182
+          ],
+          "latency_p99_ms": 318.34,
+          "latency_p99_ms_range": [
+            296.5,
+            379.6
+          ],
+          "success_during": 0.0333,
+          "success_during_range": [
+            0.0289,
+            0.0456
+          ],
+          "success_after": 0.0,
+          "success_after_range": [
+            0.0,
+            0.0
+          ],
+          "recovered": "0/5",
+          "recovery_s_median": null,
+          "recovery_s_all": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "timeline": "██████▁                 ",
+          "outcomes_total": {
+            "max_attempts": 67061,
+            "success": 22612
+          }
+        },
+        "backoff+jitter": {
+          "seeds": 5,
+          "success_rate": 0.2521,
+          "success_rate_range": [
+            0.2486,
+            0.2555
+          ],
+          "goodput_rps": 37.686,
+          "goodput_rps_range": [
+            36.98,
+            38.47
+          ],
+          "amplification": 3.2436,
+          "amplification_range": [
+            3.233,
+            3.254
+          ],
+          "wasted_work_share": 0.811,
+          "wasted_work_share_range": [
+            0.8048,
+            0.8178
+          ],
+          "latency_p99_ms": 318.34,
+          "latency_p99_ms_range": [
+            296.5,
+            379.6
+          ],
+          "success_during": 0.0333,
+          "success_during_range": [
+            0.0289,
+            0.0456
+          ],
+          "success_after": 0.0,
+          "success_after_range": [
+            0.0,
+            0.0
+          ],
+          "recovered": "0/5",
+          "recovery_s_median": null,
+          "recovery_s_all": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "timeline": "██████▁                 ",
+          "outcomes_total": {
+            "max_attempts": 67061,
+            "success": 22612
+          }
+        },
+        "jitter+budget": {
+          "seeds": 5,
+          "success_rate": 0.6606,
+          "success_rate_range": [
+            0.6308,
+            0.701
+          ],
+          "goodput_rps": 98.742,
+          "goodput_rps_range": [
+            94.6,
+            105.52
+          ],
+          "amplification": 1.0374,
+          "amplification_range": [
+            1.033,
+            1.04
+          ],
+          "wasted_work_share": 0.408,
+          "wasted_work_share_range": [
+            0.3652,
+            0.4348
+          ],
+          "latency_p99_ms": 847.98,
+          "latency_p99_ms_range": [
+            759.8,
+            883.8
+          ],
+          "success_during": 0.0333,
+          "success_during_range": [
+            0.0289,
+            0.0456
+          ],
+          "success_after": 0.5925,
+          "success_after_range": [
+            0.5491,
+            0.6486
+          ],
+          "recovered": "5/5",
+          "recovery_s_median": 32.0,
+          "recovery_s_all": [
+            32.0,
+            28.0,
+            30.0,
+            34.0,
+            33.0
+          ],
+          "timeline": "██████▁      ▁▅█████████",
+          "outcomes_total": {
+            "budget": 30401,
+            "max_attempts": 27,
+            "success": 59245
+          }
+        },
+        "jitter+breaker": {
+          "seeds": 5,
+          "success_rate": 0.9134,
+          "success_rate_range": [
+            0.9076,
+            0.9204
+          ],
+          "goodput_rps": 136.518,
+          "goodput_rps_range": [
+            135.94,
+            138.55
+          ],
+          "amplification": 0.935,
+          "amplification_range": [
+            0.93,
+            0.942
+          ],
+          "wasted_work_share": 0.0895,
+          "wasted_work_share_range": [
+            0.0783,
+            0.0954
+          ],
+          "latency_p99_ms": 273.06,
+          "latency_p99_ms_range": [
+            265.6,
+            280.5
+          ],
+          "success_during": 0.065,
+          "success_during_range": [
+            0.0589,
+            0.0716
+          ],
+          "success_after": 0.9876,
+          "success_after_range": [
+            0.9817,
+            0.9899
+          ],
+          "recovered": "5/5",
+          "recovery_s_median": 1.0,
+          "recovery_s_all": [
+            1.0,
+            1.0,
+            1.0,
+            2.0,
+            1.0
+          ],
+          "timeline": "██████▁▁▇███████████████",
+          "outcomes_total": {
+            "breaker_open": 7762,
+            "success": 81911
+          }
+        },
+        "naive+deadline": {
+          "seeds": 5,
+          "success_rate": 0.2804,
+          "success_rate_range": [
+            0.2745,
+            0.2853
+          ],
+          "goodput_rps": 41.902,
+          "goodput_rps_range": [
+            40.83,
+            42.95
+          ],
+          "amplification": 3.212,
+          "amplification_range": [
+            3.2,
+            3.227
+          ],
+          "wasted_work_share": 0.7918,
+          "wasted_work_share_range": [
+            0.7847,
+            0.799
+          ],
+          "latency_p99_ms": 3998.28,
+          "latency_p99_ms_range": [
+            3998.1,
+            3998.5
+          ],
+          "success_during": 0.0425,
+          "success_during_range": [
+            0.0378,
+            0.059
+          ],
+          "success_after": 0.0294,
+          "success_after_range": [
+            0.0249,
+            0.034
+          ],
+          "recovered": "0/5",
+          "recovery_s_median": null,
+          "recovery_s_all": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "timeline": "██████▁                 ",
+          "outcomes_total": {
+            "max_attempts": 64531,
+            "success": 25142
+          }
+        },
+        "jitter+budget+deadline": {
+          "seeds": 5,
+          "success_rate": 0.922,
+          "success_rate_range": [
+            0.9153,
+            0.9275
+          ],
+          "goodput_rps": 137.798,
+          "goodput_rps_range": [
+            136.73,
+            139.62
+          ],
+          "amplification": 1.0098,
+          "amplification_range": [
+            1.009,
+            1.011
+          ],
+          "wasted_work_share": 0.1085,
+          "wasted_work_share_range": [
+            0.1017,
+            0.1172
+          ],
+          "latency_p99_ms": 835.32,
+          "latency_p99_ms_range": [
+            673.4,
+            937.9
+          ],
+          "success_during": 0.0838,
+          "success_during_range": [
+            0.0677,
+            0.1103
+          ],
+          "success_after": 0.9986,
+          "success_after_range": [
+            0.996,
+            1.0
+          ],
+          "recovered": "5/5",
+          "recovery_s_median": 0.0,
+          "recovery_s_all": [
+            0.0,
+            0.0,
+            1.0,
+            1.0,
+            0.0
+          ],
+          "timeline": "██████▁▁████████████████",
+          "outcomes_total": {
+            "budget": 6987,
+            "max_attempts": 5,
+            "success": 82681
+          }
+        }
+      }
+    },
+    "flaky": {
+      "description": "Plenty of headroom (50% load), but 10% of attempts fail independently with a fast retryable error the whole time.",
+      "capacity_rps": 200.0,
+      "arrival_rate": 100,
+      "incidents": [],
+      "policies": {
+        "no-retry": {
+          "seeds": 5,
+          "success_rate": 0.9003,
+          "success_rate_range": [
+            0.8937,
+            0.9076
+          ],
+          "goodput_rps": 89.752,
+          "goodput_rps_range": [
+            88.15,
+            90.63
+          ],
+          "amplification": 1.0,
+          "amplification_range": [
+            1.0,
+            1.0
+          ],
+          "wasted_work_share": 0.0,
+          "wasted_work_share_range": [
+            0.0,
+            0.0
+          ],
+          "latency_p99_ms": 235.84,
+          "latency_p99_ms_range": [
+            223.8,
+            245.8
+          ],
+          "timeline": "▇▇▇▇▇▇▇▇▇▇▇▇",
+          "outcomes_total": {
+            "max_attempts": 2983,
+            "success": 26926
+          }
+        },
+        "no-retry+deadline": {
+          "seeds": 5,
+          "success_rate": 0.9003,
+          "success_rate_range": [
+            0.8937,
+            0.9076
+          ],
+          "goodput_rps": 89.752,
+          "goodput_rps_range": [
+            88.15,
+            90.63
+          ],
+          "amplification": 1.0,
+          "amplification_range": [
+            1.0,
+            1.0
+          ],
+          "wasted_work_share": 0.0,
+          "wasted_work_share_range": [
+            0.0,
+            0.0
+          ],
+          "latency_p99_ms": 235.84,
+          "latency_p99_ms_range": [
+            223.8,
+            245.8
+          ],
+          "timeline": "▇▇▇▇▇▇▇▇▇▇▇▇",
+          "outcomes_total": {
+            "max_attempts": 2983,
+            "success": 26926
+          }
+        },
+        "naive": {
+          "seeds": 5,
+          "success_rate": 1.0,
+          "success_rate_range": [
+            0.9998,
+            1.0
+          ],
+          "goodput_rps": 99.692,
+          "goodput_rps_range": [
+            98.03,
+            100.68
+          ],
+          "amplification": 1.1102,
+          "amplification_range": [
+            1.104,
+            1.115
+          ],
+          "wasted_work_share": 0.0,
+          "wasted_work_share_range": [
+            0.0,
+            0.0
+          ],
+          "latency_p99_ms": 265.86,
+          "latency_p99_ms_range": [
+            256.1,
+            276.4
+          ],
+          "timeline": "████████████",
+          "outcomes_total": {
+            "max_attempts": 1,
+            "success": 29908
+          }
+        },
+        "backoff": {
+          "seeds": 5,
+          "success_rate": 1.0,
+          "success_rate_range": [
+            0.9998,
+            1.0
+          ],
+          "goodput_rps": 99.692,
+          "goodput_rps_range": [
+            98.03,
+            100.7
+          ],
+          "amplification": 1.1102,
+          "amplification_range": [
+            1.104,
+            1.115
+          ],
+          "wasted_work_share": 0.0,
+          "wasted_work_share_range": [
+            0.0,
+            0.0
+          ],
+          "latency_p99_ms": 399.7,
+          "latency_p99_ms_range": [
+            381.3,
+            412.9
+          ],
+          "timeline": "████████████",
+          "outcomes_total": {
+            "max_attempts": 1,
+            "success": 29908
+          }
+        },
+        "backoff+jitter": {
+          "seeds": 5,
+          "success_rate": 0.9998,
+          "success_rate_range": [
+            0.9997,
+            1.0
+          ],
+          "goodput_rps": 99.68,
+          "goodput_rps_range": [
+            98.02,
+            100.68
+          ],
+          "amplification": 1.1102,
+          "amplification_range": [
+            1.104,
+            1.115
+          ],
+          "wasted_work_share": 0.0,
+          "wasted_work_share_range": [
+            0.0,
+            0.0
+          ],
+          "latency_p99_ms": 317.24,
+          "latency_p99_ms_range": [
+            304.7,
+            330.3
+          ],
+          "timeline": "████████████",
+          "outcomes_total": {
+            "max_attempts": 5,
+            "success": 29904
+          }
+        },
+        "jitter+budget": {
+          "seeds": 5,
+          "success_rate": 0.9953,
+          "success_rate_range": [
+            0.9924,
+            0.9977
+          ],
+          "goodput_rps": 99.226,
+          "goodput_rps_range": [
+            97.43,
+            100.22
+          ],
+          "amplification": 1.1052,
+          "amplification_range": [
+            1.102,
+            1.107
+          ],
+          "wasted_work_share": 0.0,
+          "wasted_work_share_range": [
+            0.0,
+            0.0
+          ],
+          "latency_p99_ms": 312.14,
+          "latency_p99_ms_range": [
+            307.2,
+            318.1
+          ],
+          "timeline": "████████████",
+          "outcomes_total": {
+            "budget": 140,
+            "max_attempts": 1,
+            "success": 29768
+          }
+        },
+        "jitter+breaker": {
+          "seeds": 5,
+          "success_rate": 0.9998,
+          "success_rate_range": [
+            0.9997,
+            1.0
+          ],
+          "goodput_rps": 99.68,
+          "goodput_rps_range": [
+            98.02,
+            100.68
+          ],
+          "amplification": 1.1102,
+          "amplification_range": [
+            1.104,
+            1.115
+          ],
+          "wasted_work_share": 0.0,
+          "wasted_work_share_range": [
+            0.0,
+            0.0
+          ],
+          "latency_p99_ms": 317.24,
+          "latency_p99_ms_range": [
+            304.7,
+            330.3
+          ],
+          "timeline": "████████████",
+          "outcomes_total": {
+            "max_attempts": 5,
+            "success": 29904
+          }
+        },
+        "naive+deadline": {
+          "seeds": 5,
+          "success_rate": 1.0,
+          "success_rate_range": [
+            0.9998,
+            1.0
+          ],
+          "goodput_rps": 99.692,
+          "goodput_rps_range": [
+            98.03,
+            100.68
+          ],
+          "amplification": 1.1102,
+          "amplification_range": [
+            1.104,
+            1.115
+          ],
+          "wasted_work_share": 0.0,
+          "wasted_work_share_range": [
+            0.0,
+            0.0
+          ],
+          "latency_p99_ms": 265.86,
+          "latency_p99_ms_range": [
+            256.1,
+            276.4
+          ],
+          "timeline": "████████████",
+          "outcomes_total": {
+            "max_attempts": 1,
+            "success": 29908
+          }
+        },
+        "jitter+budget+deadline": {
+          "seeds": 5,
+          "success_rate": 0.9953,
+          "success_rate_range": [
+            0.9924,
+            0.9977
+          ],
+          "goodput_rps": 99.226,
+          "goodput_rps_range": [
+            97.43,
+            100.22
+          ],
+          "amplification": 1.1052,
+          "amplification_range": [
+            1.102,
+            1.107
+          ],
+          "wasted_work_share": 0.0,
+          "wasted_work_share_range": [
+            0.0,
+            0.0
+          ],
+          "latency_p99_ms": 312.14,
+          "latency_p99_ms_range": [
+            307.2,
+            318.1
+          ],
+          "timeline": "████████████",
+          "outcomes_total": {
+            "budget": 140,
+            "max_attempts": 1,
+            "success": 29768
+          }
+        }
+      }
+    },
+    "hard_down": {
+      "description": "At 75% load, the service fails every request fast for 20 s (a bad deploy / dependency down), then recovers.",
+      "capacity_rps": 200.0,
+      "arrival_rate": 150,
+      "incidents": [
+        {
+          "start": 30,
+          "end": 50,
+          "slowdown": 1.0,
+          "error_rate": 1.0
+        }
+      ],
+      "policies": {
+        "no-retry": {
+          "seeds": 5,
+          "success_rate": 0.7752,
+          "success_rate_range": [
+            0.7703,
+            0.787
+          ],
+          "goodput_rps": 116.032,
+          "goodput_rps_range": [
+            114.88,
+            118.28
+          ],
+          "amplification": 1.0,
+          "amplification_range": [
+            1.0,
+            1.0
+          ],
+          "wasted_work_share": 0.0,
+          "wasted_work_share_range": [
+            0.0,
+            0.0
+          ],
+          "latency_p99_ms": 245.8,
+          "latency_p99_ms_range": [
+            235.8,
+            251.7
+          ],
+          "success_during": 0.0002,
+          "success_during_range": [
+            0.0,
+            0.0003
+          ],
+          "success_after": 1.0,
+          "success_after_range": [
+            1.0,
+            1.0
+          ],
+          "recovered": "5/5",
+          "recovery_s_median": 0.0,
+          "recovery_s_all": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "timeline": "██████    ████████",
+          "outcomes_total": {
+            "max_attempts": 15138,
+            "success": 52214
+          }
+        },
+        "no-retry+deadline": {
+          "seeds": 5,
+          "success_rate": 0.7752,
+          "success_rate_range": [
+            0.7703,
+            0.787
+          ],
+          "goodput_rps": 116.032,
+          "goodput_rps_range": [
+            114.88,
+            118.28
+          ],
+          "amplification": 1.0,
+          "amplification_range": [
+            1.0,
+            1.0
+          ],
+          "wasted_work_share": 0.0,
+          "wasted_work_share_range": [
+            0.0,
+            0.0
+          ],
+          "latency_p99_ms": 245.8,
+          "latency_p99_ms_range": [
+            235.8,
+            251.7
+          ],
+          "success_during": 0.0002,
+          "success_during_range": [
+            0.0,
+            0.0003
+          ],
+          "success_after": 1.0,
+          "success_after_range": [
+            1.0,
+            1.0
+          ],
+          "recovered": "5/5",
+          "recovery_s_median": 0.0,
+          "recovery_s_all": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "timeline": "██████    ████████",
+          "outcomes_total": {
+            "max_attempts": 15138,
+            "success": 52214
+          }
+        },
+        "naive": {
+          "seeds": 5,
+          "success_rate": 0.332,
+          "success_rate_range": [
+            0.326,
+            0.3365
+          ],
+          "goodput_rps": 49.692,
+          "goodput_rps_range": [
+            48.83,
+            50.57
+          ],
+          "amplification": 3.0042,
+          "amplification_range": [
+            2.991,
+            3.022
+          ],
+          "wasted_work_share": 0.7368,
+          "wasted_work_share_range": [
+            0.7292,
+            0.7455
+          ],
+          "latency_p99_ms": 245.08,
+          "latency_p99_ms_range": [
+            232.8,
+            261.7
+          ],
+          "success_during": 0.0,
+          "success_during_range": [
+            0.0,
+            0.0
+          ],
+          "success_after": 0.0,
+          "success_after_range": [
+            0.0,
+            0.0
+          ],
+          "recovered": "0/5",
+          "recovery_s_median": null,
+          "recovery_s_all": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "timeline": "██████            ",
+          "outcomes_total": {
+            "max_attempts": 44990,
+            "success": 22362
+          }
+        },
+        "backoff": {
+          "seeds": 5,
+          "success_rate": 0.332,
+          "success_rate_range": [
+            0.326,
+            0.3365
+          ],
+          "goodput_rps": 49.692,
+          "goodput_rps_range": [
+            48.83,
+            50.57
+          ],
+          "amplification": 3.0042,
+          "amplification_range": [
+            2.991,
+            3.022
+          ],
+          "wasted_work_share": 0.7365,
+          "wasted_work_share_range": [
+            0.73,
+            0.7447
+          ],
+          "latency_p99_ms": 245.08,
+          "latency_p99_ms_range": [
+            232.8,
+            261.7
+          ],
+          "success_during": 0.0,
+          "success_during_range": [
+            0.0,
+            0.0
+          ],
+          "success_after": 0.0,
+          "success_after_range": [
+            0.0,
+            0.0
+          ],
+          "recovered": "0/5",
+          "recovery_s_median": null,
+          "recovery_s_all": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "timeline": "██████            ",
+          "outcomes_total": {
+            "max_attempts": 44990,
+            "success": 22362
+          }
+        },
+        "backoff+jitter": {
+          "seeds": 5,
+          "success_rate": 0.332,
+          "success_rate_range": [
+            0.326,
+            0.3365
+          ],
+          "goodput_rps": 49.692,
+          "goodput_rps_range": [
+            48.83,
+            50.57
+          ],
+          "amplification": 3.0042,
+          "amplification_range": [
+            2.991,
+            3.022
+          ],
+          "wasted_work_share": 0.7365,
+          "wasted_work_share_range": [
+            0.729,
+            0.745
+          ],
+          "latency_p99_ms": 245.08,
+          "latency_p99_ms_range": [
+            232.8,
+            261.7
+          ],
+          "success_during": 0.0,
+          "success_during_range": [
+            0.0,
+            0.0
+          ],
+          "success_after": 0.0,
+          "success_after_range": [
+            0.0,
+            0.0
+          ],
+          "recovered": "0/5",
+          "recovery_s_median": null,
+          "recovery_s_all": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "timeline": "██████            ",
+          "outcomes_total": {
+            "max_attempts": 44990,
+            "success": 22362
+          }
+        },
+        "jitter+budget": {
+          "seeds": 5,
+          "success_rate": 0.7754,
+          "success_rate_range": [
+            0.7705,
+            0.7872
+          ],
+          "goodput_rps": 116.062,
+          "goodput_rps_range": [
+            114.91,
+            118.31
+          ],
+          "amplification": 1.0248,
+          "amplification_range": [
+            1.024,
+            1.025
+          ],
+          "wasted_work_share": 0.0,
+          "wasted_work_share_range": [
+            0.0,
+            0.0
+          ],
+          "latency_p99_ms": 247.14,
+          "latency_p99_ms_range": [
+            235.4,
+            260.2
+          ],
+          "success_during": 0.0011,
+          "success_during_range": [
+            0.0007,
+            0.0016
+          ],
+          "success_after": 1.0,
+          "success_after_range": [
+            1.0,
+            1.0
+          ],
+          "recovered": "5/5",
+          "recovery_s_median": 0.0,
+          "recovery_s_all": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "timeline": "██████    ████████",
+          "outcomes_total": {
+            "budget": 15117,
+            "max_attempts": 7,
+            "success": 52228
+          }
+        },
+        "jitter+breaker": {
+          "seeds": 5,
+          "success_rate": 0.7684,
+          "success_rate_range": [
+            0.7626,
+            0.7801
+          ],
+          "goodput_rps": 115.002,
+          "goodput_rps_range": [
+            113.73,
+            117.23
+          ],
+          "amplification": 0.774,
+          "amplification_range": [
+            0.769,
+            0.785
+          ],
+          "wasted_work_share": 0.0,
+          "wasted_work_share_range": [
+            0.0,
+            0.0
+          ],
+          "latency_p99_ms": 245.32,
+          "latency_p99_ms_range": [
+            233.1,
+            252.2
+          ],
+          "success_during": 0.0,
+          "success_during_range": [
+            0.0,
+            0.0
+          ],
+          "success_after": 0.9829,
+          "success_after_range": [
+            0.9805,
+            0.9862
+          ],
+          "recovered": "5/5",
+          "recovery_s_median": 1.0,
+          "recovery_s_all": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "timeline": "██████    ▇███████",
+          "outcomes_total": {
+            "breaker_open": 15600,
+            "success": 51752
+          }
+        },
+        "naive+deadline": {
+          "seeds": 5,
+          "success_rate": 0.3579,
+          "success_rate_range": [
+            0.352,
+            0.3615
+          ],
+          "goodput_rps": 53.57,
+          "goodput_rps_range": [
+            52.73,
+            54.33
+          ],
+          "amplification": 2.979,
+          "amplification_range": [
+            2.966,
+            2.997
+          ],
+          "wasted_work_share": 0.7036,
+          "wasted_work_share_range": [
+            0.6958,
+            0.7117
+          ],
+          "latency_p99_ms": 3994.58,
+          "latency_p99_ms_range": [
+            3989.8,
+            3997.1
+          ],
+          "success_during": 0.0033,
+          "success_during_range": [
+            0.0019,
+            0.0053
+          ],
+          "success_after": 0.0323,
+          "success_after_range": [
+            0.0285,
+            0.0347
+          ],
+          "recovered": "0/5",
+          "recovery_s_median": null,
+          "recovery_s_all": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "timeline": "██████            ",
+          "outcomes_total": {
+            "max_attempts": 43246,
+            "success": 24106
+          }
+        },
+        "jitter+budget+deadline": {
+          "seeds": 5,
+          "success_rate": 0.7754,
+          "success_rate_range": [
+            0.7705,
+            0.7872
+          ],
+          "goodput_rps": 116.062,
+          "goodput_rps_range": [
+            114.91,
+            118.31
+          ],
+          "amplification": 1.0248,
+          "amplification_range": [
+            1.024,
+            1.025
+          ],
+          "wasted_work_share": 0.0,
+          "wasted_work_share_range": [
+            0.0,
+            0.0
+          ],
+          "latency_p99_ms": 247.14,
+          "latency_p99_ms_range": [
+            235.4,
+            260.2
+          ],
+          "success_during": 0.0011,
+          "success_during_range": [
+            0.0007,
+            0.0016
+          ],
+          "success_after": 1.0,
+          "success_after_range": [
+            1.0,
+            1.0
+          ],
+          "recovered": "5/5",
+          "recovery_s_median": 0.0,
+          "recovery_s_all": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "timeline": "██████    ████████",
+          "outcomes_total": {
+            "budget": 15117,
+            "max_attempts": 7,
+            "success": 52228
+          }
+        }
+      }
+    }
+  }
+}

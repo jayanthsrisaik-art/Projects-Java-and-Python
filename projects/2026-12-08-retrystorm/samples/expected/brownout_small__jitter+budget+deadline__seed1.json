@@ -1,0 +1,25 @@
+{
+  "scenario": "brownout_small",
+  "measured_until_s": 36.0,
+  "policy": "jitter+budget+deadline",
+  "calls": 5983,
+  "success_rate": 0.8686,
+  "goodput_rps": 129.93,
+  "attempts_sent": 6085,
+  "amplification": 1.017,
+  "rejected_queue_full": 0,
+  "dropped_expired": 649,
+  "wasted_work_share": 0.181,
+  "latency_p50_ms": 51.9,
+  "latency_p99_ms": 951.4,
+  "outcomes": {
+    "budget": 786,
+    "success": 5197
+  },
+  "success_before": 1.0,
+  "success_during": 0.1438,
+  "success_after": 1.0,
+  "recovery_s": 0.0,
+  "budget_denied": 786,
+  "timeline": "██▁▇████"
+}

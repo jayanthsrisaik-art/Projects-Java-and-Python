@@ -1,0 +1,12 @@
+{
+  "name": "hard_down",
+  "description": "At 75% load, the service fails every request fast for 20 s (a bad deploy / dependency down), then recovers.",
+  "duration": 90,
+  "arrival_rate": 150,
+  "workers": 10,
+  "service_mean": 0.05,
+  "queue_limit": 2000,
+  "attempt_timeout": 1.0,
+  "call_deadline": 4.0,
+  "incidents": [{"start": 30, "end": 50, "error_rate": 1.0}]
+}
