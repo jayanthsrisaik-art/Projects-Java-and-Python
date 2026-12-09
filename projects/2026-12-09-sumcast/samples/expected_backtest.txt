@@ -1,0 +1,10 @@
+base=ridge origins=15  RMSSE by level (lower is better)
+method         total  region   store     all       gap
+base           0.776   0.970   0.839   0.861   2.7e-01
+bottom_up      0.745   1.031   0.839   0.871   0.0e+00
+top_down       0.776   1.377   1.148   1.157   0.0e+00
+ols            0.759   1.025   0.932   0.933   0.0e+00
+wls_struct     0.751   1.016   0.871   0.890   0.0e+00
+wls_var        0.751   1.001   0.832   0.860   0.0e+00
+mint_shrink    0.752   1.012   0.836   0.866   0.0e+00
+mint_sample    0.768   1.112   0.880   0.919   0.0e+00
