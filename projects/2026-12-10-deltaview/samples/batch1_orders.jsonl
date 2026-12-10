@@ -1,0 +1,8 @@
+{"table": "orders", "op": "upsert", "row": {"order_id": 113, "customer_id": 3, "order_date": "2026-12-03", "status": "placed", "sku": "SKU-0002", "amount_cents": 1750}}
+{"table": "orders", "op": "upsert", "row": {"order_id": 104, "customer_id": 2, "order_date": "2026-12-02", "status": "cancelled", "sku": "SKU-0003", "amount_cents": 2300}}
+{"table": "orders", "op": "upsert", "row": {"order_id": 108, "customer_id": 4, "order_date": "2026-12-02", "status": "shipped", "sku": "SKU-0005", "amount_cents": 41000}}
+{"table": "orders", "op": "delete", "key": {"order_id": 103}}
+{"table": "orders", "op": "upsert", "row": {"order_id": 114, "customer_id": 1, "order_date": "2026-12-03", "status": "placed", "sku": "SKU-0001", "amount_cents": 500}}
+{"table": "orders", "op": "upsert", "row": {"order_id": 114, "customer_id": 1, "order_date": "2026-12-03", "status": "placed", "sku": "SKU-0001", "amount_cents": 550}}
+{"table": "orders", "op": "upsert", "row": {"order_id": 115, "customer_id": 5, "order_date": "2026-12-03", "status": "placed", "sku": "SKU-0004", "amount_cents": 99}}
+{"table": "orders", "op": "delete", "key": {"order_id": 115}}

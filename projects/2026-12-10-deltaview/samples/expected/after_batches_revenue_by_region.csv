@@ -1,0 +1,11 @@
+region,status,n_orders,revenue_cents,avg_order_cents,smallest_cents,largest_cents,distinct_skus
+,delivered,1,700,700.000000,700,700,1
+,placed,1,1100,1100.000000,1100,1100,1
+east,delivered,1,56000,56000.000000,56000,56000,1
+east,placed,1,2600,2600.000000,2600,2600,1
+east,shipped,1,41000,41000.000000,41000,41000,1
+north,delivered,2,4300,2150.000000,1200,3100,2
+north,placed,1,550,550.000000,550,550,1
+north,shipped,1,800,800.000000,800,800,1
+south,delivered,1,950,950.000000,950,950,1
+south,placed,1,1750,1750.000000,1750,1750,1

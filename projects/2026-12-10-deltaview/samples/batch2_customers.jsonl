@@ -1,0 +1,4 @@
+{"table": "customers", "op": "upsert", "row": {"customer_id": 2, "region": "south", "segment": "smb", "email": "bo@example.test"}}
+{"table": "customers", "op": "upsert", "row": {"customer_id": 1, "region": "north", "segment": "consumer", "email": "ana.new@example.test"}}
+{"table": "customers", "op": "upsert", "row": {"customer_id": 6, "region": "east", "segment": "smb", "email": "fy@example.test"}}
+{"table": "customers", "op": "delete", "key": {"customer_id": 5}}

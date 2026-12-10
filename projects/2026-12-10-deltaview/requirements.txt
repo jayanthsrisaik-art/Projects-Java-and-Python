@@ -1,0 +1,2 @@
+# runtime: Python >= 3.11 standard library only (sqlite3 with SQLite >= 3.37 for STRICT tables)
+pytest>=8,<10

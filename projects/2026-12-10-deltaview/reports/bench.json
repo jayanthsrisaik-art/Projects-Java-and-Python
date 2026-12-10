@@ -1,0 +1,720 @@
+{
+  "config": {
+    "sizes": "20000,100000,400000",
+    "seeds": "0,1,2",
+    "batches": 8,
+    "batch_size": 1000,
+    "sweep_orders": 200000,
+    "sweep_sizes": "100,1000,10000,50000,200000"
+  },
+  "machine": "Python 3.13.18, SQLite 3.53.1, x86_64",
+  "steady_state": [
+    {
+      "n_orders": 20000,
+      "seed": 0,
+      "batches": 8,
+      "batch_size": 1000,
+      "ivm": {
+        "median_ms": 22.07,
+        "max_ms": 25.83,
+        "batches_matching_recompute": 8,
+        "first_wrong_batch": null,
+        "final": {
+          "revenue_by_region": {
+            "groups": 28,
+            "bad_groups": 0
+          },
+          "daily_sku": {
+            "groups": 1455,
+            "bad_groups": 0
+          },
+          "segment_buyers": {
+            "groups": 3,
+            "bad_groups": 0
+          },
+          "revenue_error_pct": 0.0,
+          "ok": true
+        }
+      },
+      "full": {
+        "median_ms": 43.74,
+        "max_ms": 50.07,
+        "batches_matching_recompute": 8,
+        "first_wrong_batch": null,
+        "final": {
+          "revenue_by_region": {
+            "groups": 28,
+            "bad_groups": 0
+          },
+          "daily_sku": {
+            "groups": 1455,
+            "bad_groups": 0
+          },
+          "segment_buyers": {
+            "groups": 3,
+            "bad_groups": 0
+          },
+          "revenue_error_pct": 0.0,
+          "ok": true
+        }
+      },
+      "naive": {
+        "median_ms": 23.87,
+        "max_ms": 26.42,
+        "batches_matching_recompute": 0,
+        "first_wrong_batch": 0,
+        "final": {
+          "revenue_by_region": {
+            "groups": 28,
+            "bad_groups": 28
+          },
+          "daily_sku": {
+            "groups": 1455,
+            "bad_groups": 494
+          },
+          "segment_buyers": {
+            "groups": 3,
+            "bad_groups": 3
+          },
+          "revenue_error_pct": 11.789,
+          "ok": false
+        }
+      }
+    },
+    {
+      "n_orders": 20000,
+      "seed": 1,
+      "batches": 8,
+      "batch_size": 1000,
+      "ivm": {
+        "median_ms": 23.14,
+        "max_ms": 28.23,
+        "batches_matching_recompute": 8,
+        "first_wrong_batch": null,
+        "final": {
+          "revenue_by_region": {
+            "groups": 28,
+            "bad_groups": 0
+          },
+          "daily_sku": {
+            "groups": 1463,
+            "bad_groups": 0
+          },
+          "segment_buyers": {
+            "groups": 3,
+            "bad_groups": 0
+          },
+          "revenue_error_pct": 0.0,
+          "ok": true
+        }
+      },
+      "full": {
+        "median_ms": 44.44,
+        "max_ms": 50.67,
+        "batches_matching_recompute": 8,
+        "first_wrong_batch": null,
+        "final": {
+          "revenue_by_region": {
+            "groups": 28,
+            "bad_groups": 0
+          },
+          "daily_sku": {
+            "groups": 1463,
+            "bad_groups": 0
+          },
+          "segment_buyers": {
+            "groups": 3,
+            "bad_groups": 0
+          },
+          "revenue_error_pct": 0.0,
+          "ok": true
+        }
+      },
+      "naive": {
+        "median_ms": 17.61,
+        "max_ms": 25.37,
+        "batches_matching_recompute": 0,
+        "first_wrong_batch": 0,
+        "final": {
+          "revenue_by_region": {
+            "groups": 28,
+            "bad_groups": 28
+          },
+          "daily_sku": {
+            "groups": 1463,
+            "bad_groups": 521
+          },
+          "segment_buyers": {
+            "groups": 3,
+            "bad_groups": 3
+          },
+          "revenue_error_pct": 11.298,
+          "ok": false
+        }
+      }
+    },
+    {
+      "n_orders": 20000,
+      "seed": 2,
+      "batches": 8,
+      "batch_size": 1000,
+      "ivm": {
+        "median_ms": 22.18,
+        "max_ms": 29.39,
+        "batches_matching_recompute": 8,
+        "first_wrong_batch": null,
+        "final": {
+          "revenue_by_region": {
+            "groups": 28,
+            "bad_groups": 0
+          },
+          "daily_sku": {
+            "groups": 1438,
+            "bad_groups": 0
+          },
+          "segment_buyers": {
+            "groups": 3,
+            "bad_groups": 0
+          },
+          "revenue_error_pct": 0.0,
+          "ok": true
+        }
+      },
+      "full": {
+        "median_ms": 45.19,
+        "max_ms": 58.11,
+        "batches_matching_recompute": 8,
+        "first_wrong_batch": null,
+        "final": {
+          "revenue_by_region": {
+            "groups": 28,
+            "bad_groups": 0
+          },
+          "daily_sku": {
+            "groups": 1438,
+            "bad_groups": 0
+          },
+          "segment_buyers": {
+            "groups": 3,
+            "bad_groups": 0
+          },
+          "revenue_error_pct": 0.0,
+          "ok": true
+        }
+      },
+      "naive": {
+        "median_ms": 17.06,
+        "max_ms": 25.55,
+        "batches_matching_recompute": 0,
+        "first_wrong_batch": 0,
+        "final": {
+          "revenue_by_region": {
+            "groups": 28,
+            "bad_groups": 28
+          },
+          "daily_sku": {
+            "groups": 1438,
+            "bad_groups": 522
+          },
+          "segment_buyers": {
+            "groups": 3,
+            "bad_groups": 3
+          },
+          "revenue_error_pct": 11.942,
+          "ok": false
+        }
+      }
+    },
+    {
+      "n_orders": 100000,
+      "seed": 0,
+      "batches": 8,
+      "batch_size": 1000,
+      "ivm": {
+        "median_ms": 42.8,
+        "max_ms": 57.41,
+        "batches_matching_recompute": 8,
+        "first_wrong_batch": null,
+        "final": {
+          "revenue_by_region": {
+            "groups": 28,
+            "bad_groups": 0
+          },
+          "daily_sku": {
+            "groups": 2929,
+            "bad_groups": 0
+          },
+          "segment_buyers": {
+            "groups": 3,
+            "bad_groups": 0
+          },
+          "revenue_error_pct": 0.0,
+          "ok": true
+        }
+      },
+      "full": {
+        "median_ms": 223.59,
+        "max_ms": 230.82,
+        "batches_matching_recompute": 8,
+        "first_wrong_batch": null,
+        "final": {
+          "revenue_by_region": {
+            "groups": 28,
+            "bad_groups": 0
+          },
+          "daily_sku": {
+            "groups": 2929,
+            "bad_groups": 0
+          },
+          "segment_buyers": {
+            "groups": 3,
+            "bad_groups": 0
+          },
+          "revenue_error_pct": 0.0,
+          "ok": true
+        }
+      },
+      "naive": {
+        "median_ms": 37.63,
+        "max_ms": 45.71,
+        "batches_matching_recompute": 0,
+        "first_wrong_batch": 0,
+        "final": {
+          "revenue_by_region": {
+            "groups": 28,
+            "bad_groups": 28
+          },
+          "daily_sku": {
+            "groups": 2929,
+            "bad_groups": 521
+          },
+          "segment_buyers": {
+            "groups": 3,
+            "bad_groups": 3
+          },
+          "revenue_error_pct": 2.752,
+          "ok": false
+        }
+      }
+    },
+    {
+      "n_orders": 100000,
+      "seed": 1,
+      "batches": 8,
+      "batch_size": 1000,
+      "ivm": {
+        "median_ms": 41.55,
+        "max_ms": 49.15,
+        "batches_matching_recompute": 8,
+        "first_wrong_batch": null,
+        "final": {
+          "revenue_by_region": {
+            "groups": 28,
+            "bad_groups": 0
+          },
+          "daily_sku": {
+            "groups": 2897,
+            "bad_groups": 0
+          },
+          "segment_buyers": {
+            "groups": 3,
+            "bad_groups": 0
+          },
+          "revenue_error_pct": 0.0,
+          "ok": true
+        }
+      },
+      "full": {
+        "median_ms": 215.43,
+        "max_ms": 373.9,
+        "batches_matching_recompute": 8,
+        "first_wrong_batch": null,
+        "final": {
+          "revenue_by_region": {
+            "groups": 28,
+            "bad_groups": 0
+          },
+          "daily_sku": {
+            "groups": 2897,
+            "bad_groups": 0
+          },
+          "segment_buyers": {
+            "groups": 3,
+            "bad_groups": 0
+          },
+          "revenue_error_pct": 0.0,
+          "ok": true
+        }
+      },
+      "naive": {
+        "median_ms": 36.54,
+        "max_ms": 38.0,
+        "batches_matching_recompute": 0,
+        "first_wrong_batch": 0,
+        "final": {
+          "revenue_by_region": {
+            "groups": 28,
+            "bad_groups": 28
+          },
+          "daily_sku": {
+            "groups": 2897,
+            "bad_groups": 513
+          },
+          "segment_buyers": {
+            "groups": 3,
+            "bad_groups": 3
+          },
+          "revenue_error_pct": 2.653,
+          "ok": false
+        }
+      }
+    },
+    {
+      "n_orders": 100000,
+      "seed": 2,
+      "batches": 8,
+      "batch_size": 1000,
+      "ivm": {
+        "median_ms": 45.04,
+        "max_ms": 46.66,
+        "batches_matching_recompute": 8,
+        "first_wrong_batch": null,
+        "final": {
+          "revenue_by_region": {
+            "groups": 28,
+            "bad_groups": 0
+          },
+          "daily_sku": {
+            "groups": 2939,
+            "bad_groups": 0
+          },
+          "segment_buyers": {
+            "groups": 3,
+            "bad_groups": 0
+          },
+          "revenue_error_pct": 0.0,
+          "ok": true
+        }
+      },
+      "full": {
+        "median_ms": 239.34,
+        "max_ms": 289.2,
+        "batches_matching_recompute": 8,
+        "first_wrong_batch": null,
+        "final": {
+          "revenue_by_region": {
+            "groups": 28,
+            "bad_groups": 0
+          },
+          "daily_sku": {
+            "groups": 2939,
+            "bad_groups": 0
+          },
+          "segment_buyers": {
+            "groups": 3,
+            "bad_groups": 0
+          },
+          "revenue_error_pct": 0.0,
+          "ok": true
+        }
+      },
+      "naive": {
+        "median_ms": 36.94,
+        "max_ms": 41.62,
+        "batches_matching_recompute": 0,
+        "first_wrong_batch": 0,
+        "final": {
+          "revenue_by_region": {
+            "groups": 28,
+            "bad_groups": 28
+          },
+          "daily_sku": {
+            "groups": 2939,
+            "bad_groups": 521
+          },
+          "segment_buyers": {
+            "groups": 3,
+            "bad_groups": 3
+          },
+          "revenue_error_pct": 2.652,
+          "ok": false
+        }
+      }
+    },
+    {
+      "n_orders": 400000,
+      "seed": 0,
+      "batches": 8,
+      "batch_size": 1000,
+      "ivm": {
+        "median_ms": 78.77,
+        "max_ms": 106.97,
+        "batches_matching_recompute": 8,
+        "first_wrong_batch": null,
+        "final": {
+          "revenue_by_region": {
+            "groups": 28,
+            "bad_groups": 0
+          },
+          "daily_sku": {
+            "groups": 5318,
+            "bad_groups": 0
+          },
+          "segment_buyers": {
+            "groups": 3,
+            "bad_groups": 0
+          },
+          "revenue_error_pct": 0.0,
+          "ok": true
+        }
+      },
+      "full": {
+        "median_ms": 1358.43,
+        "max_ms": 1674.83,
+        "batches_matching_recompute": 8,
+        "first_wrong_batch": null,
+        "final": {
+          "revenue_by_region": {
+            "groups": 28,
+            "bad_groups": 0
+          },
+          "daily_sku": {
+            "groups": 5318,
+            "bad_groups": 0
+          },
+          "segment_buyers": {
+            "groups": 3,
+            "bad_groups": 0
+          },
+          "revenue_error_pct": 0.0,
+          "ok": true
+        }
+      },
+      "naive": {
+        "median_ms": 61.54,
+        "max_ms": 71.31,
+        "batches_matching_recompute": 0,
+        "first_wrong_batch": 0,
+        "final": {
+          "revenue_by_region": {
+            "groups": 28,
+            "bad_groups": 28
+          },
+          "daily_sku": {
+            "groups": 5318,
+            "bad_groups": 535
+          },
+          "segment_buyers": {
+            "groups": 3,
+            "bad_groups": 3
+          },
+          "revenue_error_pct": 0.699,
+          "ok": false
+        }
+      }
+    },
+    {
+      "n_orders": 400000,
+      "seed": 1,
+      "batches": 8,
+      "batch_size": 1000,
+      "ivm": {
+        "median_ms": 71.91,
+        "max_ms": 75.07,
+        "batches_matching_recompute": 8,
+        "first_wrong_batch": null,
+        "final": {
+          "revenue_by_region": {
+            "groups": 28,
+            "bad_groups": 0
+          },
+          "daily_sku": {
+            "groups": 5270,
+            "bad_groups": 0
+          },
+          "segment_buyers": {
+            "groups": 3,
+            "bad_groups": 0
+          },
+          "revenue_error_pct": 0.0,
+          "ok": true
+        }
+      },
+      "full": {
+        "median_ms": 1407.71,
+        "max_ms": 1968.05,
+        "batches_matching_recompute": 8,
+        "first_wrong_batch": null,
+        "final": {
+          "revenue_by_region": {
+            "groups": 28,
+            "bad_groups": 0
+          },
+          "daily_sku": {
+            "groups": 5270,
+            "bad_groups": 0
+          },
+          "segment_buyers": {
+            "groups": 3,
+            "bad_groups": 0
+          },
+          "revenue_error_pct": 0.0,
+          "ok": true
+        }
+      },
+      "naive": {
+        "median_ms": 73.96,
+        "max_ms": 93.96,
+        "batches_matching_recompute": 0,
+        "first_wrong_batch": 0,
+        "final": {
+          "revenue_by_region": {
+            "groups": 28,
+            "bad_groups": 28
+          },
+          "daily_sku": {
+            "groups": 5270,
+            "bad_groups": 517
+          },
+          "segment_buyers": {
+            "groups": 3,
+            "bad_groups": 3
+          },
+          "revenue_error_pct": 0.69,
+          "ok": false
+        }
+      }
+    },
+    {
+      "n_orders": 400000,
+      "seed": 2,
+      "batches": 8,
+      "batch_size": 1000,
+      "ivm": {
+        "median_ms": 78.1,
+        "max_ms": 135.81,
+        "batches_matching_recompute": 8,
+        "first_wrong_batch": null,
+        "final": {
+          "revenue_by_region": {
+            "groups": 28,
+            "bad_groups": 0
+          },
+          "daily_sku": {
+            "groups": 5283,
+            "bad_groups": 0
+          },
+          "segment_buyers": {
+            "groups": 3,
+            "bad_groups": 0
+          },
+          "revenue_error_pct": 0.0,
+          "ok": true
+        }
+      },
+      "full": {
+        "median_ms": 1322.28,
+        "max_ms": 1525.79,
+        "batches_matching_recompute": 8,
+        "first_wrong_batch": null,
+        "final": {
+          "revenue_by_region": {
+            "groups": 28,
+            "bad_groups": 0
+          },
+          "daily_sku": {
+            "groups": 5283,
+            "bad_groups": 0
+          },
+          "segment_buyers": {
+            "groups": 3,
+            "bad_groups": 0
+          },
+          "revenue_error_pct": 0.0,
+          "ok": true
+        }
+      },
+      "naive": {
+        "median_ms": 63.66,
+        "max_ms": 71.65,
+        "batches_matching_recompute": 0,
+        "first_wrong_batch": 0,
+        "final": {
+          "revenue_by_region": {
+            "groups": 28,
+            "bad_groups": 28
+          },
+          "daily_sku": {
+            "groups": 5283,
+            "bad_groups": 519
+          },
+          "segment_buyers": {
+            "groups": 3,
+            "bad_groups": 3
+          },
+          "revenue_error_pct": 0.675,
+          "ok": false
+        }
+      }
+    }
+  ],
+  "batch_sweep": [
+    {
+      "batch_size": 100,
+      "ivm_ms": 15.37,
+      "affected_rows": 131,
+      "full_ms": 395.96,
+      "speedup": 25.76
+    },
+    {
+      "batch_size": 1000,
+      "ivm_ms": 57.76,
+      "affected_rows": 1313,
+      "full_ms": 546.64,
+      "speedup": 9.46
+    },
+    {
+      "batch_size": 10000,
+      "ivm_ms": 296.22,
+      "affected_rows": 12333,
+      "full_ms": 665.7,
+      "speedup": 2.25
+    },
+    {
+      "batch_size": 50000,
+      "ivm_ms": 928.47,
+      "affected_rows": 52912,
+      "full_ms": 1060.69,
+      "speedup": 1.14
+    },
+    {
+      "batch_size": 200000,
+      "ivm_ms": 4069.42,
+      "affected_rows": 177340,
+      "full_ms": 3378.71,
+      "speedup": 0.83
+    }
+  ],
+  "dimension_fanout": [
+    {
+      "batch": "100 region moves",
+      "ivm_ms": 27.84,
+      "ivm_ok": true,
+      "affected_rows": 1953,
+      "full_ms": 344.24,
+      "full_ok": true,
+      "naive_ms": 2.47,
+      "naive_ok": false
+    },
+    {
+      "batch": "100 email-only updates",
+      "ivm_ms": 2.07,
+      "ivm_ok": true,
+      "affected_rows": 0,
+      "full_ms": 362.89,
+      "full_ok": true,
+      "naive_ms": 1.71,
+      "naive_ok": true
+    }
+  ]
+}

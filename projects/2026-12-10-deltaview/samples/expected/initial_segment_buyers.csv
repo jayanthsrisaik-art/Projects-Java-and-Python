@@ -1,0 +1,4 @@
+segment,buyers,orders,revenue_cents,last_order_date
+consumer,3,7,11850,2026-12-02
+enterprise,1,2,56000,2026-12-02
+smb,1,2,17300,2026-12-02

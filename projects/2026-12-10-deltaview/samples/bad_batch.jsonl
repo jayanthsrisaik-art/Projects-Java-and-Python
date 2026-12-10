@@ -1,0 +1,2 @@
+{"table": "orders", "op": "upsert", "row": {"order_id": 116, "customer_id": 1, "order_date": "2026-12-04", "status": "placed", "sku": "SKU-0001", "amount_cents": 400}}
+{"table": "orders", "op": "upsert", "row": {"order_id": 117, "customer_id": 1, "order_date": "2026-12-04", "status": "placed", "sku": "SKU-0001", "amount_cents": "12.50"}}

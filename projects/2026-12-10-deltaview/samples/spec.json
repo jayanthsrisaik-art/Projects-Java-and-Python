@@ -1,0 +1,137 @@
+{
+  "tables": {
+    "customers": {
+      "key": [
+        "customer_id"
+      ],
+      "columns": {
+        "customer_id": "INTEGER",
+        "region": "TEXT",
+        "segment": "TEXT",
+        "email": "TEXT"
+      }
+    },
+    "orders": {
+      "key": [
+        "order_id"
+      ],
+      "columns": {
+        "order_id": "INTEGER",
+        "customer_id": "INTEGER",
+        "order_date": "TEXT",
+        "status": "TEXT",
+        "sku": "TEXT",
+        "amount_cents": "INTEGER"
+      }
+    }
+  },
+  "views": [
+    {
+      "name": "revenue_by_region",
+      "from": "orders",
+      "join": {
+        "table": "customers",
+        "on": {
+          "customer_id": "customer_id"
+        },
+        "type": "left"
+      },
+      "where": [
+        [
+          "orders.status",
+          "not_in",
+          [
+            "cancelled"
+          ]
+        ]
+      ],
+      "group_by": [
+        "customers.region",
+        "orders.status"
+      ],
+      "aggregates": {
+        "n_orders": [
+          "count",
+          "*"
+        ],
+        "revenue_cents": [
+          "sum",
+          "orders.amount_cents"
+        ],
+        "avg_order_cents": [
+          "avg",
+          "orders.amount_cents"
+        ],
+        "smallest_cents": [
+          "min",
+          "orders.amount_cents"
+        ],
+        "largest_cents": [
+          "max",
+          "orders.amount_cents"
+        ],
+        "distinct_skus": [
+          "count_distinct",
+          "orders.sku"
+        ]
+      }
+    },
+    {
+      "name": "daily_sku",
+      "from": "orders",
+      "where": [
+        [
+          "orders.status",
+          "!=",
+          "cancelled"
+        ]
+      ],
+      "group_by": [
+        "orders.order_date",
+        "orders.sku"
+      ],
+      "aggregates": {
+        "units": [
+          "count",
+          "*"
+        ],
+        "revenue_cents": [
+          "sum",
+          "orders.amount_cents"
+        ]
+      }
+    },
+    {
+      "name": "segment_buyers",
+      "from": "orders",
+      "join": {
+        "table": "customers",
+        "on": {
+          "customer_id": "customer_id"
+        },
+        "type": "inner"
+      },
+      "group_by": [
+        "customers.segment"
+      ],
+      "aggregates": {
+        "buyers": [
+          "count_distinct",
+          "orders.customer_id"
+        ],
+        "orders": [
+          "count",
+          "*"
+        ],
+        "revenue_cents": [
+          "sum",
+          "orders.amount_cents"
+        ],
+        "last_order_date": [
+          "max",
+          "orders.order_date"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+order_id,customer_id,order_date,status,sku,amount_cents
+101,1,2026-12-01,delivered,SKU-0001,1200
+102,1,2026-12-01,shipped,SKU-0002,800
+103,2,2026-12-01,delivered,SKU-0001,15000
+104,2,2026-12-02,placed,SKU-0003,2300
+105,3,2026-12-01,delivered,SKU-0001,950
+106,3,2026-12-02,cancelled,SKU-0004,4000
+107,4,2026-12-02,delivered,SKU-0005,56000
+108,4,2026-12-02,shipped,SKU-0005,
+109,5,2026-12-01,delivered,SKU-0002,700
+110,5,2026-12-02,placed,SKU-0001,1100
+111,6,2026-12-02,placed,SKU-0003,2600
+112,1,2026-12-02,delivered,SKU-0003,3100

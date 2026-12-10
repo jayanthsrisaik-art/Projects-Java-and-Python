@@ -1,0 +1,6 @@
+customer_id,region,segment,email
+1,north,consumer,ana@example.test
+2,north,smb,bo@example.test
+3,south,consumer,cy@example.test
+4,east,enterprise,di@example.test
+5,west,consumer,ed@example.test
