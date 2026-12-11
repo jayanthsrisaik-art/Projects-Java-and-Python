@@ -1,0 +1,3 @@
+participants: 6  mode: any
+feasible: no (hall)
+Ana, Ben and Cai (3 people) may only give to Dev and Eli (2 people), so someone is left without a recipient.

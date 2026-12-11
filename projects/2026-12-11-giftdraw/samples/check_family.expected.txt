@@ -1,0 +1,2 @@
+participants: 9  mode: cycle
+feasible: yes (6152 possible draws)

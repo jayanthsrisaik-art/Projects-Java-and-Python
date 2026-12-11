@@ -1,0 +1,12 @@
+{
+  "mode": "any",
+  "participants": [
+    {"name": "Ana", "household": "flat 3"},
+    {"name": "Ben", "household": "flat 3"},
+    {"name": "Cai", "household": "flat 3"},
+    {"name": "Dev"},
+    {"name": "Eli"},
+    {"name": "Fay"}
+  ],
+  "exclusions": [["Ana", "Fay"], ["Ben", "Fay"], ["Cai", "Fay"]]
+}

@@ -1,0 +1,10 @@
+method: rejection
+Asha -> Priya
+Vikram -> Diego
+Meera -> Sofia
+Tom -> Meera
+Lena -> Asha
+Sofia -> Vikram
+Diego -> Kenji
+Kenji -> Lena
+Priya -> Tom

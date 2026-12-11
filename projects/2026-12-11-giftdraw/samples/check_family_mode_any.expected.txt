@@ -1,0 +1,2 @@
+participants: 9  mode: any
+feasible: yes (22296 possible draws)
