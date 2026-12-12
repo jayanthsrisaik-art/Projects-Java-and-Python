@@ -241,3 +241,21 @@ def test_health_reports_status_and_counts(env):
     assert client.get("/api/health").json() == {"status": "ok", "exchanges": 0, "version": "1.0.0"}
     client.post("/api/exchanges", json={"name": "One"})
     assert client.get("/api/health").json()["exchanges"] == 1
+
+
+def test_household_and_mode_changes_report_feasibility(env):
+    client, _ = env
+    ex, org, tokens = make_exchange(client, [("Ana", "flat"), ("Ben", "flat"), ("Cai", ""), ("Dev", "")])
+    eid = ex["exchange_id"]
+    cai = tokens["Cai"]["participant_id"]
+    r = client.put(f"/api/exchanges/{eid}/participants/{cai}/household", headers=org, json={"household": "FLAT"})
+    body = r.json()
+    assert r.status_code == 200 and body["feasibility"]["feasible"] is False
+    stuck = body["feasibility"]
+    assert set(stuck["givers"]) <= {"Ana", "Ben", "Cai"} and len(stuck["receivers"]) < len(stuck["givers"])
+    r = client.put(f"/api/exchanges/{eid}/participants/{cai}/household", headers=org, json={"household": ""})
+    assert r.json()["feasibility"]["feasible"] is True
+    # Ana/Ben households: 'any' has 4 draws, a single loop has 2
+    assert r.json()["feasibility"]["count"] == 4
+    m = client.put(f"/api/exchanges/{eid}/mode", headers=org, json={"mode": "cycle"})
+    assert m.json()["feasibility"] == {**m.json()["feasibility"], "feasible": True, "count": 2}

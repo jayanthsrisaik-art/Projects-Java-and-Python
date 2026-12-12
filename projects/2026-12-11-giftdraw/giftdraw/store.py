@@ -273,7 +273,9 @@ class Store:
             if ex["status"] != "open":
                 raise StoreError(409, "already_drawn", "The mode cannot change after the draw.")
             c.execute("UPDATE exchanges SET mode = ? WHERE id = ?", (mode, exchange_id))
-        return {"mode": mode}
+            problem, _ = self._problem(c, exchange_id)
+            feas = core.check(problem, mode)
+        return {"mode": mode, "feasibility": feas}
 
     def set_household(self, exchange_id: str, token: str | None, pid: int, household: str) -> dict:
         household = _clean_household(household)
@@ -283,7 +285,9 @@ class Store:
                 raise StoreError(409, "already_drawn", "Households cannot change after the draw.")
             self._pid(c, exchange_id, pid)
             c.execute("UPDATE participants SET household = ? WHERE id = ?", (household, pid))
-        return {"id": pid, "household": household}
+            problem, _ = self._problem(c, exchange_id)
+            feas = core.check(problem, ex["mode"])
+        return {"id": pid, "household": household, "feasibility": feas}
 
     def add_exclusion(self, exchange_id: str, token: str | None, giver_id: int, receiver_id: int,
                       both_ways: bool = False) -> dict:
