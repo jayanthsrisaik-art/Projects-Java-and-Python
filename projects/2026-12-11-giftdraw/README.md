@@ -109,6 +109,7 @@ Ana, Ben and Cai (3 people) may only give to Dev and Eli (2 people), so someone 
 python -m pytest -q                  # 33 tests: algorithms, API, CLI samples, bench smoke
 (cd web && npm test)                 # 12 tests: routing, token vault, summaries, API client
 (cd web && node e2e/flow.cjs)        # real browser + live uvicorn (needs Playwright + Chromium)
+scripts/check_all.sh                 # all of the above + a live HTTP smoke test, in one command
 ```
 
 What the tests check:
