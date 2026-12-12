@@ -1,0 +1,9 @@
+{
+  "status": "syntax_error",
+  "detected_at_char": 1,
+  "chars_received": 7,
+  "aborted": false,
+  "violations": [],
+  "error": "unexpected character '`' where a value was expected",
+  "chars_total": 165
+}

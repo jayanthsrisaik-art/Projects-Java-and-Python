@@ -1,0 +1,15 @@
+{
+  "status": "invalid",
+  "detected_at_char": 85,
+  "chars_received": 86,
+  "aborted": true,
+  "violations": [
+    {
+      "path": "$.priority",
+      "rule": "enum",
+      "message": "'u'... matches none of ['low', 'normal', 'high']",
+      "offset": 84
+    }
+  ],
+  "chars_total": 222
+}

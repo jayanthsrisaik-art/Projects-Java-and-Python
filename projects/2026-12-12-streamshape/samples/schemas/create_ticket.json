@@ -1,0 +1,16 @@
+{
+  "title": "create_ticket",
+  "description": "Open a support ticket from a customer email.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["customer_id", "title", "priority", "category", "summary", "tags"],
+  "properties": {
+    "customer_id": {"type": "string", "pattern": "^C\\d{6}$"},
+    "title": {"type": "string", "minLength": 5, "maxLength": 80},
+    "priority": {"enum": ["low", "normal", "high"]},
+    "category": {"enum": ["billing", "bug", "account", "feature_request", "outage"]},
+    "refund_amount": {"type": ["number", "null"], "minimum": 0},
+    "summary": {"type": "string", "maxLength": 400},
+    "tags": {"type": "array", "maxItems": 5, "items": {"type": "string", "maxLength": 20}}
+  }
+}

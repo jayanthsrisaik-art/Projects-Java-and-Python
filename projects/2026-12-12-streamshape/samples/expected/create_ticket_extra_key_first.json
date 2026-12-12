@@ -1,0 +1,15 @@
+{
+  "status": "invalid",
+  "detected_at_char": 5,
+  "chars_received": 7,
+  "aborted": true,
+  "violations": [
+    {
+      "path": "$.rea",
+      "rule": "additionalProperties",
+      "message": "key 'rea'... is not allowed (allowed: customer_id, title, priority, category, refund_amount, summary, tags)",
+      "offset": 4
+    }
+  ],
+  "chars_total": 372
+}

@@ -1,0 +1,183 @@
+{
+  "config": {
+    "seeds": [
+      1,
+      2,
+      3
+    ],
+    "per_mode": 150,
+    "chunking": "token_chunks 1-8 chars"
+  },
+  "modes": {
+    "valid": {
+      "n": 450,
+      "oracle_rejected": 0,
+      "verdict_agreement": 1.0,
+      "exact_status_agreement": 1.0,
+      "median_frac_read_at_detection": null,
+      "mean_frac_read_at_detection": null,
+      "p90_frac_read_at_detection": null,
+      "chars_not_needed_share": null
+    },
+    "enum_drift": {
+      "n": 450,
+      "oracle_rejected": 450,
+      "verdict_agreement": 1.0,
+      "exact_status_agreement": 1.0,
+      "median_frac_read_at_detection": 0.243,
+      "mean_frac_read_at_detection": 0.247,
+      "p90_frac_read_at_detection": 0.407,
+      "chars_not_needed_share": 0.798
+    },
+    "extra_key": {
+      "n": 450,
+      "oracle_rejected": 450,
+      "verdict_agreement": 1.0,
+      "exact_status_agreement": 1.0,
+      "median_frac_read_at_detection": 0.016,
+      "mean_frac_read_at_detection": 0.282,
+      "p90_frac_read_at_detection": 0.862,
+      "chars_not_needed_share": 0.714
+    },
+    "wrong_type": {
+      "n": 450,
+      "oracle_rejected": 450,
+      "verdict_agreement": 1.0,
+      "exact_status_agreement": 1.0,
+      "median_frac_read_at_detection": 0.51,
+      "mean_frac_read_at_detection": 0.602,
+      "p90_frac_read_at_detection": 0.981,
+      "chars_not_needed_share": 0.371
+    },
+    "too_long": {
+      "n": 450,
+      "oracle_rejected": 450,
+      "verdict_agreement": 1.0,
+      "exact_status_agreement": 1.0,
+      "median_frac_read_at_detection": 0.307,
+      "mean_frac_read_at_detection": 0.473,
+      "p90_frac_read_at_detection": 0.958,
+      "chars_not_needed_share": 0.49
+    },
+    "pattern_mismatch": {
+      "n": 450,
+      "oracle_rejected": 450,
+      "verdict_agreement": 1.0,
+      "exact_status_agreement": 1.0,
+      "median_frac_read_at_detection": 0.128,
+      "mean_frac_read_at_detection": 0.152,
+      "p90_frac_read_at_detection": 0.302,
+      "chars_not_needed_share": 0.864
+    },
+    "out_of_range": {
+      "n": 450,
+      "oracle_rejected": 450,
+      "verdict_agreement": 1.0,
+      "exact_status_agreement": 1.0,
+      "median_frac_read_at_detection": 0.516,
+      "mean_frac_read_at_detection": 0.614,
+      "p90_frac_read_at_detection": 1.0,
+      "chars_not_needed_share": 0.358
+    },
+    "missing_required": {
+      "n": 450,
+      "oracle_rejected": 450,
+      "verdict_agreement": 1.0,
+      "exact_status_agreement": 1.0,
+      "median_frac_read_at_detection": 1.0,
+      "mean_frac_read_at_detection": 1.0,
+      "p90_frac_read_at_detection": 1.0,
+      "chars_not_needed_share": 0.0
+    },
+    "markdown_fence": {
+      "n": 450,
+      "oracle_rejected": 450,
+      "verdict_agreement": 1.0,
+      "exact_status_agreement": 1.0,
+      "median_frac_read_at_detection": 0.002,
+      "mean_frac_read_at_detection": 0.002,
+      "p90_frac_read_at_detection": 0.004,
+      "chars_not_needed_share": 0.998
+    },
+    "prose_prefix": {
+      "n": 450,
+      "oracle_rejected": 450,
+      "verdict_agreement": 1.0,
+      "exact_status_agreement": 1.0,
+      "median_frac_read_at_detection": 0.002,
+      "mean_frac_read_at_detection": 0.002,
+      "p90_frac_read_at_detection": 0.004,
+      "chars_not_needed_share": 0.998
+    },
+    "python_literals": {
+      "n": 450,
+      "oracle_rejected": 450,
+      "verdict_agreement": 1.0,
+      "exact_status_agreement": 1.0,
+      "median_frac_read_at_detection": 0.591,
+      "mean_frac_read_at_detection": 0.645,
+      "p90_frac_read_at_detection": 0.99,
+      "chars_not_needed_share": 0.369
+    },
+    "trailing_comma": {
+      "n": 450,
+      "oracle_rejected": 450,
+      "verdict_agreement": 1.0,
+      "exact_status_agreement": 1.0,
+      "median_frac_read_at_detection": 1.0,
+      "mean_frac_read_at_detection": 1.0,
+      "p90_frac_read_at_detection": 1.0,
+      "chars_not_needed_share": 0.0
+    },
+    "unescaped_quote": {
+      "n": 450,
+      "oracle_rejected": 450,
+      "verdict_agreement": 1.0,
+      "exact_status_agreement": 1.0,
+      "median_frac_read_at_detection": 0.198,
+      "mean_frac_read_at_detection": 0.391,
+      "p90_frac_read_at_detection": 0.885,
+      "chars_not_needed_share": 0.673
+    }
+  },
+  "rejected_overall": {
+    "docs": 5400,
+    "median_frac_read_at_detection": 0.311,
+    "mean_frac_read_at_detection": 0.451,
+    "chars_not_needed_share": 0.56,
+    "validate_at_end_frac": 1.0
+  },
+  "truncation": {
+    "n": 450,
+    "flagged_truncated": 450,
+    "cap_parses": 450,
+    "cap_passes_schema": 46,
+    "ss_fields": 2905,
+    "ss_wrong": 0,
+    "cap_fields": 3132,
+    "cap_wrong": 211,
+    "cap_wrong_nonstring": 7,
+    "ss_mean_recovered_share": 0.506
+  },
+  "premature_values": {
+    "docs": 450,
+    "chunks": 46333,
+    "ss_field_events": 7482,
+    "ss_wrong": 0,
+    "cap_premature_nonstring": 945,
+    "cap_premature_string": 3158,
+    "cap_docs_with_premature_nonstring": 225,
+    "nonstring_leaves": 2475,
+    "string_leaves": 3345
+  },
+  "timing": {
+    "streamshape_s": 0.16041473900168057,
+    "close_and_parse_s": 0.9449016599994593,
+    "end_validate_s": 0.05495826600167675,
+    "chars": 208041,
+    "streamshape_us_per_char": 0.77,
+    "close_and_parse_us_per_char": 4.54,
+    "end_validate_us_per_char": 0.26
+  },
+  "disagreements": []
+}

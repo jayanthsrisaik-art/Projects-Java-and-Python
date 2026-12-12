@@ -1,0 +1,15 @@
+{
+  "status": "invalid",
+  "detected_at_char": 83,
+  "chars_received": 84,
+  "aborted": true,
+  "violations": [
+    {
+      "path": "$.duration_minutes",
+      "rule": "type",
+      "message": "got string, expected integer",
+      "offset": 82
+    }
+  ],
+  "chars_total": 163
+}

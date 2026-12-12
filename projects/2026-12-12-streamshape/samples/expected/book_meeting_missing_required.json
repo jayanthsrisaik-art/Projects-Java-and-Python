@@ -1,0 +1,15 @@
+{
+  "status": "invalid",
+  "detected_at_char": 146,
+  "chars_received": 146,
+  "aborted": false,
+  "violations": [
+    {
+      "path": "$",
+      "rule": "required",
+      "message": "missing video",
+      "offset": 145
+    }
+  ],
+  "chars_total": 146
+}
