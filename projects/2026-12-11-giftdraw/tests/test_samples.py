@@ -13,6 +13,7 @@ CASES = [
     (["check", "family.json", "--mode", "any"], "check_family_mode_any.expected.txt", 0),
     (["draw", "family.json", "--seed", "7"], "draw_family_seed_7.expected.txt", 0),
     (["check", "impossible.json"], "check_impossible.expected.txt", 1),
+    (["check", "impossible.json", "--json"], "check_impossible_json.expected.json", 1),
 ]
 
 

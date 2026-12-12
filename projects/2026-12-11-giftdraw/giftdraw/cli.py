@@ -1,6 +1,7 @@
 """Command line: check feasibility or run a seeded draw on a JSON file.
 
     python -m giftdraw check samples/family.json
+    python -m giftdraw check samples/impossible.json --json
     python -m giftdraw draw samples/family.json --seed 7
 """
 
@@ -31,6 +32,7 @@ def main(argv: list[str] | None = None) -> int:
     c = sub.add_parser("check", help="is a draw possible? why not?")
     c.add_argument("file")
     c.add_argument("--mode", choices=core.MODES)
+    c.add_argument("--json", action="store_true", help="print the report as JSON (for scripts and CI)")
     d = sub.add_parser("draw", help="run a draw and print every pair (local use only)")
     d.add_argument("file")
     d.add_argument("--mode", choices=core.MODES)
@@ -41,6 +43,9 @@ def main(argv: list[str] | None = None) -> int:
     mode = args.mode or mode
     if args.cmd == "check":
         report = core.check(problem, mode)
+        if args.json:
+            print(json.dumps({"participants": problem.n, "mode": mode, **report}, indent=2, sort_keys=True))
+            return 0 if report["feasible"] else 1
         print(f"participants: {problem.n}  mode: {mode}")
         if report["feasible"]:
             count = report.get("count")

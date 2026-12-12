@@ -1,0 +1,16 @@
+{
+  "feasible": false,
+  "givers": [
+    "Ana",
+    "Ben",
+    "Cai"
+  ],
+  "message": "Ana, Ben and Cai (3 people) may only give to Dev and Eli (2 people), so someone is left without a recipient.",
+  "mode": "any",
+  "participants": 6,
+  "reason": "hall",
+  "receivers": [
+    "Dev",
+    "Eli"
+  ]
+}

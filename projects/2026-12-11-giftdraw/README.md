@@ -89,6 +89,7 @@ Offline CLI on a JSON file (`samples/family.json`):
 ```bash
 python -m giftdraw check samples/family.json            # feasibility + number of valid draws
 python -m giftdraw check samples/impossible.json        # exit code 1 + Hall explanation
+python -m giftdraw check samples/impossible.json --json # same report as JSON (for scripts/CI)
 python -m giftdraw draw samples/family.json --seed 7    # prints every pair (local use only)
 python -m giftdraw.bench                                # regenerates samples/bench_report.md (~40 s)
 ```
