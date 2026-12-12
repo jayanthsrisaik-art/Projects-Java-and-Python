@@ -1,0 +1,15 @@
+{
+  "mode": "cycle",
+  "participants": [
+    {"name": "Asha", "household": "Rao"},
+    {"name": "Vikram", "household": "Rao"},
+    {"name": "Meera", "household": "Rao"},
+    {"name": "Tom", "household": "Becker"},
+    {"name": "Lena", "household": "Becker"},
+    {"name": "Sofia", "household": "Alvarez"},
+    {"name": "Diego", "household": "Alvarez"},
+    {"name": "Kenji"},
+    {"name": "Priya"}
+  ],
+  "exclusions": [["Kenji", "Priya"], ["Asha", "Tom"], ["Sofia", "Kenji"]]
+}
