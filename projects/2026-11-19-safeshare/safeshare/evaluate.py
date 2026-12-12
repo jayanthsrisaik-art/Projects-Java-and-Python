@@ -22,6 +22,7 @@ assumption, reported as relative error against the original data.
 from __future__ import annotations
 
 import csv
+import math
 import random
 from pathlib import Path
 
@@ -170,7 +171,8 @@ def query_error(specs, records, released, queries, floor=10) -> dict:
         errs.append(abs(est - true) / max(true, floor))
     errs.sort()
     return {"queries": len(errs), "median_rel_error": errs[len(errs) // 2],
-            "mean_rel_error": sum(errs) / len(errs),
+            # fsum is exactly rounded: sum() gives different last digits on 3.11 vs 3.12+
+            "mean_rel_error": math.fsum(errs) / len(errs),
             "p90_rel_error": errs[int(0.9 * (len(errs) - 1))]}
 
 
