@@ -222,3 +222,15 @@ def test_concurrent_draws_produce_exactly_one_draw(tmp_path):
         t.join()
     assert sorted(results) == [200] + [409] * 7
     assert len(store._assignment_names(ex["exchange_id"])) == 12
+
+
+def test_security_headers_and_no_store_on_api(env):
+    client, _ = env
+    r = client.post("/api/exchanges", json={"name": "Headers"})
+    assert r.headers["X-Content-Type-Options"] == "nosniff"
+    assert r.headers["Referrer-Policy"] == "no-referrer"
+    assert "frame-ancestors 'none'" in r.headers["Content-Security-Policy"]
+    assert r.headers["Cache-Control"] == "no-store"
+    # error responses carry them too
+    bad = client.get("/api/me")
+    assert bad.status_code == 401 and bad.headers["X-Frame-Options"] == "DENY"

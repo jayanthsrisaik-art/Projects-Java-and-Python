@@ -14,6 +14,16 @@ from .store import Store, StoreError
 
 WEB = Path(__file__).resolve().parent.parent / "web"
 
+# The UI loads only same-origin scripts and styles, and tokens live in the URL fragment,
+# so a strict policy costs nothing and limits the damage of any injected markup.
+SECURITY_HEADERS = {
+    "Content-Security-Policy": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; "
+                               "connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+    "X-Content-Type-Options": "nosniff",
+    "Referrer-Policy": "no-referrer",
+    "X-Frame-Options": "DENY",
+}
+
 
 class CreateExchange(BaseModel):
     name: str = Field(min_length=1, max_length=60)
@@ -48,6 +58,15 @@ def create_app(store: Store | None = None, serve_web: bool = True) -> FastAPI:
     store = store or Store(os.environ.get("GIFTDRAW_DB", "giftdraw.db"))
     app = FastAPI(title="giftdraw", version="1.0.0")
     app.state.store = store
+
+    @app.middleware("http")
+    async def security_headers(request: Request, call_next):
+        response = await call_next(request)
+        for name, value in SECURITY_HEADERS.items():
+            response.headers.setdefault(name, value)
+        if request.url.path.startswith("/api/"):
+            response.headers.setdefault("Cache-Control", "no-store")  # never cache recipient pages
+        return response
 
     @app.exception_handler(StoreError)
     async def store_error(_: Request, exc: StoreError) -> JSONResponse:
