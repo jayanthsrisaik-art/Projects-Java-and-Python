@@ -76,6 +76,12 @@ def create_app(store: Store | None = None, serve_web: bool = True) -> FastAPI:
     Org = Header(default=None, alias="X-Organizer-Token")
     Tok = Header(default=None, alias="X-Participant-Token")
 
+    @app.get("/api/health")
+    def health() -> dict:
+        from . import __version__
+
+        return {**store.health(), "version": __version__}
+
     @app.post("/api/exchanges", status_code=201)
     def create(body: CreateExchange) -> dict:
         return store.create_exchange(body.name, body.budget, body.mode)

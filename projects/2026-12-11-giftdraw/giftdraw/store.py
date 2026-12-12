@@ -136,6 +136,12 @@ class Store:
             else:
                 self.conn.execute("COMMIT")
 
+    def health(self) -> dict:
+        with self._lock:
+            self.conn.execute("SELECT 1").fetchone()
+            exchanges = self.conn.execute("SELECT COUNT(*) FROM exchanges").fetchone()[0]
+        return {"status": "ok", "exchanges": exchanges}
+
     # ------------------------------------------------------------------ auth
 
     def _exchange(self, c: sqlite3.Connection, exchange_id: str) -> sqlite3.Row:

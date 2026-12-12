@@ -14,8 +14,8 @@ const ROOT = path.resolve(__dirname, "..", "..");
 async function waitForServer() {
   for (let i = 0; i < 100; i++) {
     try {
-      const r = await fetch(`${BASE}/api/join/none`);
-      if (r.status === 404) return;
+      const r = await fetch(`${BASE}/api/health`);
+      if (r.ok) return;
     } catch { /* not up yet */ }
     await new Promise((r) => setTimeout(r, 100));
   }

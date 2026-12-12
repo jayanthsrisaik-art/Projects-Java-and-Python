@@ -234,3 +234,10 @@ def test_security_headers_and_no_store_on_api(env):
     # error responses carry them too
     bad = client.get("/api/me")
     assert bad.status_code == 401 and bad.headers["X-Frame-Options"] == "DENY"
+
+
+def test_health_reports_status_and_counts(env):
+    client, _ = env
+    assert client.get("/api/health").json() == {"status": "ok", "exchanges": 0, "version": "1.0.0"}
+    client.post("/api/exchanges", json={"name": "One"})
+    assert client.get("/api/health").json()["exchanges"] == 1
