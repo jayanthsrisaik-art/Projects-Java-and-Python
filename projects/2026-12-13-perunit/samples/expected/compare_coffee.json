@@ -1,0 +1,155 @@
+{
+  "group": "coffee",
+  "dimension": "mass",
+  "basis": "per 100 g",
+  "ranked": [
+    {
+      "rank": 1,
+      "store": "eurogrocer",
+      "sku": "EU-000369",
+      "title": "Oakmere Whole Bean Coffee Roast No. 2 2x340gr (12 oz)",
+      "price": 11.02,
+      "unit_price": 1.6206,
+      "total": 680.0,
+      "confidence": 0.9973
+    },
+    {
+      "rank": 2,
+      "store": "freshmart",
+      "sku": "FR-000176",
+      "title": "Tidewater Decaf Ground Coffee, 100% Arabica, 1 lb",
+      "price": 7.93,
+      "unit_price": 1.7483,
+      "total": 453.59,
+      "confidence": 0.9998
+    },
+    {
+      "rank": 3,
+      "store": "valuebox",
+      "sku": "VA-000043",
+      "title": "Whole Bean Coffee by Hwy 41 Foods - 100% Arabica - 340g Box x 2",
+      "price": 11.94,
+      "unit_price": 1.7559,
+      "total": 680.0,
+      "confidence": 0.9945
+    },
+    {
+      "rank": 4,
+      "store": "eurogrocer",
+      "sku": "EU-000005",
+      "title": "Greenleaf Espresso Beans Blend 78 250g",
+      "price": 4.52,
+      "unit_price": 1.808,
+      "total": 250.0,
+      "confidence": 0.9977
+    },
+    {
+      "rank": 5,
+      "store": "valuebox",
+      "sku": "VA-000206",
+      "title": "Whole Bean Coffee by Juniper - Blend 12 - 250g - 40 Servings",
+      "price": 4.54,
+      "unit_price": 1.816,
+      "total": 250.0,
+      "confidence": 0.9951
+    },
+    {
+      "rank": 6,
+      "store": "eurogrocer",
+      "sku": "EU-000316",
+      "title": "Sunvale Decaf Ground Coffee 2 x 250g",
+      "price": 9.15,
+      "unit_price": 1.83,
+      "total": 500.0,
+      "confidence": 0.9993
+    },
+    {
+      "rank": 7,
+      "store": "freshmart",
+      "sku": "FR-000315",
+      "title": "Kestrel Whole Bean Coffee, 100% Arabica, 340 g (12 oz)",
+      "price": 6.5,
+      "unit_price": 1.9118,
+      "total": 340.0,
+      "confidence": 0.9985
+    },
+    {
+      "rank": 8,
+      "store": "valuebox",
+      "sku": "VA-000238",
+      "title": "Decaf Ground Coffee by No. 7 Pantry - 100% Arabica - 1 kg (35.3 OZ)",
+      "price": 20.11,
+      "unit_price": 2.011,
+      "total": 1000.0,
+      "confidence": 0.9988
+    },
+    {
+      "rank": 9,
+      "store": "megamart",
+      "sku": "ME-000052",
+      "title": "NO. 7 PANTRY DECAF GROUND COFFEE 100% ARABICA 1 KG",
+      "price": 20.25,
+      "unit_price": 2.025,
+      "total": 1000.0,
+      "confidence": 0.9979
+    },
+    {
+      "rank": 10,
+      "store": "megamart",
+      "sku": "ME-000104",
+      "title": "JUNIPER DECAF GROUND COFFEE ROAST NO. 9 1 KG 100 USES",
+      "price": 20.75,
+      "unit_price": 2.075,
+      "total": 1000.0,
+      "confidence": 0.9965
+    },
+    {
+      "rank": 11,
+      "store": "cornershop",
+      "sku": "CS-2",
+      "title": "Instant Coffee 200g Jar",
+      "price": 6.5,
+      "unit_price": 3.25,
+      "total": 200.0,
+      "confidence": 0.9977
+    }
+  ],
+  "excluded": [
+    {
+      "store": "cornershop",
+      "sku": "CS-1",
+      "title": "House Blend Coffee Pods 4 x 10 Pods",
+      "price": 11.0,
+      "dim": "count",
+      "confidence": 0.991,
+      "excluded_reason": "sold by count, not comparable"
+    },
+    {
+      "store": "cornershop",
+      "sku": "CS-3",
+      "title": "Cold Brew Coffee 4 x 250ml",
+      "price": 7.0,
+      "dim": "volume",
+      "confidence": 0.9993,
+      "excluded_reason": "sold by volume, not comparable"
+    },
+    {
+      "store": "valuebox",
+      "sku": "VA-000211",
+      "title": "Ground Coffee by Kestrel - Blend 83 - Pack of 3 x 12 Oz (340 g)",
+      "price": 18.7,
+      "dim": "mass",
+      "confidence": 0.9293,
+      "excluded_reason": "needs review"
+    },
+    {
+      "store": "valuebox",
+      "sku": "VA-000340",
+      "title": "Whole Bean Coffee by Copper Kettle - 100% Arabica - 12 OZ Pack",
+      "price": 6.53,
+      "dim": "mass",
+      "confidence": 0.9821,
+      "excluded_reason": "needs review"
+    }
+  ]
+}

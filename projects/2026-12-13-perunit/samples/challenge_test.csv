@@ -1,0 +1,46 @@
+title,price,true_dim,true_total,note
+Maple Syrup 12.5 fl oz,8.99,volume,369.6691,
+Brown Rice 2 lb Bag,3.49,mass,907.1847,container noun
+Sparkling Cider 750 mL Bottle,4.99,volume,750.0000,
+Frozen Peas 4 x 450g,6.00,mass,1800.0000,
+"Iced Tea 6 Pack, 16.9 oz Bottles",5.99,volume,2998.7559,oz = fluid ounces
+Mayonnaise 30 oz Jar,5.49,mass,850.4857,oz = net weight
+Multivitamin Gummies 150 Count,12.99,count,150.0000,
+"Melatonin 5mg 60 Tablets, 2 Pack",9.98,count,120.0000,strength + pack
+"Garbage Bags 30 Gallon, 28 Bags",11.49,count,28.0000,capacity is not content
+Canned Tomatoes 6 x 400g,5.40,mass,2400.0000,
+"Body Wash 18 fl oz, Pack of 2",10.98,volume,1064.6471,
+Peanuts 1.5 kg,9.99,mass,1500.0000,
+Dish Soap 709 ml (24 fl oz),3.99,volume,709.0000,restated size
+Coffee Beans 2 x 1kg,34.00,mass,2000.0000,
+Hand Sanitizer 8 oz,2.99,volume,236.5882,oz = fluid ounces
+Mustard 14 oz Squeeze Bottle,2.49,mass,396.8933,oz = net weight
+Toilet Paper 18 Double Rolls,17.99,count,18.0000,modifier between number and unit
+Sports Drink 8 x 20 fl oz,9.99,volume,4731.7647,
+Popcorn Kernels 30 oz,4.29,mass,850.4857,oz = weight
+Wholemeal Bread Flour 1.5kg,2.10,mass,1500.0000,
+Cotton Swabs 500 ct,3.99,count,500.0000,
+"Chickpeas 15.5 oz Can, Pack of 8",9.52,mass,3515.3409,container noun + pack
+"Coconut Milk 13.5 fl oz, 6 Pack",14.94,volume,2395.4559,
+"Detergent Pods 3-in-1, 2 x 45 Pods",25.98,count,90.0000,
+Rolled Oats 42 oz Canister,5.99,mass,1190.6800,container noun
+Apple Juice 10 x 200 ml,4.50,volume,2000.0000,
+Bottled Water 40 x 500ml,8.99,volume,20000.0000,
+"Dark Roast Coffee 12 oz Bag, 3 Pack",26.97,mass,1020.5828,container noun + pack
+Ice Cream 1.5 qt,5.99,volume,1419.5294,
+Fish Oil 1200 mg 200 Softgels,14.99,count,200.0000,
+Kitchen Sponges 9 Count,6.49,count,9.0000,
+Greek Yogurt 32 oz Tub,5.79,mass,907.1847,oz = net weight
+"Shredded Cheese 8 oz, 2 Pack",6.98,mass,453.5924,
+"Laundry Detergent 100 fl oz, 64 Loads",13.99,volume,2957.3530,
+AA Batteries 36 ct,19.99,count,36.0000,
+Soy Sauce 1 L,4.49,volume,1000.0000,
+Chocolate Chips 72% Cacao 10 oz,3.99,mass,283.4952,
+Paper Towels 12 Family Rolls,24.99,count,12.0000,modifier between number and unit
+"Energy Bars 12 x 40g, 10g Protein",14.99,mass,480.0000,nutrient amount is not content
+Sparkling Water 12 x 12 fl oz Cans,5.49,volume,4258.5883,
+Baby Wipes 8 x 72 Wipes,19.99,count,576.0000,
+"Ramen Noodles 24 Pack, 3 oz each",8.99,mass,2041.1657,
+"Cleaning Spray 32 fl oz, 2 Count",7.98,volume,1892.7059,
+Salted Butter 4 x 250g,9.00,mass,1000.0000,
+Kidney Beans 400g x 12,7.80,mass,4800.0000,

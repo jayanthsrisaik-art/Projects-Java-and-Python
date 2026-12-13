@@ -1,0 +1,44 @@
+store,sku,observed_at,title,price,group
+eurogrocer,EU-000002,2026-12-13,Tidewater Magnesium 2000 IU 180 Tablets,13.06,vitamins
+eurogrocer,EU-000005,2026-12-13,Greenleaf Espresso Beans Blend 78 250g,4.52,coffee
+freshmart,FR-000012,2026-12-13,"Kestrel Vitamin C, 90 Tablets",7.92,vitamins
+eurogrocer,EU-000025,2026-12-13,"Brightwell Cola Zero Sugar 1,5Liter Tub",2.44,soda
+freshmart,FR-000026,2026-12-13,"Maple Row Ginger Ale, 500 ML | Item 82308",1.01,soda
+freshmart,FR-000032,2026-12-13,"No. 7 Pantry Cola, 0 Calories, 20 oz, Serves 6 | Item 30962",1.09,soda
+valuebox,VA-000043,2026-12-13,Whole Bean Coffee by Hwy 41 Foods - 100% Arabica - 340g Box x 2,11.94,coffee
+megamart,ME-000052,2026-12-13,NO. 7 PANTRY DECAF GROUND COFFEE 100% ARABICA 1 KG,20.25,coffee
+eurogrocer,EU-000053,2026-12-13,No. 7 Pantry Cola Caffeine Free 500mL Boxx6,3.94,soda
+eurogrocer,EU-000060,2026-12-13,No. 7 Pantry Vitamin C 500mg 90 ct 1 Year Warranty,7.55,vitamins
+freshmart,FR-000063,2026-12-13,"Tidewater Magnesium, 2-Pack, 250Softgels each",47.22,vitamins
+megamart,ME-000104,2026-12-13,JUNIPER DECAF GROUND COFFEE ROAST NO. 9 1 KG 100 USES,20.75,coffee
+freshmart,FR-000113,2026-12-13,"Juniper Lemon Lime Soda, Zero Sugar, 2 x 12 OZ, 6 Pack",8.59,soda
+megamart,ME-000115,2026-12-13,OLD MILL LEMON LIME SODA 12 X 1.5LTR,25.65,soda
+valuebox,VA-000135,2026-12-13,Vitamin D3 by Redstone - 60 ct,4.15,vitamins
+freshmart,FR-000158,2026-12-13,"No. 7 Pantry Cola, 12-Pack, 12 x 500 mL",8.28,soda
+eurogrocer,EU-000161,2026-12-13,"Oakmere Cola 330ML (11,2 fl.oz) 2 Year Warranty",0.49,soda
+freshmart,FR-000176,2026-12-13,"Tidewater Decaf Ground Coffee, 100% Arabica, 1 lb",7.93,coffee
+freshmart,FR-000189,2026-12-13,"Tidewater Vitamin D3, 125 mcg, 90 ct",8.77,vitamins
+valuebox,VA-000206,2026-12-13,Whole Bean Coffee by Juniper - Blend 12 - 250g - 40 Servings,4.54,coffee
+valuebox,VA-000211,2026-12-13,Ground Coffee by Kestrel - Blend 83 - Pack of 3 x 12 Oz (340 g),18.70,coffee
+eurogrocer,EU-000226,2026-12-13,Fairhaven Vitamin C 1000 IU 2 x 60 Softgels 12 Uses,8.35,vitamins
+freshmart,FR-000234,2026-12-13,"Old Mill Ginger Ale, 7.5 Fl Oz Tub, 8 Pack, Serves 4",2.49,soda
+valuebox,VA-000238,2026-12-13,Decaf Ground Coffee by No. 7 Pantry - 100% Arabica - 1 kg (35.3 OZ),20.11,coffee
+eurogrocer,EU-000260,2026-12-13,Larkspur Vitamin C 60 Softgels,5.47,vitamins
+valuebox,VA-000311,2026-12-13,Lemon Lime Soda by Old Mill - Caffeine Free - 7.5 Oz (222 mL),0.49,soda
+freshmart,FR-000315,2026-12-13,"Kestrel Whole Bean Coffee, 100% Arabica, 340 g (12 oz)",6.50,coffee
+eurogrocer,EU-000316,2026-12-13,Sunvale Decaf Ground Coffee 2 x 250g,9.15,coffee
+valuebox,VA-000327,2026-12-13,Vitamin C by Sunvale - 2000 IU - 2 x 100 ct + 33% More,19.38,vitamins
+valuebox,VA-000340,2026-12-13,Whole Bean Coffee by Copper Kettle - 100% Arabica - 12 OZ Pack,6.53,coffee
+valuebox,VA-000345,2026-12-13,Vitamin C by Kestrel - 5000 IU - 60 Softgels - 20 Washes,5.01,vitamins
+valuebox,VA-000349,2026-12-13,Magnesium by Brightwell - 90 Count,5.96,vitamins
+eurogrocer,EU-000356,2026-12-13,Northfield Vitamin C 1000 IU 60Count (Pack of 2),10.36,vitamins
+eurogrocer,EU-000369,2026-12-13,Oakmere Whole Bean Coffee Roast No. 2 2x340gr (12 oz),11.02,coffee
+valuebox,VA-000375,2026-12-13,Ginger Ale by Northfield - Caffeine Free - 2 x 355 mL x 6 - 24 Uses,5.19,soda
+freshmart,FR-000380,2026-12-13,"Northfield Magnesium, 300 Count",21.46,vitamins
+eurogrocer,EU-000384,2026-12-13,Brightwell Root Beer 24x1.5l (50.7 OZ),51.08,soda
+cornershop,CS-1,2026-12-13,House Blend Coffee Pods 4 x 10 Pods,11.00,coffee
+cornershop,CS-2,2026-12-13,Instant Coffee 200g Jar,6.50,coffee
+cornershop,CS-3,2026-12-13,Cold Brew Coffee 4 x 250ml,7.00,coffee
+cornershop,CS-4,2026-12-13,,3.00,coffee
+cornershop,CS-5,2026-12-13,Cola 6 x 330ml,free,soda
+cornershop,CS-6,2026-12-13,Cola 2 L,-1,soda

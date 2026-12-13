@@ -1,0 +1,7 @@
+{"store": "freshmart", "sku": "FR-000113", "observed_at": "2026-12-13", "title": "Juniper Lemon Lime Soda, Zero Sugar, 2 x 12 OZ, 6 Pack", "price": 8.59, "dim": "volume", "total": 4258.59, "confidence": 0.834}
+{"store": "eurogrocer", "sku": "EU-000053", "observed_at": "2026-12-13", "title": "No. 7 Pantry Cola Caffeine Free 500mL Boxx6", "price": 3.94, "dim": "volume", "total": 3000.0, "confidence": 0.8696}
+{"store": "freshmart", "sku": "FR-000032", "observed_at": "2026-12-13", "title": "No. 7 Pantry Cola, 0 Calories, 20 oz, Serves 6 | Item 30962", "price": 1.09, "dim": "volume", "total": 591.47, "confidence": 0.8937}
+{"store": "eurogrocer", "sku": "EU-000384", "observed_at": "2026-12-13", "title": "Brightwell Root Beer 24x1.5l (50.7 OZ)", "price": 51.08, "dim": "volume", "total": 36000.0, "confidence": 0.9153}
+{"store": "valuebox", "sku": "VA-000211", "observed_at": "2026-12-13", "title": "Ground Coffee by Kestrel - Blend 83 - Pack of 3 x 12 Oz (340 g)", "price": 18.7, "dim": "mass", "total": 1020.58, "confidence": 0.9293}
+{"store": "valuebox", "sku": "VA-000340", "observed_at": "2026-12-13", "title": "Whole Bean Coffee by Copper Kettle - 100% Arabica - 12 OZ Pack", "price": 6.53, "dim": "mass", "total": 340.19, "confidence": 0.9821}
+{"store": "freshmart", "sku": "FR-000234", "observed_at": "2026-12-13", "title": "Old Mill Ginger Ale, 7.5 Fl Oz Tub, 8 Pack, Serves 4", "price": 2.49, "dim": "volume", "total": 1774.41, "confidence": 0.9879}
