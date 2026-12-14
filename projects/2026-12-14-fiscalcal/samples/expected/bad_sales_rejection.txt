@@ -1,0 +1,7 @@
+load rejected, warehouse unchanged: 6 problem(s):
+  bad_sales.csv:3: duplicate row for S001 on 2023-03-01
+  bad_sales.csv:4: bad date '2023-02-30'
+  bad_sales.csv:5: S003 has sales on 2022-03-01 outside its open dates
+  bad_sales.csv:6: unknown store_id 'S009'
+  bad_sales.csv:7: sales must be a non-negative number, got '-5'
+  bad_sales.csv:8: sales must be a non-negative number, got 'abc'

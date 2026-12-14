@@ -1,0 +1,8 @@
+# 4-4-5 calendar ending on the last Saturday of September, named after the end year.
+[calendar]
+name = "sep-last-sat-445"
+pattern = "4-4-5"
+year_end_month = 9
+end_weekday = "saturday"
+rule = "last"
+label = "end"

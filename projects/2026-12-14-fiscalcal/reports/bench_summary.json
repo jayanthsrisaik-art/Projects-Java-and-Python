@@ -1,0 +1,437 @@
+{
+  "meta": {
+    "calendar": "nrf-454",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "stores": 20,
+    "start": "2015-02-01",
+    "end": "2026-01-31"
+  },
+  "summary": {
+    "noise=0.0": {
+      "calendar_month": {
+        "all": {
+          "n": 600,
+          "mae_pp": 1.772,
+          "p90_pp": 3.344,
+          "max_pp": 7.622,
+          "bias_pp": 0.05
+        },
+        "easter_shift": {
+          "n": 60,
+          "mae_pp": 4.323,
+          "p90_pp": 7.152,
+          "max_pp": 7.622,
+          "bias_pp": 0.235
+        },
+        "thanksgiving_shift": {
+          "n": 40,
+          "mae_pp": 1.49,
+          "p90_pp": 2.129,
+          "max_pp": 2.246,
+          "bias_pp": -0.752
+        },
+        "no_tags": {
+          "n": 500,
+          "mae_pp": 1.489,
+          "p90_pp": 3.154,
+          "max_pp": 5.683,
+          "bias_pp": 0.092
+        }
+      },
+      "fiscal_unrestated": {
+        "all": {
+          "n": 600,
+          "mae_pp": 1.641,
+          "p90_pp": 3.39,
+          "max_pp": 27.644,
+          "bias_pp": 0.118
+        },
+        "easter_shift": {
+          "n": 80,
+          "mae_pp": 3.568,
+          "p90_pp": 5.563,
+          "max_pp": 5.928,
+          "bias_pp": 0.201
+        },
+        "thanksgiving_shift": {
+          "n": 20,
+          "mae_pp": 0.884,
+          "p90_pp": 2.007,
+          "max_pp": 2.071,
+          "bias_pp": -0.595
+        },
+        "year_end_shift": {
+          "n": 40,
+          "mae_pp": 6.484,
+          "p90_pp": 18.986,
+          "max_pp": 19.654,
+          "bias_pp": -5.175
+        },
+        "week53_year": {
+          "n": 240,
+          "mae_pp": 2.75,
+          "p90_pp": 4.016,
+          "max_pp": 27.644,
+          "bias_pp": 0.319
+        },
+        "no_tags": {
+          "n": 280,
+          "mae_pp": 0.288,
+          "p90_pp": 0.859,
+          "max_pp": 1.605,
+          "bias_pp": -0.022
+        }
+      },
+      "fiscal_restated": {
+        "all": {
+          "n": 600,
+          "mae_pp": 0.765,
+          "p90_pp": 2.851,
+          "max_pp": 5.928,
+          "bias_pp": 0.017
+        },
+        "easter_shift": {
+          "n": 80,
+          "mae_pp": 3.389,
+          "p90_pp": 5.563,
+          "max_pp": 5.928,
+          "bias_pp": -0.034
+        },
+        "thanksgiving_shift": {
+          "n": 20,
+          "mae_pp": 0.705,
+          "p90_pp": 0.963,
+          "max_pp": 0.968,
+          "bias_pp": -0.245
+        },
+        "year_end_shift": {
+          "n": 20,
+          "mae_pp": 2.487,
+          "p90_pp": 3.562,
+          "max_pp": 3.572,
+          "bias_pp": 0.132
+        },
+        "week53_year": {
+          "n": 240,
+          "mae_pp": 0.562,
+          "p90_pp": 1.883,
+          "max_pp": 3.71,
+          "bias_pp": 0.066
+        },
+        "no_tags": {
+          "n": 280,
+          "mae_pp": 0.288,
+          "p90_pp": 0.859,
+          "max_pp": 1.605,
+          "bias_pp": -0.022
+        }
+      },
+      "fiscal_restated+all_stores": {
+        "all": {
+          "n": 600,
+          "mae_pp": 4.671,
+          "p90_pp": 11.105,
+          "max_pp": 22.884,
+          "bias_pp": 2.261
+        },
+        "easter_shift": {
+          "n": 80,
+          "mae_pp": 5.735,
+          "p90_pp": 11.061,
+          "max_pp": 22.884,
+          "bias_pp": 2.239
+        },
+        "thanksgiving_shift": {
+          "n": 20,
+          "mae_pp": 3.195,
+          "p90_pp": 8.119,
+          "max_pp": 11.778,
+          "bias_pp": 1.436
+        },
+        "year_end_shift": {
+          "n": 20,
+          "mae_pp": 4.65,
+          "p90_pp": 8.894,
+          "max_pp": 15.488,
+          "bias_pp": 1.333
+        },
+        "week53_year": {
+          "n": 240,
+          "mae_pp": 4.369,
+          "p90_pp": 10.336,
+          "max_pp": 19.713,
+          "bias_pp": 3.046
+        },
+        "no_tags": {
+          "n": 280,
+          "mae_pp": 4.837,
+          "p90_pp": 11.368,
+          "max_pp": 14.71,
+          "bias_pp": 1.841
+        }
+      },
+      "fiscal_year_unrestated": {
+        "all": {
+          "n": 50,
+          "mae_pp": 0.796,
+          "p90_pp": 1.887,
+          "max_pp": 1.974,
+          "bias_pp": 0.025
+        },
+        "week53_year": {
+          "n": 20,
+          "mae_pp": 1.813,
+          "p90_pp": 1.92,
+          "max_pp": 1.974,
+          "bias_pp": 0.09
+        },
+        "no_tags": {
+          "n": 30,
+          "mae_pp": 0.117,
+          "p90_pp": 0.206,
+          "max_pp": 0.242,
+          "bias_pp": -0.018
+        }
+      },
+      "fiscal_year_restated": {
+        "all": {
+          "n": 50,
+          "mae_pp": 0.107,
+          "p90_pp": 0.202,
+          "max_pp": 0.242,
+          "bias_pp": 0.015
+        },
+        "week53_year": {
+          "n": 20,
+          "mae_pp": 0.092,
+          "p90_pp": 0.161,
+          "max_pp": 0.176,
+          "bias_pp": 0.064
+        },
+        "no_tags": {
+          "n": 30,
+          "mae_pp": 0.117,
+          "p90_pp": 0.206,
+          "max_pp": 0.242,
+          "bias_pp": -0.018
+        }
+      }
+    },
+    "noise=0.05": {
+      "calendar_month": {
+        "all": {
+          "n": 600,
+          "mae_pp": 1.782,
+          "p90_pp": 3.562,
+          "max_pp": 7.957,
+          "bias_pp": 0.048
+        },
+        "easter_shift": {
+          "n": 60,
+          "mae_pp": 4.269,
+          "p90_pp": 6.973,
+          "max_pp": 7.957,
+          "bias_pp": 0.214
+        },
+        "thanksgiving_shift": {
+          "n": 40,
+          "mae_pp": 1.55,
+          "p90_pp": 2.257,
+          "max_pp": 2.646,
+          "bias_pp": -0.699
+        },
+        "no_tags": {
+          "n": 500,
+          "mae_pp": 1.502,
+          "p90_pp": 3.131,
+          "max_pp": 5.888,
+          "bias_pp": 0.088
+        }
+      },
+      "fiscal_unrestated": {
+        "all": {
+          "n": 600,
+          "mae_pp": 1.74,
+          "p90_pp": 3.421,
+          "max_pp": 28.012,
+          "bias_pp": 0.116
+        },
+        "easter_shift": {
+          "n": 80,
+          "mae_pp": 3.547,
+          "p90_pp": 5.548,
+          "max_pp": 6.153,
+          "bias_pp": 0.166
+        },
+        "thanksgiving_shift": {
+          "n": 20,
+          "mae_pp": 0.925,
+          "p90_pp": 2.257,
+          "max_pp": 2.418,
+          "bias_pp": -0.577
+        },
+        "year_end_shift": {
+          "n": 40,
+          "mae_pp": 6.433,
+          "p90_pp": 19.261,
+          "max_pp": 19.844,
+          "bias_pp": -5.168
+        },
+        "week53_year": {
+          "n": 240,
+          "mae_pp": 2.855,
+          "p90_pp": 4.0,
+          "max_pp": 28.012,
+          "bias_pp": 0.312
+        },
+        "no_tags": {
+          "n": 280,
+          "mae_pp": 0.42,
+          "p90_pp": 0.908,
+          "max_pp": 2.034,
+          "bias_pp": -0.02
+        }
+      },
+      "fiscal_restated": {
+        "all": {
+          "n": 600,
+          "mae_pp": 0.872,
+          "p90_pp": 2.808,
+          "max_pp": 6.153,
+          "bias_pp": 0.015
+        },
+        "easter_shift": {
+          "n": 80,
+          "mae_pp": 3.364,
+          "p90_pp": 5.548,
+          "max_pp": 6.153,
+          "bias_pp": -0.071
+        },
+        "thanksgiving_shift": {
+          "n": 20,
+          "mae_pp": 0.619,
+          "p90_pp": 1.078,
+          "max_pp": 1.362,
+          "bias_pp": -0.163
+        },
+        "year_end_shift": {
+          "n": 20,
+          "mae_pp": 2.396,
+          "p90_pp": 3.449,
+          "max_pp": 4.136,
+          "bias_pp": 0.134
+        },
+        "week53_year": {
+          "n": 240,
+          "mae_pp": 0.686,
+          "p90_pp": 2.02,
+          "max_pp": 3.747,
+          "bias_pp": 0.06
+        },
+        "no_tags": {
+          "n": 280,
+          "mae_pp": 0.42,
+          "p90_pp": 0.908,
+          "max_pp": 2.034,
+          "bias_pp": -0.02
+        }
+      },
+      "fiscal_restated+all_stores": {
+        "all": {
+          "n": 600,
+          "mae_pp": 4.732,
+          "p90_pp": 11.024,
+          "max_pp": 23.408,
+          "bias_pp": 2.264
+        },
+        "easter_shift": {
+          "n": 80,
+          "mae_pp": 5.699,
+          "p90_pp": 11.096,
+          "max_pp": 23.408,
+          "bias_pp": 2.204
+        },
+        "thanksgiving_shift": {
+          "n": 20,
+          "mae_pp": 3.184,
+          "p90_pp": 8.446,
+          "max_pp": 11.632,
+          "bias_pp": 1.526
+        },
+        "year_end_shift": {
+          "n": 20,
+          "mae_pp": 4.742,
+          "p90_pp": 9.335,
+          "max_pp": 15.326,
+          "bias_pp": 1.332
+        },
+        "week53_year": {
+          "n": 240,
+          "mae_pp": 4.44,
+          "p90_pp": 10.555,
+          "max_pp": 20.123,
+          "bias_pp": 3.051
+        },
+        "no_tags": {
+          "n": 280,
+          "mae_pp": 4.9,
+          "p90_pp": 11.127,
+          "max_pp": 15.283,
+          "bias_pp": 1.844
+        }
+      },
+      "fiscal_year_unrestated": {
+        "all": {
+          "n": 50,
+          "mae_pp": 0.827,
+          "p90_pp": 1.954,
+          "max_pp": 2.255,
+          "bias_pp": 0.026
+        },
+        "week53_year": {
+          "n": 20,
+          "mae_pp": 1.848,
+          "p90_pp": 2.007,
+          "max_pp": 2.255,
+          "bias_pp": 0.087
+        },
+        "no_tags": {
+          "n": 30,
+          "mae_pp": 0.146,
+          "p90_pp": 0.335,
+          "max_pp": 0.441,
+          "bias_pp": -0.015
+        }
+      },
+      "fiscal_year_restated": {
+        "all": {
+          "n": 50,
+          "mae_pp": 0.141,
+          "p90_pp": 0.327,
+          "max_pp": 0.485,
+          "bias_pp": 0.015
+        },
+        "week53_year": {
+          "n": 20,
+          "mae_pp": 0.132,
+          "p90_pp": 0.265,
+          "max_pp": 0.485,
+          "bias_pp": 0.061
+        },
+        "no_tags": {
+          "n": 30,
+          "mae_pp": 0.146,
+          "p90_pp": 0.335,
+          "max_pp": 0.441,
+          "bias_pp": -0.015
+        }
+      }
+    }
+  }
+}

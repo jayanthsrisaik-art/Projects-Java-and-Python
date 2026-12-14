@@ -1,0 +1,3 @@
+# Runtime: Python 3.11+ standard library only (tomllib, sqlite3, csv).
+# Tests:
+pytest>=8,<10

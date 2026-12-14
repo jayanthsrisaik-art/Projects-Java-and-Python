@@ -1,0 +1,3 @@
+method,label,year,period,cur_start,cur_end,prev_start,prev_end,cur_days,prev_days,stores,cur_sales,prev_sales,cur_rows,prev_rows,growth
+fiscal_year_restated,FY2023,2023,0,2023-01-29,2024-01-27,2022-01-30,2023-01-28,364,364,4,11638900.3,11578922.12,1456,1456,0.00518
+fiscal_year_restated,FY2024,2024,0,2024-02-04,2025-02-01,2023-02-05,2024-02-03,364,364,5,17696840.11,17315322.33,1820,1820,0.022034

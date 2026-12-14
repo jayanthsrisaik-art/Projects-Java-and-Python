@@ -1,0 +1,10 @@
+# NRF 4-5-4 retail calendar: the year ends on the Saturday nearest 31 January.
+# FY2023 = 29 Jan 2023 .. 3 Feb 2024 (53 weeks).
+[calendar]
+name = "nrf-454"
+pattern = "4-5-4"
+year_end_month = 1
+end_weekday = "saturday"
+rule = "nearest"
+label = "start"
+period_names = ["Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec", "Jan"]

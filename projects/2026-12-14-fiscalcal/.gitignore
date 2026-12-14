@@ -1,0 +1,6 @@
+reports/bench_windows.csv
+*.sqlite
+*.db
+data/
+__pycache__/
+.pytest_cache/

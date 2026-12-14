@@ -1,0 +1,8 @@
+# 5-4-4 calendar ending on the Sunday nearest 31 December.
+[calendar]
+name = "dec-nearest-sun-544"
+pattern = "5-4-4"
+year_end_month = 12
+end_weekday = "sunday"
+rule = "nearest"
+label = "end"
