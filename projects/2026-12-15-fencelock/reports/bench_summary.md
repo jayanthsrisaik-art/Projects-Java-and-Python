@@ -1,0 +1,26 @@
+| scenario | strategy | runs_with_loss | lost_updates | lost_pct | acked_per_s | rejected | client_aborts | expired_writes |
+|---|---|---|---|---|---|---|---|---|
+| calm | no-lock | 20 | 152224 | 60.87 | 208.31 | 0 | 0 | 0 |
+| calm | lease | 0 | 0 | 0.0 | 28.44 | 0 | 0 | 0 |
+| calm | lease+check | 0 | 0 | 0.0 | 28.44 | 0 | 0 | 0 |
+| calm | fence-writes | 0 | 0 | 0.0 | 28.44 | 0 | 0 | 0 |
+| calm | fence-rw | 0 | 0 | 0.0 | 28.44 | 0 | 0 | 0 |
+| calm | check+fence-rw | 0 | 0 | 0.0 | 28.44 | 0 | 0 | 0 |
+| gc-pauses | no-lock | 20 | 60246 | 69.48 | 70.98 | 0 | 0 | 0 |
+| gc-pauses | lease | 20 | 1884 | 11.4 | 13.69 | 0 | 0 | 531 |
+| gc-pauses | lease+check | 20 | 783 | 4.9 | 13.22 | 0 | 431 | 157 |
+| gc-pauses | fence-writes | 10 | 16 | 0.1 | 13.29 | 477 | 0 | 54 |
+| gc-pauses | fence-rw | 0 | 0 | 0.0 | 13.25 | 490 | 0 | 38 |
+| gc-pauses | check+fence-rw | 0 | 0 | 0.0 | 13.17 | 178 | 392 | 9 |
+| slow-network | no-lock | 20 | 44486 | 66.73 | 55.12 | 0 | 0 | 0 |
+| slow-network | lease | 20 | 379 | 4.15 | 7.56 | 0 | 0 | 396 |
+| slow-network | lease+check | 20 | 138 | 1.58 | 7.24 | 0 | 485 | 112 |
+| slow-network | fence-writes | 17 | 44 | 0.5 | 7.33 | 276 | 0 | 120 |
+| slow-network | fence-rw | 0 | 0 | 0.0 | 7.18 | 366 | 0 | 77 |
+| slow-network | check+fence-rw | 0 | 0 | 0.0 | 7.15 | 173 | 398 | 21 |
+| drifting-clocks | no-lock | 20 | 60685 | 69.58 | 71.53 | 0 | 0 | 0 |
+| drifting-clocks | lease | 20 | 1798 | 10.84 | 13.74 | 0 | 0 | 500 |
+| drifting-clocks | lease+check | 20 | 1109 | 6.96 | 13.18 | 0 | 457 | 239 |
+| drifting-clocks | fence-writes | 13 | 18 | 0.11 | 13.37 | 439 | 0 | 61 |
+| drifting-clocks | fence-rw | 0 | 0 | 0.0 | 13.2 | 488 | 0 | 45 |
+| drifting-clocks | check+fence-rw | 0 | 0 | 0.0 | 13.14 | 215 | 453 | 14 |

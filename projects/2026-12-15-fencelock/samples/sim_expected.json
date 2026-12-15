@@ -1,0 +1,16 @@
+{
+  "acked": 143,
+  "acquisitions": 145,
+  "client_aborts": 0,
+  "expired_writes": 4,
+  "final_value": 141,
+  "lost_updates": 2,
+  "pauses": 0,
+  "rejected_reads": 0,
+  "rejected_writes": 2,
+  "scenario": "slow-network",
+  "seed": 3,
+  "sim_seconds": 20.277721,
+  "strategy": "fence-writes",
+  "throughput": 7.052
+}

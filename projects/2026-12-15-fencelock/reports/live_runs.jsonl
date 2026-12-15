@@ -1,0 +1,6 @@
+{"run": 0, "strategy": "lease", "acked": 301, "final_value": 45, "lost_updates": 256, "rejected": 0}
+{"run": 0, "strategy": "fence-rw", "acked": 324, "final_value": 324, "lost_updates": 0, "rejected": 4}
+{"run": 1, "strategy": "lease", "acked": 314, "final_value": 130, "lost_updates": 184, "rejected": 0}
+{"run": 1, "strategy": "fence-rw", "acked": 279, "final_value": 279, "lost_updates": 0, "rejected": 4}
+{"run": 2, "strategy": "lease", "acked": 309, "final_value": 149, "lost_updates": 160, "rejected": 0}
+{"run": 2, "strategy": "fence-rw", "acked": 291, "final_value": 291, "lost_updates": 0, "rejected": 4}
