@@ -1,0 +1,6 @@
+{
+  "strategy": "fence-writes",
+  "scenario": "slow-network",
+  "seed": 3,
+  "overrides": {"duration": 20.0, "workers": 4}
+}

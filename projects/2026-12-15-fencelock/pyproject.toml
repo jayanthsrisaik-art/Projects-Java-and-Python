@@ -1,0 +1,20 @@
+[project]
+name = "fencelock"
+version = "0.1.0"
+description = "Lease locks with fencing tokens, a fenced key-value store, and a fault-injection simulator that measures lost updates"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+api = ["fastapi>=0.115,<0.116", "pydantic>=2.7,<3", "uvicorn>=0.30,<0.33"]
+test = ["pytest>=8,<9", "httpx>=0.27,<0.29", "fastapi>=0.115,<0.116", "pydantic>=2.7,<3"]
+
+[project.scripts]
+fencelock = "fencelock.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["fencelock"]

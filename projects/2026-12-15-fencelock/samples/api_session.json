@@ -1,0 +1,29 @@
+{
+  "description": "Two clients share counter 'jobs'. A pauses past its 1 s lease, B takes over, A's late write is refused. advance_ms moves the server clock before the request.",
+  "steps": [
+    {"method": "POST", "path": "/locks/jobs/acquire", "body": {"owner": "A", "ttl_ms": 1000},
+     "expect_status": 200, "expect": {"owner": "A", "token": 1, "expires_in_ms": 1000}},
+    {"method": "POST", "path": "/locks/jobs/acquire", "body": {"owner": "B", "ttl_ms": 1000}, "advance_ms": 400,
+     "expect_status": 409, "expect": {"error": "held", "holder": "A", "retry_after_ms": 600}},
+    {"method": "GET", "path": "/kv/jobs?token=1&reader=A",
+     "expect_status": 200, "expect": {"value": null, "version": 0, "max_token": 1}},
+    {"method": "POST", "path": "/locks/jobs/acquire", "body": {"owner": "B", "ttl_ms": 1000}, "advance_ms": 1500,
+     "expect_status": 200, "expect": {"owner": "B", "token": 2}},
+    {"method": "GET", "path": "/kv/jobs?token=2&reader=B",
+     "expect_status": 200, "expect": {"value": null, "max_token": 2}},
+    {"method": "PUT", "path": "/kv/jobs", "body": {"value": 1, "token": 1, "writer": "A"},
+     "expect_status": 409, "expect": {"error": "stale_token", "token": 1, "max_token": 2}},
+    {"method": "POST", "path": "/locks/jobs/release", "body": {"owner": "A", "token": 1},
+     "expect_status": 200, "expect": {"released": false}},
+    {"method": "PUT", "path": "/kv/jobs", "body": {"value": 1, "token": 2, "writer": "B"},
+     "expect_status": 200, "expect": {"version": 1, "max_token": 2}},
+    {"method": "POST", "path": "/locks/jobs/renew", "body": {"owner": "B", "token": 2, "ttl_ms": 1000}, "advance_ms": 300,
+     "expect_status": 200, "expect": {"token": 2, "expires_in_ms": 1000}},
+    {"method": "POST", "path": "/locks/jobs/release", "body": {"owner": "B", "token": 2},
+     "expect_status": 200, "expect": {"released": true}},
+    {"method": "GET", "path": "/locks/jobs",
+     "expect_status": 200, "expect": {"held": false, "last_token": 2}},
+    {"method": "GET", "path": "/kv/jobs",
+     "expect_status": 200, "expect": {"value": 1, "version": 1}}
+  ]
+}

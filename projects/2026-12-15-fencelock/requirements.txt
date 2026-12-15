@@ -1,0 +1,8 @@
+# Core library, simulator and benchmark use only the Python standard library (3.11+).
+# HTTP API:
+fastapi==0.115.6
+pydantic==2.14.4
+uvicorn==0.32.1
+# Tests:
+httpx==0.28.1
+pytest==8.3.4
