@@ -1,0 +1,15 @@
+source,row_ref,line_no,reason,detail
+changes,c10,11,superseded_by_later_record,kept c13
+changes,c11,12,superseded_by_later_record,kept c14
+changes,c15,16,duplicate,kept c23
+changes,c19,20,close_with_children,still parent of PLAT
+changes,c20,21,unknown_parent,parent FINANCE not active on 2026-06-01
+changes,c21,22,bad_status,paused
+changes,c22,23,self_parent,
+changes,c24,25,cycle,"cycle through DATA,ML,PROD"
+postings,p08,9,node_inactive_on_posting_date,QA on 2026-07-01
+postings,p10,11,node_inactive_on_posting_date,ML on 2026-02-01
+postings,p11,12,unknown_node,GHOST
+postings,p12,13,node_inactive_on_posting_date,PROD on 2026-02-01
+postings,p13,14,bad_amount,1.234
+postings,p14,16,duplicate,same as line 15

@@ -1,0 +1,26 @@
+change_id,node_id,parent_id,name,status,merged_into,effective_date,recorded_date
+c01,CO,,Acme Co,active,,2026-01-01,2026-01-01
+c02,ENG,CO,Engineering,active,,2026-01-01,2026-01-01
+c03,SALES,CO,Sales,active,,2026-01-01,2026-01-01
+c04,PLAT,ENG,Platform,active,,2026-01-01,2026-01-01
+c05,DATA,ENG,Data,active,,2026-01-01,2026-01-01
+c06,EMEA,SALES,Sales EMEA,active,,2026-01-01,2026-01-01
+c07,AMER,SALES,Sales Americas,active,,2026-01-01,2026-01-01
+c08,DATA,PROD,Data,active,,2026-03-01,2026-02-20
+c09,PROD,CO,Product,active,,2026-03-01,2026-02-20
+c10,EMEA,AMER,Sales EMEA,active,,2026-04-01,2026-04-02
+c11,AMER,EMEA,Sales Americas,active,,2026-04-01,2026-04-02
+c12,GLOBAL,SALES,Global Sales,active,,2026-04-01,2026-04-02
+c13,EMEA,GLOBAL,Sales EMEA,active,,2026-04-01,2026-04-03
+c14,AMER,GLOBAL,Sales Americas,active,,2026-04-01,2026-04-03
+c15,PLAT,ENG,Platform & Infra,active,,2026-05-01,2026-05-01
+c16,ML,DATA,Machine Learning,active,,2026-02-15,2026-05-10
+c17,QA,ENG,Quality,active,,2026-01-01,2026-01-01
+c18,QA,,Quality,closed,PLAT,2026-06-01,2026-05-28
+c19,ENG,,Engineering,closed,,2026-06-01,2026-05-28
+c20,OPS,FINANCE,Operations,active,,2026-06-01,2026-06-01
+c21,BAD,,Broken row,paused,,2026-06-01,2026-06-01
+c22,X1,X1,Self loop,active,,2026-06-01,2026-06-01
+c23,PLAT,ENG,Platform & Infra,active,,2026-05-01,2026-05-02
+c24,PROD,ML,Product,active,,2026-08-01,2026-08-01
+c25,DATA,PROD,Data & Analytics,active,,2026-08-01,2026-08-01

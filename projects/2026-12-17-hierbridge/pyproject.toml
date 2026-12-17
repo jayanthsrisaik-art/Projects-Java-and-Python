@@ -1,0 +1,19 @@
+[project]
+name = "hierbridge"
+version = "0.1.0"
+description = "Effective-dated hierarchies as a validated bridge table with as-was and as-is rollups"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+
+[project.scripts]
+hierbridge = "hierbridge.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["hierbridge"]

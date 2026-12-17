@@ -1,0 +1,24 @@
+{
+  "bridge_rows": 37,
+  "changes_applied": 17,
+  "dim_node_rows": 17,
+  "first_version": "2026-01-01",
+  "merges": 1,
+  "nodes_ever": 11,
+  "postings_loaded": 10,
+  "postings_total_cents": 408550,
+  "rejects": {
+    "changes:bad_status": 1,
+    "changes:close_with_children": 1,
+    "changes:cycle": 1,
+    "changes:duplicate": 1,
+    "changes:self_parent": 1,
+    "changes:superseded_by_later_record": 2,
+    "changes:unknown_parent": 1,
+    "postings:bad_amount": 1,
+    "postings:duplicate": 1,
+    "postings:node_inactive_on_posting_date": 3,
+    "postings:unknown_node": 1
+  },
+  "versions": 7
+}
