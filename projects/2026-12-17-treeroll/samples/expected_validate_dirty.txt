@@ -1,0 +1,5 @@
+ERROR 2025-01-31 N0005    cycle                  node is its own ancestor (line 175)
+ERROR 2025-02-01 N0060    orphan                 parent N9999 is not active (line 176)
+ERROR 2025-02-02 N0008    retired-with-children  active children: N0045 (line 177)
+ERROR 2025-02-03 N0005    duplicate              2 events (lines 178, 179) (line 178)
+4 errors, 0 warnings; 4 of 93 change days would be rejected
