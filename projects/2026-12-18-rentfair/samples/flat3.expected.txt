@@ -1,0 +1,10 @@
+Maple St flat: rent 3,000.00 USD, 3 rooms
+
+housemate    room              price     surplus
+Ana          Big room       1,300.00      200.00
+Bo           Middle room      900.00      200.00
+Cy           Small room       800.00      200.00
+
+total 3,000.00; max envy 0 cent(s)
+equal split would leave max envy 100.00
+mean-bid pricing would leave max envy 0.00

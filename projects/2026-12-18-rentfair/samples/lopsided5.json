@@ -1,0 +1,13 @@
+{
+  "name": "Lopsided bids (found by the benchmark, seed 0)",
+  "rent_cents": 525500,
+  "currency": "USD",
+  "rooms": ["R1", "R2", "R3", "R4", "R5"],
+  "members": [
+    {"name": "P1", "bids_cents": [14037, 27979, 25563, 46338, 411583]},
+    {"name": "P2", "bids_cents": [12155, 62520, 42062, 51357, 357406]},
+    {"name": "P3", "bids_cents": [23034, 81642, 48736, 191406, 180682]},
+    {"name": "P4", "bids_cents": [36146, 59309, 116872, 73516, 239657]},
+    {"name": "P5", "bids_cents": [15243, 90502, 28862, 191015, 199878]}
+  ]
+}

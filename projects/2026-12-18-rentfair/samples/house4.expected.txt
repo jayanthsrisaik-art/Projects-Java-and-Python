@@ -1,0 +1,11 @@
+Oak Ave house: rent 4,825.00 USD, 4 rooms
+
+housemate    room              price     surplus
+Dee          Ensuite        1,487.50      337.50
+Eli          Attic          1,062.50      337.50
+Fay          Garden room    1,762.50      337.50
+Gus          Box room         512.50      337.50
+
+total 4,825.00; max envy 0 cent(s)
+equal split would leave max envy 675.00
+mean-bid pricing would leave max envy 6.25
