@@ -1,0 +1,12 @@
+{
+  "name": "Oak Ave house",
+  "rent_cents": 482500,
+  "currency": "USD",
+  "rooms": ["Attic", "Garden room", "Ensuite", "Box room"],
+  "members": [
+    {"name": "Dee", "bids_cents": [100000, 130000, 182500, 70000]},
+    {"name": "Eli", "bids_cents": [140000, 140000, 140000, 62500]},
+    {"name": "Fay", "bids_cents": [60000, 210000, 162500, 50000]},
+    {"name": "Gus", "bids_cents": [125000, 120000, 152500, 85000]}
+  ]
+}

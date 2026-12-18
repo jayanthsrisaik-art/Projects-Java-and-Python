@@ -1,0 +1,14 @@
+Lopsided bids (found by the benchmark, seed 0): rent 5,255.00 USD, 5 rooms
+
+housemate  room            price     surplus
+P1         R5           3,597.45      518.38
+P2         R1            -378.00      499.55
+P3         R4           1,305.71      608.35
+P4         R3             429.26      739.46
+P5         R2             300.58      604.44
+
+total 5,255.00; max envy 0 cent(s)
+equal split would leave max envy 3,452.51
+mean-bid pricing would leave max envy 875.33
+warning: no envy-free split with non-negative prices exists; negative prices allowed
+warning: some room has a negative price (the occupant is paid); bids are very lopsided

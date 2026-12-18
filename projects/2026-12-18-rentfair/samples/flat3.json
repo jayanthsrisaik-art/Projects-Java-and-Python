@@ -1,0 +1,11 @@
+{
+  "name": "Maple St flat",
+  "rent_cents": 300000,
+  "currency": "USD",
+  "rooms": ["Big room", "Middle room", "Small room"],
+  "members": [
+    {"name": "Ana", "bids_cents": [150000, 90000, 60000]},
+    {"name": "Bo", "bids_cents": [120000, 110000, 70000]},
+    {"name": "Cy", "bids_cents": [100000, 100000, 100000]}
+  ]
+}

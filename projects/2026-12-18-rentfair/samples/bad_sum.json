@@ -1,0 +1,9 @@
+{
+  "name": "Bids that do not add up",
+  "rent_cents": 200000,
+  "rooms": ["A", "B"],
+  "members": [
+    {"name": "X", "bids_cents": [120000, 80000]},
+    {"name": "Y", "bids_cents": [100000, 90000]}
+  ]
+}
