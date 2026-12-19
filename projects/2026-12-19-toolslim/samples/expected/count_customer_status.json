@@ -1,0 +1,175 @@
+{
+ "question": "How many delivered orders did Acme Health place?",
+ "budget": 800,
+ "full_tokens": 15066,
+ "gold": 7,
+ "strategies": {
+  "head": {
+   "tokens": 773,
+   "reader_answer": 0,
+   "outcome": "wrong"
+  },
+  "head_noted": {
+   "tokens": 779,
+   "reader_answer": null,
+   "outcome": "abstain"
+  },
+  "toolslim": {
+   "tokens": 766,
+   "reader_answer": 7,
+   "outcome": "correct",
+   "output": {
+    "data": {
+     "orders": {
+      "_toolslim": {
+       "total": 120,
+       "shown": 4,
+       "omitted": 116,
+       "id_field": "order_id"
+      },
+      "match": {
+       "filter": {
+        "customer": [
+         "Acme Health"
+        ],
+        "status": [
+         "delivered"
+        ]
+       },
+       "total": 7,
+       "shown": 4,
+       "sum": {
+        "amount": 917.46,
+        "items": 51
+       },
+       "max": {
+        "amount": {
+         "value": 272.18,
+         "id": "ORD-31108"
+        },
+        "items": {
+         "value": 12,
+         "id": "ORD-31040"
+        }
+       },
+       "min": {
+        "amount": {
+         "value": 21.62,
+         "id": "ORD-31015"
+        },
+        "items": {
+         "value": 2,
+         "id": "ORD-31013"
+        }
+       }
+      },
+      "stats": {
+       "count": 120,
+       "sum": {
+        "amount": 13140.49,
+        "items": 804
+       },
+       "max": {
+        "amount": {
+         "value": 893.34,
+         "id": "ORD-31114"
+        },
+        "items": {
+         "value": 12,
+         "id": "ORD-31001"
+        }
+       },
+       "min": {
+        "amount": {
+         "value": 6.12,
+         "id": "ORD-31060"
+        },
+        "items": {
+         "value": 1,
+         "id": "ORD-31010"
+        }
+       }
+      },
+      "by": {
+       "status": {
+        "paid": {
+         "n": 26
+        },
+        "delivered": {
+         "n": 45
+        },
+        "pending": {
+         "n": 18
+        },
+        "cancelled": {
+         "n": 7
+        },
+        "shipped": {
+         "n": 20
+        },
+        "refunded": {
+         "n": 4
+        }
+       },
+       "channel": {
+        "mobile": {
+         "n": 33
+        },
+        "web": {
+         "n": 56
+        },
+        "phone": {
+         "n": 12
+        },
+        "partner": {
+         "n": 19
+        }
+       }
+      },
+      "items": [
+       {
+        "order_id": "ORD-31013",
+        "customer": "Acme Health",
+        "status": "delivered",
+        "channel": "mobile",
+        "amount": 106.03,
+        "items": 2,
+        "created": "2026-10-16"
+       },
+       {
+        "order_id": "ORD-31015",
+        "customer": "Acme Health",
+        "status": "delivered",
+        "channel": "web",
+        "amount": 21.62,
+        "items": 11,
+        "created": "2026-09-24"
+       },
+       {
+        "order_id": "ORD-31026",
+        "customer": "Acme Health",
+        "status": "delivered",
+        "channel": "web",
+        "amount": 91.91,
+        "items": 8,
+        "created": "2026-11-11"
+       },
+       {
+        "order_id": "ORD-31040",
+        "customer": "Acme Health",
+        "status": "delivered",
+        "channel": "web",
+        "amount": 154.18,
+        "items": 12,
+        "created": "2026-09-23"
+       }
+      ]
+     }
+    },
+    "page": 1,
+    "next_cursor": null,
+    "request_id": "req_b8098b785b67"
+   }
+  }
+ }
+}

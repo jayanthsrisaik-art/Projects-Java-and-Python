@@ -1,0 +1,181 @@
+"""Benchmark compaction strategies on the synthetic dev/test splits.
+
+    python -m eval.bench                 # full run, writes reports/results.{json,md}
+    python -m eval.bench --quick         # 1 seed per split (smoke test)
+    python -m eval.bench --live 20       # also ask Claude 20 test questions (needs credentials)
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import statistics
+import time
+from collections import Counter, defaultdict
+from pathlib import Path
+
+from toolslim import STRATEGIES, count_tokens, dumps
+from toolslim.reader import answer, grade
+
+from .datasets import build
+
+BUDGETS = (500, 1000, 2000)
+QUESTION_INDEPENDENT = {"full", "truncate", "head", "head_noted"}
+ROOT = Path(__file__).resolve().parent.parent
+
+
+def _valid_json(text: str) -> bool:
+    try:
+        json.loads(text)
+        return True
+    except json.JSONDecodeError:
+        return False
+
+
+def run(split: str, seeds=None, budgets=BUDGETS, strategies=None) -> dict:
+    payloads, cases = build(split, seeds=seeds)
+    strategies = strategies or list(STRATEGIES)
+    full_tokens = {pid: count_tokens(dumps(p)) for pid, p in payloads.items()}
+    rows = []
+    for budget in budgets:
+        for name in strategies:
+            fn = STRATEGIES[name]
+            cache: dict = {}
+            outcomes = Counter()
+            by_kind: dict = defaultdict(Counter)
+            by_schema: dict = defaultdict(Counter)
+            tokens, over, valid, ms, recs = [], 0, 0, [], []
+            for case in cases:
+                key = case.payload_id if name in QUESTION_INDEPENDENT else (case.payload_id, case.question)
+                if key not in cache:
+                    t0 = time.perf_counter()
+                    cache[key] = fn(payloads[case.payload_id], case.question, budget)
+                    ms.append((time.perf_counter() - t0) * 1000)
+                text = cache[key]
+                tok = count_tokens(text)
+                tokens.append(tok)
+                over += tok > budget
+                valid += _valid_json(text)
+                recs.append(text.count('"%s":' % case.probe["id_field"]))
+                g = grade(answer(text, case.probe), case.probe["answer"])
+                outcomes[g] += 1
+                by_kind[case.probe["kind"]][g] += 1
+                by_schema[case.schema][g] += 1
+            n = len(cases)
+            rows.append({
+                "split": split, "budget": budget, "strategy": name, "n": n,
+                "accuracy": round(outcomes["correct"] / n, 3),
+                "wrong": round(outcomes["wrong"] / n, 3),
+                "abstain": round(outcomes["abstain"] / n, 3),
+                "mean_tokens": round(statistics.mean(tokens)),
+                "mean_records_visible": round(statistics.mean(recs), 1),
+                "over_budget": over, "valid_json": round(valid / n, 3),
+                "median_ms": round(statistics.median(ms), 2),
+                "by_kind": {k: round(v["correct"] / sum(v.values()), 3) for k, v in sorted(by_kind.items())},
+                "wrong_by_kind": {k: round(v["wrong"] / sum(v.values()), 3) for k, v in sorted(by_kind.items())},
+                "by_schema": {k: round(v["correct"] / sum(v.values()), 3) for k, v in sorted(by_schema.items())},
+            })
+    return {
+        "split": split, "payloads": len(payloads), "cases": len(cases),
+        "mean_full_tokens": round(statistics.mean(full_tokens.values())),
+        "min_full_tokens": min(full_tokens.values()), "max_full_tokens": max(full_tokens.values()),
+        "rows": rows,
+    }
+
+
+def toolslim_misses(split: str, budget: int, seeds=None, limit: int = 15) -> list[dict]:
+    payloads, cases = build(split, seeds=seeds)
+    out = []
+    for case in cases:
+        text = STRATEGIES["toolslim"](payloads[case.payload_id], case.question, budget)
+        got = answer(text, case.probe)
+        g = grade(got, case.probe["answer"])
+        if g != "correct":
+            out.append({"case": case.case_id, "question": case.question, "outcome": g,
+                        "filter": case.probe["filter"], "kind": case.probe["kind"]})
+    return out[:limit] + ([{"more": len(out) - limit}] if len(out) > limit else [])
+
+
+def live(n: int, budget: int = 1000) -> dict:
+    from toolslim.live import ClaudeReader, grade_text
+
+    reader = ClaudeReader()
+    payloads, cases = build("test", seeds=[100])
+    picked = cases[:: max(1, len(cases) // n)][:n]
+    res: dict = {}
+    for name in ("head", "head_noted", "toolslim"):
+        c = Counter()
+        for case in picked:
+            text = STRATEGIES[name](payloads[case.payload_id], case.question, budget)
+            c[grade_text(reader.ask(case.question, text), case.probe["answer"])] += 1
+        res[name] = dict(c)
+    return res
+
+
+def to_markdown(results: list[dict]) -> str:
+    lines = ["# toolslim benchmark results", "",
+             "Generated by `python -m eval.bench`. Reader: the offline idealised reader in "
+             "`toolslim/reader.py` (see README for what it does and does not model).", ""]
+    for res in results:
+        lines += [f"## {res['split']} split: {res['payloads']} payloads, {res['cases']} questions",
+                  "", f"Uncompacted tool results: mean {res['mean_full_tokens']} tokens "
+                  f"(min {res['min_full_tokens']}, max {res['max_full_tokens']}).", ""]
+        for budget in sorted({r["budget"] for r in res["rows"]}):
+            lines += [f"### budget {budget} tokens", "",
+                      "| strategy | correct | wrong | abstain | mean tokens | records visible | over budget | valid JSON | median ms |",
+                      "|---|---|---|---|---|---|---|---|---|"]
+            for r in res["rows"]:
+                if r["budget"] != budget:
+                    continue
+                lines.append(f"| {r['strategy']} | {r['accuracy']:.3f} | {r['wrong']:.3f} | {r['abstain']:.3f} | "
+                             f"{r['mean_tokens']} | {r['mean_records_visible']} | {r['over_budget']} | {r['valid_json']:.3f} | {r['median_ms']} |")
+            lines.append("")
+        lines += ["### accuracy by question kind (toolslim vs head_noted)", "",
+                  "| budget | strategy | " + " | ".join(sorted(res["rows"][0]["by_kind"])) + " |",
+                  "|---|---|" + "---|" * len(res["rows"][0]["by_kind"])]
+        for r in res["rows"]:
+            if r["strategy"] in ("toolslim", "head", "head_noted"):
+                lines.append(f"| {r['budget']} | {r['strategy']} | " + " | ".join(f"{v:.3f}" for _, v in sorted(r["by_kind"].items())) + " |")
+        lines.append("")
+        lines += ["### toolslim accuracy by schema", "", "| budget | " + " | ".join(sorted(res["rows"][0]["by_schema"])) + " |",
+                  "|---|" + "---|" * len(res["rows"][0]["by_schema"])]
+        for r in res["rows"]:
+            if r["strategy"] == "toolslim":
+                lines.append(f"| {r['budget']} | " + " | ".join(f"{v:.3f}" for _, v in sorted(r["by_schema"].items())) + " |")
+        lines.append("")
+        if res.get("misses"):
+            lines += ["### toolslim misses on this split (budget 1000)", ""]
+            for m in res["misses"]:
+                lines.append(f"- {json.dumps(m, ensure_ascii=False)}")
+            lines.append("")
+    return "\n".join(lines)
+
+
+def main(argv=None) -> None:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--quick", action="store_true")
+    ap.add_argument("--live", type=int, default=0)
+    ap.add_argument("--out", default=str(ROOT / "reports"))
+    args = ap.parse_args(argv)
+    results = []
+    for split in ("dev", "test"):
+        seeds = ([0] if split == "dev" else [100]) if args.quick else None
+        res = run(split, seeds=seeds)
+        res["misses"] = toolslim_misses(split, 1000, seeds=seeds)
+        results.append(res)
+        for r in res["rows"]:
+            print(f"{split:4} b={r['budget']:<5} {r['strategy']:24} acc={r['accuracy']:.3f} wrong={r['wrong']:.3f} "
+                  f"abstain={r['abstain']:.3f} tok={r['mean_tokens']}")
+    out = {"results": results}
+    if args.live:
+        out["live"] = live(args.live)
+        print("live:", out["live"])
+    if not args.quick:
+        Path(args.out).mkdir(parents=True, exist_ok=True)
+        Path(args.out, "results.json").write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n")
+        Path(args.out, "results.md").write_text(to_markdown(results) + "\n")
+        print(f"wrote {args.out}/results.json and results.md")
+
+
+if __name__ == "__main__":
+    main()

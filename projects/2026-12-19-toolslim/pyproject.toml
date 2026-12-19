@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "toolslim"
+version = "0.1.0"
+description = "Query-aware compaction of large JSON tool results for LLM agents"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []  # the library is pure standard library
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+live = ["anthropic>=2.23,<3"]
+
+[project.scripts]
+toolslim = "toolslim.cli:main"
+
+[tool.setuptools]
+packages = ["toolslim"]

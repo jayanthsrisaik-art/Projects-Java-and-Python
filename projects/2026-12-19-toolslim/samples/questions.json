@@ -1,0 +1,76 @@
+[
+ {
+  "name": "lookup_status",
+  "question": "What is the status of order ORD-31017?",
+  "probe": {
+   "kind": "lookup",
+   "id_field": "order_id",
+   "id": "ORD-31017",
+   "field": "status",
+   "answer": "delivered"
+  }
+ },
+ {
+  "name": "count_customer_status",
+  "question": "How many delivered orders did Acme Health place?",
+  "probe": {
+   "kind": "count",
+   "id_field": "order_id",
+   "filter": {
+    "customer": "Acme Health",
+    "status": "delivered"
+   },
+   "answer": 7
+  }
+ },
+ {
+  "name": "count_absent_customer",
+  "question": "How many delivered orders did Blue Heron Logistics place?",
+  "probe": {
+   "kind": "count",
+   "id_field": "order_id",
+   "filter": {
+    "customer": "Blue Heron Logistics",
+    "status": "delivered"
+   },
+   "answer": 0
+  }
+ },
+ {
+  "name": "sum_refunded",
+  "question": "What is the total amount of refunded orders?",
+  "probe": {
+   "kind": "sum",
+   "id_field": "order_id",
+   "field": "amount",
+   "filter": {
+    "status": "refunded"
+   },
+   "answer": 432.6
+  }
+ },
+ {
+  "name": "argmax_channel",
+  "question": "Which phone order has the highest amount?",
+  "probe": {
+   "kind": "argmax",
+   "id_field": "order_id",
+   "field": "amount",
+   "filter": {
+    "channel": "phone"
+   },
+   "answer": "ORD-31108"
+  }
+ },
+ {
+  "name": "note_lookup",
+  "question": "Read me the note on ORD-31090.",
+  "probe": {
+   "kind": "lookup",
+   "id_field": "order_id",
+   "id": "ORD-31090",
+   "field": "note",
+   "answer": "weekdays arrival on gift nobody please wrapping arrival neighbour please leave customer the"
+  }
+ }
+]

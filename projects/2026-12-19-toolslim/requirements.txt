@@ -1,0 +1,5 @@
+# runtime: Python standard library only (Python >= 3.10)
+# tests:
+pytest>=8,<10
+# optional live reader (python -m eval.bench --live N):
+# anthropic>=2.23,<3

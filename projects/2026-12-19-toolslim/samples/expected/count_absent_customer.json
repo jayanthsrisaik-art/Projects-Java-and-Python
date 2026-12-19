@@ -1,0 +1,172 @@
+{
+ "question": "How many delivered orders did Blue Heron Logistics place?",
+ "budget": 800,
+ "full_tokens": 15066,
+ "gold": 0,
+ "strategies": {
+  "head": {
+   "tokens": 773,
+   "reader_answer": 0,
+   "outcome": "correct"
+  },
+  "head_noted": {
+   "tokens": 779,
+   "reader_answer": null,
+   "outcome": "abstain"
+  },
+  "toolslim": {
+   "tokens": 755,
+   "reader_answer": null,
+   "outcome": "abstain",
+   "output": {
+    "data": {
+     "orders": {
+      "_toolslim": {
+       "total": 120,
+       "shown": 4,
+       "omitted": 116,
+       "id_field": "order_id"
+      },
+      "match": {
+       "filter": {
+        "status": [
+         "delivered"
+        ]
+       },
+       "total": 45,
+       "shown": 4,
+       "sum": {
+        "amount": 4011.57,
+        "items": 305
+       },
+       "max": {
+        "amount": {
+         "value": 296.72,
+         "id": "ORD-31029"
+        },
+        "items": {
+         "value": 12,
+         "id": "ORD-31001"
+        }
+       },
+       "min": {
+        "amount": {
+         "value": 6.12,
+         "id": "ORD-31060"
+        },
+        "items": {
+         "value": 1,
+         "id": "ORD-31060"
+        }
+       }
+      },
+      "stats": {
+       "count": 120,
+       "sum": {
+        "amount": 13140.49,
+        "items": 804
+       },
+       "max": {
+        "amount": {
+         "value": 893.34,
+         "id": "ORD-31114"
+        },
+        "items": {
+         "value": 12,
+         "id": "ORD-31001"
+        }
+       },
+       "min": {
+        "amount": {
+         "value": 6.12,
+         "id": "ORD-31060"
+        },
+        "items": {
+         "value": 1,
+         "id": "ORD-31010"
+        }
+       }
+      },
+      "by": {
+       "status": {
+        "paid": {
+         "n": 26
+        },
+        "delivered": {
+         "n": 45
+        },
+        "pending": {
+         "n": 18
+        },
+        "cancelled": {
+         "n": 7
+        },
+        "shipped": {
+         "n": 20
+        },
+        "refunded": {
+         "n": 4
+        }
+       },
+       "channel": {
+        "mobile": {
+         "n": 33
+        },
+        "web": {
+         "n": 56
+        },
+        "phone": {
+         "n": 12
+        },
+        "partner": {
+         "n": 19
+        }
+       }
+      },
+      "items": [
+       {
+        "order_id": "ORD-31001",
+        "customer": "Orchard Supply",
+        "status": "delivered",
+        "channel": "web",
+        "amount": 94.76,
+        "items": 12,
+        "created": "2026-11-28"
+       },
+       {
+        "order_id": "ORD-31003",
+        "customer": "Northwind Logistics",
+        "status": "delivered",
+        "channel": "phone",
+        "amount": 54.48,
+        "items": 5,
+        "created": "2026-09-18"
+       },
+       {
+        "order_id": "ORD-31012",
+        "customer": "Acme Partners",
+        "status": "delivered",
+        "channel": "phone",
+        "amount": 42.34,
+        "items": 3,
+        "created": "2026-11-19"
+       },
+       {
+        "order_id": "ORD-31013",
+        "customer": "Acme Health",
+        "status": "delivered",
+        "channel": "mobile",
+        "amount": 106.03,
+        "items": 2,
+        "created": "2026-10-16"
+       }
+      ]
+     }
+    },
+    "page": 1,
+    "next_cursor": null,
+    "request_id": "req_b8098b785b67"
+   }
+  }
+ }
+}

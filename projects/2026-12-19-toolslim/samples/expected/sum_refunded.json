@@ -1,0 +1,172 @@
+{
+ "question": "What is the total amount of refunded orders?",
+ "budget": 800,
+ "full_tokens": 15066,
+ "gold": 432.6,
+ "strategies": {
+  "head": {
+   "tokens": 773,
+   "reader_answer": 0,
+   "outcome": "wrong"
+  },
+  "head_noted": {
+   "tokens": 779,
+   "reader_answer": null,
+   "outcome": "abstain"
+  },
+  "toolslim": {
+   "tokens": 755,
+   "reader_answer": 432.6,
+   "outcome": "correct",
+   "output": {
+    "data": {
+     "orders": {
+      "_toolslim": {
+       "total": 120,
+       "shown": 4,
+       "omitted": 116,
+       "id_field": "order_id"
+      },
+      "match": {
+       "filter": {
+        "status": [
+         "refunded"
+        ]
+       },
+       "total": 4,
+       "shown": 4,
+       "sum": {
+        "amount": 432.6,
+        "items": 34
+       },
+       "max": {
+        "amount": {
+         "value": 209.4,
+         "id": "ORD-31068"
+        },
+        "items": {
+         "value": 12,
+         "id": "ORD-31117"
+        }
+       },
+       "min": {
+        "amount": {
+         "value": 30.75,
+         "id": "ORD-31080"
+        },
+        "items": {
+         "value": 4,
+         "id": "ORD-31080"
+        }
+       }
+      },
+      "stats": {
+       "count": 120,
+       "sum": {
+        "amount": 13140.49,
+        "items": 804
+       },
+       "max": {
+        "amount": {
+         "value": 893.34,
+         "id": "ORD-31114"
+        },
+        "items": {
+         "value": 12,
+         "id": "ORD-31001"
+        }
+       },
+       "min": {
+        "amount": {
+         "value": 6.12,
+         "id": "ORD-31060"
+        },
+        "items": {
+         "value": 1,
+         "id": "ORD-31010"
+        }
+       }
+      },
+      "by": {
+       "status": {
+        "paid": {
+         "n": 26
+        },
+        "delivered": {
+         "n": 45
+        },
+        "pending": {
+         "n": 18
+        },
+        "cancelled": {
+         "n": 7
+        },
+        "shipped": {
+         "n": 20
+        },
+        "refunded": {
+         "n": 4
+        }
+       },
+       "channel": {
+        "mobile": {
+         "n": 33
+        },
+        "web": {
+         "n": 56
+        },
+        "phone": {
+         "n": 12
+        },
+        "partner": {
+         "n": 19
+        }
+       }
+      },
+      "items": [
+       {
+        "order_id": "ORD-31043",
+        "customer": "Acme Health",
+        "status": "refunded",
+        "channel": "phone",
+        "amount": 90.59,
+        "items": 11,
+        "created": "2026-11-17"
+       },
+       {
+        "order_id": "ORD-31068",
+        "customer": "Northwind Labs",
+        "status": "refunded",
+        "channel": "mobile",
+        "amount": 209.4,
+        "items": 7,
+        "created": "2026-11-16"
+       },
+       {
+        "order_id": "ORD-31080",
+        "customer": "Acme Health",
+        "status": "refunded",
+        "channel": "web",
+        "amount": 30.75,
+        "items": 4,
+        "created": "2026-11-18"
+       },
+       {
+        "order_id": "ORD-31117",
+        "customer": "Juniper Studio",
+        "status": "refunded",
+        "channel": "partner",
+        "amount": 101.86,
+        "items": 12,
+        "created": "2026-11-14"
+       }
+      ]
+     }
+    },
+    "page": 1,
+    "next_cursor": null,
+    "request_id": "req_b8098b785b67"
+   }
+  }
+ }
+}

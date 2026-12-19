@@ -1,0 +1,165 @@
+{
+ "question": "What is the status of order ORD-31017?",
+ "budget": 800,
+ "full_tokens": 15066,
+ "gold": "delivered",
+ "strategies": {
+  "head": {
+   "tokens": 773,
+   "reader_answer": "NOT_FOUND",
+   "outcome": "wrong"
+  },
+  "head_noted": {
+   "tokens": 779,
+   "reader_answer": null,
+   "outcome": "abstain"
+  },
+  "toolslim": {
+   "tokens": 760,
+   "reader_answer": "delivered",
+   "outcome": "correct",
+   "output": {
+    "data": {
+     "orders": {
+      "_toolslim": {
+       "total": 120,
+       "shown": 3,
+       "omitted": 117,
+       "id_field": "order_id"
+      },
+      "stats": {
+       "count": 120,
+       "sum": {
+        "amount": 13140.49,
+        "items": 804
+       },
+       "max": {
+        "amount": {
+         "value": 893.34,
+         "id": "ORD-31114"
+        },
+        "items": {
+         "value": 12,
+         "id": "ORD-31001"
+        }
+       },
+       "min": {
+        "amount": {
+         "value": 6.12,
+         "id": "ORD-31060"
+        },
+        "items": {
+         "value": 1,
+         "id": "ORD-31010"
+        }
+       }
+      },
+      "by": {
+       "status": {
+        "paid": {
+         "n": 26,
+         "amount": 2786.6,
+         "items": 162
+        },
+        "delivered": {
+         "n": 45,
+         "amount": 4011.57,
+         "items": 305
+        },
+        "pending": {
+         "n": 18,
+         "amount": 2038.36,
+         "items": 134
+        },
+        "cancelled": {
+         "n": 7,
+         "amount": 484.36,
+         "items": 35
+        },
+        "shipped": {
+         "n": 20,
+         "amount": 3387.0,
+         "items": 134
+        },
+        "refunded": {
+         "n": 4,
+         "amount": 432.6,
+         "items": 34
+        }
+       },
+       "channel": {
+        "mobile": {
+         "n": 33,
+         "amount": 4927.89,
+         "items": 203
+        },
+        "web": {
+         "n": 56,
+         "amount": 5083.11,
+         "items": 397
+        },
+        "phone": {
+         "n": 12,
+         "amount": 1394.89,
+         "items": 72
+        },
+        "partner": {
+         "n": 19,
+         "amount": 1734.6,
+         "items": 132
+        }
+       }
+      },
+      "items": [
+       {
+        "order_id": "ORD-31017",
+        "customer": "Blue Heron Supply",
+        "status": "delivered",
+        "channel": "mobile",
+        "amount": 152.12,
+        "items": 8,
+        "created": "2026-09-04",
+        "note": "with nobody pm answers if arrival five before call neighbour gift gift weekdays a call gift please",
+        "lines": [
+         {
+          "sku": "SKU-377",
+          "qty": 2
+         },
+         {
+          "sku": "SKU-186",
+          "qty": 4
+         },
+         {
+          "sku": "SKU-552",
+          "qty": 3
+         }
+        ]
+       },
+       {
+        "order_id": "ORD-31000",
+        "customer": "Blue Heron Foods",
+        "status": "paid",
+        "channel": "mobile",
+        "amount": 67.36,
+        "items": 7,
+        "created": "2026-09-04"
+       },
+       {
+        "order_id": "ORD-31001",
+        "customer": "Orchard Supply",
+        "status": "delivered",
+        "channel": "web",
+        "amount": 94.76,
+        "items": 12,
+        "created": "2026-11-28"
+       }
+      ]
+     }
+    },
+    "page": 1,
+    "next_cursor": null,
+    "request_id": "req_b8098b785b67"
+   }
+  }
+ }
+}
