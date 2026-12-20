@@ -1,0 +1,6 @@
+*.db
+*.sqlite
+*.joblib
+__pycache__/
+.pytest_cache/
+work/

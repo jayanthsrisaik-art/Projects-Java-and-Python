@@ -1,0 +1,10 @@
+# Tested with Python 3.13; Python 3.11+ should work.
+numpy==2.5.3
+scikit-learn==1.10.0
+joblib==1.6.0
+# HTTP API
+fastapi==0.168.3
+uvicorn==0.54.0
+# Tests
+pytest==9.1.1
+httpx==0.29.0

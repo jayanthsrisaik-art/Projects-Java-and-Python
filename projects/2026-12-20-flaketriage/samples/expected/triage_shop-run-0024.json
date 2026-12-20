@@ -1,0 +1,33 @@
+{
+  "run_id": "shop-run-0024",
+  "threshold": 0.650757,
+  "failures": 2,
+  "investigate": 1,
+  "rerun": 1,
+  "results": [
+    {
+      "test_id": "tests/test_billing.py::test_refund",
+      "status": "fail",
+      "message": "AssertionError: expected status 200, got 500",
+      "p_regression": 0.9429,
+      "verdict": "investigate",
+      "reasons": [
+        "this commit changed module 'billing'",
+        "passed all 23 earlier runs"
+      ]
+    },
+    {
+      "test_id": "tests/test_search.py::test_query_live_index",
+      "status": "fail",
+      "message": "Failed: Timeout >30.0s",
+      "p_regression": 0.0002,
+      "verdict": "rerun",
+      "reasons": [
+        "module 'search' changed 2 commit(s) ago",
+        "passed on retry after 3 earlier failure(s)",
+        "same error seen 3x before, 3x passed on retry",
+        "error looks like a timeout problem"
+      ]
+    }
+  ]
+}

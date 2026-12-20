@@ -1,0 +1,10 @@
+[
+  {
+    "test_id": "tests/test_search.py::test_query_live_index",
+    "runs": 24,
+    "failures": 4,
+    "failure_rate": 0.1667,
+    "passed_on_retry": 3,
+    "failed_on_retry": 0
+  }
+]

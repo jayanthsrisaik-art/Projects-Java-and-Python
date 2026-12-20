@@ -1,0 +1,1490 @@
+{
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "target_recall": 0.95,
+  "config": {
+    "n_repos": 10,
+    "n_commits": 300,
+    "n_modules": 10,
+    "tests_per_module": 12,
+    "flaky_frac": 0.12,
+    "regression_rate": 0.07,
+    "intermittent_regression_frac": 0.2,
+    "fix_prob": 0.35,
+    "n_runners": 6,
+    "outages_per_repo": 3,
+    "outage_fail_prob": 0.04,
+    "timeout_s": 30.0
+  },
+  "summary": {
+    "rerun_once": {
+      "average_precision": {
+        "mean": 0.5851,
+        "min": 0.5598,
+        "max": 0.6286
+      },
+      "new.average_precision": {
+        "mean": 0.3979,
+        "min": 0.3744,
+        "max": 0.4274
+      },
+      "roc_auc": {
+        "mean": 0.8955,
+        "min": 0.8934,
+        "max": 0.8978
+      },
+      "new.roc_auc": {
+        "mean": 0.882,
+        "min": 0.874,
+        "max": 0.8862
+      },
+      "regression_recall": {
+        "mean": 0.9382,
+        "min": 0.9282,
+        "max": 0.9547
+      },
+      "new.regression_recall": {
+        "mean": 0.9071,
+        "min": 0.8966,
+        "max": 0.9146
+      },
+      "investigate_precision": {
+        "mean": 0.6108,
+        "min": 0.5844,
+        "max": 0.6586
+      },
+      "new.investigate_precision": {
+        "mean": 0.4281,
+        "min": 0.4009,
+        "max": 0.4643
+      },
+      "missed_regressions": {
+        "mean": 13.3333,
+        "min": 11,
+        "max": 16
+      },
+      "new.missed_regressions": {
+        "mean": 8.3333,
+        "min": 7,
+        "max": 9
+      },
+      "flakes_sent_to_rerun": {
+        "mean": 0.8528,
+        "min": 0.8321,
+        "max": 0.864
+      },
+      "new.flakes_sent_to_rerun": {
+        "mean": 0.857,
+        "min": 0.8381,
+        "max": 0.8752
+      },
+      "flakes_escalated": {
+        "mean": 131.6667,
+        "min": 113,
+        "max": 165
+      },
+      "new.flakes_escalated": {
+        "mean": 110,
+        "min": 90,
+        "max": 136
+      }
+    },
+    "known_flaky_list": {
+      "average_precision": {
+        "mean": 0.6346,
+        "min": 0.5437,
+        "max": 0.7149
+      },
+      "new.average_precision": {
+        "mean": 0.4517,
+        "min": 0.4095,
+        "max": 0.5246
+      },
+      "roc_auc": {
+        "mean": 0.8736,
+        "min": 0.8372,
+        "max": 0.9062
+      },
+      "new.roc_auc": {
+        "mean": 0.8663,
+        "min": 0.8503,
+        "max": 0.8873
+      },
+      "regression_recall": {
+        "mean": 0.8238,
+        "min": 0.7569,
+        "max": 0.8683
+      },
+      "new.regression_recall": {
+        "mean": 0.8206,
+        "min": 0.8046,
+        "max": 0.84
+      },
+      "investigate_precision": {
+        "mean": 0.7259,
+        "min": 0.6618,
+        "max": 0.7932
+      },
+      "new.investigate_precision": {
+        "mean": 0.5266,
+        "min": 0.4828,
+        "max": 0.6043
+      },
+      "missed_regressions": {
+        "mean": 37.3333,
+        "min": 32,
+        "max": 44
+      },
+      "new.missed_regressions": {
+        "mean": 16,
+        "min": 15,
+        "max": 17
+      },
+      "flakes_sent_to_rerun": {
+        "mean": 0.9234,
+        "min": 0.9085,
+        "max": 0.944
+      },
+      "new.flakes_sent_to_rerun": {
+        "mean": 0.912,
+        "min": 0.896,
+        "max": 0.9345
+      },
+      "flakes_escalated": {
+        "mean": 67,
+        "min": 55,
+        "max": 76
+      },
+      "new.flakes_escalated": {
+        "mean": 66.3333,
+        "min": 55,
+        "max": 75
+      }
+    },
+    "fail_rate": {
+      "average_precision": {
+        "mean": 0.5167,
+        "min": 0.4662,
+        "max": 0.5742
+      },
+      "new.average_precision": {
+        "mean": 0.5019,
+        "min": 0.4596,
+        "max": 0.5728
+      },
+      "roc_auc": {
+        "mean": 0.8185,
+        "min": 0.8061,
+        "max": 0.8352
+      },
+      "new.roc_auc": {
+        "mean": 0.9181,
+        "min": 0.9102,
+        "max": 0.9265
+      },
+      "regression_recall": {
+        "mean": 0.9063,
+        "min": 0.895,
+        "max": 0.9145
+      },
+      "new.regression_recall": {
+        "mean": 0.9814,
+        "min": 0.9756,
+        "max": 0.9885
+      },
+      "investigate_precision": {
+        "mean": 0.2613,
+        "min": 0.2407,
+        "max": 0.2788
+      },
+      "new.investigate_precision": {
+        "mean": 0.1506,
+        "min": 0.1268,
+        "max": 0.1735
+      },
+      "missed_regressions": {
+        "mean": 20.3333,
+        "min": 19,
+        "max": 22
+      },
+      "new.missed_regressions": {
+        "mean": 1.6667,
+        "min": 1,
+        "max": 2
+      },
+      "flakes_sent_to_rerun": {
+        "mean": 0.3562,
+        "min": 0.1877,
+        "max": 0.5065
+      },
+      "new.flakes_sent_to_rerun": {
+        "mean": 0.3347,
+        "min": 0.1789,
+        "max": 0.4788
+      },
+      "flakes_escalated": {
+        "mean": 569.6667,
+        "min": 419,
+        "max": 675
+      },
+      "new.flakes_escalated": {
+        "mean": 507.3333,
+        "min": 381,
+        "max": 592
+      }
+    },
+    "touches_module": {
+      "average_precision": {
+        "mean": 0.2795,
+        "min": 0.2627,
+        "max": 0.2978
+      },
+      "new.average_precision": {
+        "mean": 0.2647,
+        "min": 0.222,
+        "max": 0.2879
+      },
+      "roc_auc": {
+        "mean": 0.6353,
+        "min": 0.6148,
+        "max": 0.6646
+      },
+      "new.roc_auc": {
+        "mean": 0.7769,
+        "min": 0.7254,
+        "max": 0.8088
+      },
+      "regression_recall": {
+        "mean": 0.4589,
+        "min": 0.4239,
+        "max": 0.5083
+      },
+      "new.regression_recall": {
+        "mean": 0.7381,
+        "min": 0.64,
+        "max": 0.7927
+      },
+      "investigate_precision": {
+        "mean": 0.3742,
+        "min": 0.3503,
+        "max": 0.3954
+      },
+      "new.investigate_precision": {
+        "mean": 0.319,
+        "min": 0.287,
+        "max": 0.3368
+      },
+      "missed_regressions": {
+        "mean": 119.6667,
+        "min": 89,
+        "max": 140
+      },
+      "new.missed_regressions": {
+        "mean": 24,
+        "min": 17,
+        "max": 36
+      },
+      "flakes_sent_to_rerun": {
+        "mean": 0.8118,
+        "min": 0.8057,
+        "max": 0.821
+      },
+      "new.flakes_sent_to_rerun": {
+        "mean": 0.8157,
+        "min": 0.8107,
+        "max": 0.8249
+      },
+      "flakes_escalated": {
+        "mean": 167.3333,
+        "min": 152,
+        "max": 191
+      },
+      "new.flakes_escalated": {
+        "mean": 141,
+        "min": 128,
+        "max": 159
+      }
+    },
+    "logreg_truth_labels": {
+      "average_precision": {
+        "mean": 0.9827,
+        "min": 0.964,
+        "max": 0.9922
+      },
+      "new.average_precision": {
+        "mean": 0.9671,
+        "min": 0.9573,
+        "max": 0.9749
+      },
+      "roc_auc": {
+        "mean": 0.9949,
+        "min": 0.9899,
+        "max": 0.9981
+      },
+      "new.roc_auc": {
+        "mean": 0.9941,
+        "min": 0.9911,
+        "max": 0.9965
+      },
+      "regression_recall": {
+        "mean": 0.907,
+        "min": 0.8765,
+        "max": 0.9274
+      },
+      "new.regression_recall": {
+        "mean": 0.8492,
+        "min": 0.76,
+        "max": 0.9024
+      },
+      "investigate_precision": {
+        "mean": 0.9767,
+        "min": 0.9486,
+        "max": 0.9909
+      },
+      "new.investigate_precision": {
+        "mean": 0.9542,
+        "min": 0.9136,
+        "max": 0.9747
+      },
+      "missed_regressions": {
+        "mean": 20.6667,
+        "min": 15,
+        "max": 30
+      },
+      "new.missed_regressions": {
+        "mean": 14,
+        "min": 8,
+        "max": 24
+      },
+      "flakes_sent_to_rerun": {
+        "mean": 0.995,
+        "min": 0.9894,
+        "max": 0.998
+      },
+      "new.flakes_sent_to_rerun": {
+        "mean": 0.9951,
+        "min": 0.9904,
+        "max": 0.9976
+      },
+      "flakes_escalated": {
+        "mean": 4.3333,
+        "min": 2,
+        "max": 9
+      },
+      "new.flakes_escalated": {
+        "mean": 3.6667,
+        "min": 2,
+        "max": 7
+      }
+    },
+    "hgb_truth_labels": {
+      "average_precision": {
+        "mean": 0.9827,
+        "min": 0.9622,
+        "max": 0.9931
+      },
+      "new.average_precision": {
+        "mean": 0.9637,
+        "min": 0.9487,
+        "max": 0.9713
+      },
+      "roc_auc": {
+        "mean": 0.9937,
+        "min": 0.9855,
+        "max": 0.9981
+      },
+      "new.roc_auc": {
+        "mean": 0.9935,
+        "min": 0.9898,
+        "max": 0.9962
+      },
+      "regression_recall": {
+        "mean": 0.9235,
+        "min": 0.9171,
+        "max": 0.9274
+      },
+      "new.regression_recall": {
+        "mean": 0.8646,
+        "min": 0.83,
+        "max": 0.8902
+      },
+      "investigate_precision": {
+        "mean": 0.9643,
+        "min": 0.9326,
+        "max": 0.9864
+      },
+      "new.investigate_precision": {
+        "mean": 0.9288,
+        "min": 0.8795,
+        "max": 0.9744
+      },
+      "missed_regressions": {
+        "mean": 16.6667,
+        "min": 15,
+        "max": 18
+      },
+      "new.missed_regressions": {
+        "mean": 12.3333,
+        "min": 9,
+        "max": 17
+      },
+      "flakes_sent_to_rerun": {
+        "mean": 0.9921,
+        "min": 0.9859,
+        "max": 0.9964
+      },
+      "new.flakes_sent_to_rerun": {
+        "mean": 0.9921,
+        "min": 0.9863,
+        "max": 0.9972
+      },
+      "flakes_escalated": {
+        "mean": 7,
+        "min": 3,
+        "max": 12
+      },
+      "new.flakes_escalated": {
+        "mean": 6,
+        "min": 2,
+        "max": 10
+      }
+    },
+    "hgb_retry_labels": {
+      "average_precision": {
+        "mean": 0.9556,
+        "min": 0.9412,
+        "max": 0.9649
+      },
+      "new.average_precision": {
+        "mean": 0.8992,
+        "min": 0.8727,
+        "max": 0.9237
+      },
+      "roc_auc": {
+        "mean": 0.9724,
+        "min": 0.9685,
+        "max": 0.9799
+      },
+      "new.roc_auc": {
+        "mean": 0.9602,
+        "min": 0.9538,
+        "max": 0.972
+      },
+      "regression_recall": {
+        "mean": 0.9067,
+        "min": 0.856,
+        "max": 0.9359
+      },
+      "new.regression_recall": {
+        "mean": 0.8419,
+        "min": 0.69,
+        "max": 0.939
+      },
+      "investigate_precision": {
+        "mean": 0.9142,
+        "min": 0.8358,
+        "max": 0.9905
+      },
+      "new.investigate_precision": {
+        "mean": 0.8456,
+        "min": 0.7264,
+        "max": 0.9718
+      },
+      "missed_regressions": {
+        "mean": 21,
+        "min": 13,
+        "max": 35
+      },
+      "new.missed_regressions": {
+        "mean": 15,
+        "min": 5,
+        "max": 31
+      },
+      "flakes_sent_to_rerun": {
+        "mean": 0.9783,
+        "min": 0.9611,
+        "max": 0.998
+      },
+      "new.flakes_sent_to_rerun": {
+        "mean": 0.979,
+        "min": 0.9603,
+        "max": 0.9976
+      },
+      "flakes_escalated": {
+        "mean": 18.3333,
+        "min": 2,
+        "max": 33
+      },
+      "new.flakes_escalated": {
+        "mean": 15.3333,
+        "min": 2,
+        "max": 29
+      }
+    },
+    "hgb_retry_labels_retry_threshold": {
+      "average_precision": {
+        "mean": 0.9556,
+        "min": 0.9412,
+        "max": 0.9649
+      },
+      "new.average_precision": {
+        "mean": 0.8992,
+        "min": 0.8727,
+        "max": 0.9237
+      },
+      "roc_auc": {
+        "mean": 0.9724,
+        "min": 0.9685,
+        "max": 0.9799
+      },
+      "new.roc_auc": {
+        "mean": 0.9602,
+        "min": 0.9538,
+        "max": 0.972
+      },
+      "regression_recall": {
+        "mean": 0.9896,
+        "min": 0.9744,
+        "max": 1.0
+      },
+      "new.regression_recall": {
+        "mean": 0.9885,
+        "min": 0.9655,
+        "max": 1.0
+      },
+      "investigate_precision": {
+        "mean": 0.2448,
+        "min": 0.1985,
+        "max": 0.3032
+      },
+      "new.investigate_precision": {
+        "mean": 0.135,
+        "min": 0.1171,
+        "max": 0.16
+      },
+      "missed_regressions": {
+        "mean": 2.3333,
+        "min": 0,
+        "max": 6
+      },
+      "new.missed_regressions": {
+        "mean": 1,
+        "min": 0,
+        "max": 3
+      },
+      "flakes_sent_to_rerun": {
+        "mean": 0.2327,
+        "min": 0.1437,
+        "max": 0.3694
+      },
+      "new.flakes_sent_to_rerun": {
+        "mean": 0.2437,
+        "min": 0.1546,
+        "max": 0.3883
+      },
+      "flakes_escalated": {
+        "mean": 684,
+        "min": 524,
+        "max": 801
+      },
+      "new.flakes_escalated": {
+        "mean": 580.3333,
+        "min": 441,
+        "max": 682
+      }
+    },
+    "hgb_then_rerun": {
+      "average_precision": {
+        "mean": 0.6011,
+        "min": 0.5731,
+        "max": 0.6457
+      },
+      "new.average_precision": {
+        "mean": 0.4281,
+        "min": 0.4048,
+        "max": 0.4717
+      },
+      "roc_auc": {
+        "mean": 0.9133,
+        "min": 0.911,
+        "max": 0.9157
+      },
+      "new.roc_auc": {
+        "mean": 0.915,
+        "min": 0.9098,
+        "max": 0.9247
+      },
+      "regression_recall": {
+        "mean": 0.9817,
+        "min": 0.9658,
+        "max": 0.9959
+      },
+      "new.regression_recall": {
+        "mean": 0.9809,
+        "min": 0.9756,
+        "max": 0.99
+      },
+      "investigate_precision": {
+        "mean": 0.6089,
+        "min": 0.5798,
+        "max": 0.6608
+      },
+      "new.investigate_precision": {
+        "mean": 0.4345,
+        "min": 0.4108,
+        "max": 0.4802
+      },
+      "missed_regressions": {
+        "mean": 4,
+        "min": 1,
+        "max": 8
+      },
+      "new.missed_regressions": {
+        "mean": 1.6667,
+        "min": 1,
+        "max": 2
+      },
+      "flakes_sent_to_rerun": {
+        "mean": 0.8448,
+        "min": 0.826,
+        "max": 0.8604
+      },
+      "new.flakes_sent_to_rerun": {
+        "mean": 0.8491,
+        "min": 0.831,
+        "max": 0.8724
+      },
+      "flakes_escalated": {
+        "mean": 138.6667,
+        "min": 116,
+        "max": 171
+      },
+      "new.flakes_escalated": {
+        "mean": 116,
+        "min": 92,
+        "max": 142
+      }
+    }
+  },
+  "per_seed": [
+    {
+      "seed": 1,
+      "reports_ingested": 5342,
+      "failures": {
+        "train": 2720,
+        "val": 934,
+        "test": 1226
+      },
+      "causes": {
+        "flake": 3625,
+        "infra": 146,
+        "regression": 1109
+      },
+      "test_regression_share": 0.1982,
+      "proxy_label_error_rate_train": 0.1099,
+      "data_seconds": 11.94,
+      "methods": {
+        "rerun_once": {
+          "average_precision": 0.5669,
+          "roc_auc": 0.8934,
+          "threshold": 0.5,
+          "regression_recall": 0.9547,
+          "investigate_precision": 0.5844,
+          "missed_regressions": 11,
+          "flakes_sent_to_rerun": 0.8321,
+          "flakes_escalated": 165,
+          "investigations": 397,
+          "new_failures": {
+            "average_precision": 0.3744,
+            "roc_auc": 0.874,
+            "threshold": 0.5,
+            "regression_recall": 0.91,
+            "investigate_precision": 0.4009,
+            "missed_regressions": 9,
+            "flakes_sent_to_rerun": 0.8381,
+            "flakes_escalated": 136,
+            "investigations": 227
+          }
+        },
+        "known_flaky_list": {
+          "average_precision": 0.7149,
+          "roc_auc": 0.9062,
+          "threshold": 0.5,
+          "regression_recall": 0.8683,
+          "investigate_precision": 0.7932,
+          "missed_regressions": 32,
+          "flakes_sent_to_rerun": 0.944,
+          "flakes_escalated": 55,
+          "investigations": 266,
+          "new_failures": {
+            "average_precision": 0.5246,
+            "roc_auc": 0.8873,
+            "threshold": 0.5,
+            "regression_recall": 0.84,
+            "investigate_precision": 0.6043,
+            "missed_regressions": 16,
+            "flakes_sent_to_rerun": 0.9345,
+            "flakes_escalated": 55,
+            "investigations": 139
+          }
+        },
+        "fail_rate": {
+          "average_precision": 0.5742,
+          "roc_auc": 0.8352,
+          "threshold": 0.823741,
+          "regression_recall": 0.9095,
+          "investigate_precision": 0.2644,
+          "missed_regressions": 22,
+          "flakes_sent_to_rerun": 0.3744,
+          "flakes_escalated": 615,
+          "investigations": 836,
+          "new_failures": {
+            "average_precision": 0.5728,
+            "roc_auc": 0.9265,
+            "threshold": 0.823741,
+            "regression_recall": 0.98,
+            "investigate_precision": 0.1515,
+            "missed_regressions": 2,
+            "flakes_sent_to_rerun": 0.3464,
+            "flakes_escalated": 549,
+            "investigations": 647
+          }
+        },
+        "touches_module": {
+          "average_precision": 0.2627,
+          "roc_auc": 0.6148,
+          "threshold": 0.5,
+          "regression_recall": 0.4239,
+          "investigate_precision": 0.3503,
+          "missed_regressions": 140,
+          "flakes_sent_to_rerun": 0.8057,
+          "flakes_escalated": 191,
+          "investigations": 294,
+          "new_failures": {
+            "average_precision": 0.222,
+            "roc_auc": 0.7254,
+            "threshold": 0.5,
+            "regression_recall": 0.64,
+            "investigate_precision": 0.287,
+            "missed_regressions": 36,
+            "flakes_sent_to_rerun": 0.8107,
+            "flakes_escalated": 159,
+            "investigations": 223
+          }
+        },
+        "logreg_truth_labels": {
+          "average_precision": 0.9922,
+          "roc_auc": 0.9981,
+          "threshold": 0.896026,
+          "regression_recall": 0.8765,
+          "investigate_precision": 0.9907,
+          "missed_regressions": 30,
+          "flakes_sent_to_rerun": 0.998,
+          "flakes_escalated": 2,
+          "investigations": 215,
+          "new_failures": {
+            "average_precision": 0.9691,
+            "roc_auc": 0.9965,
+            "threshold": 0.896026,
+            "regression_recall": 0.76,
+            "investigate_precision": 0.9744,
+            "missed_regressions": 24,
+            "flakes_sent_to_rerun": 0.9976,
+            "flakes_escalated": 2,
+            "investigations": 78
+          }
+        },
+        "hgb_truth_labels": {
+          "average_precision": 0.9931,
+          "roc_auc": 0.9981,
+          "threshold": 0.769346,
+          "regression_recall": 0.9259,
+          "investigate_precision": 0.974,
+          "missed_regressions": 18,
+          "flakes_sent_to_rerun": 0.9939,
+          "flakes_escalated": 6,
+          "investigations": 231,
+          "new_failures": {
+            "average_precision": 0.9713,
+            "roc_auc": 0.9962,
+            "threshold": 0.769346,
+            "regression_recall": 0.83,
+            "investigate_precision": 0.9326,
+            "missed_regressions": 17,
+            "flakes_sent_to_rerun": 0.9929,
+            "flakes_escalated": 6,
+            "investigations": 89
+          }
+        },
+        "hgb_retry_labels": {
+          "average_precision": 0.9608,
+          "roc_auc": 0.9799,
+          "threshold": 0.686389,
+          "regression_recall": 0.856,
+          "investigate_precision": 0.9905,
+          "missed_regressions": 35,
+          "flakes_sent_to_rerun": 0.998,
+          "flakes_escalated": 2,
+          "investigations": 210,
+          "new_failures": {
+            "average_precision": 0.8727,
+            "roc_auc": 0.9548,
+            "threshold": 0.686389,
+            "regression_recall": 0.69,
+            "investigate_precision": 0.9718,
+            "missed_regressions": 31,
+            "flakes_sent_to_rerun": 0.9976,
+            "flakes_escalated": 2,
+            "investigations": 71
+          }
+        },
+        "hgb_retry_labels_retry_threshold": {
+          "average_precision": 0.9608,
+          "roc_auc": 0.9799,
+          "threshold": 0.053752,
+          "regression_recall": 1.0,
+          "investigate_precision": 0.2328,
+          "missed_regressions": 0,
+          "flakes_sent_to_rerun": 0.1851,
+          "flakes_escalated": 801,
+          "investigations": 1044,
+          "new_failures": {
+            "average_precision": 0.8727,
+            "roc_auc": 0.9548,
+            "threshold": 0.053752,
+            "regression_recall": 1.0,
+            "investigate_precision": 0.1279,
+            "missed_regressions": 0,
+            "flakes_sent_to_rerun": 0.1881,
+            "flakes_escalated": 682,
+            "investigations": 782
+          }
+        },
+        "hgb_then_rerun": {
+          "average_precision": 0.5844,
+          "roc_auc": 0.911,
+          "threshold": 0.5,
+          "regression_recall": 0.9959,
+          "investigate_precision": 0.586,
+          "missed_regressions": 1,
+          "flakes_sent_to_rerun": 0.826,
+          "flakes_escalated": 171,
+          "investigations": 413,
+          "new_failures": {
+            "average_precision": 0.4077,
+            "roc_auc": 0.9105,
+            "threshold": 0.5,
+            "regression_recall": 0.99,
+            "investigate_precision": 0.4108,
+            "missed_regressions": 1,
+            "flakes_sent_to_rerun": 0.831,
+            "flakes_escalated": 142,
+            "investigations": 241
+          }
+        }
+      },
+      "test_new_failures": 940,
+      "test_new_failure_regression_share": 0.1064,
+      "cold_start_logreg": {
+        "failures": 58,
+        "regressions": 20,
+        "threshold": 0.896026,
+        "regression_recall": 0.55,
+        "investigate_precision": 1.0,
+        "missed_regressions": 9,
+        "flakes_sent_to_rerun": 1.0,
+        "flakes_escalated": 0,
+        "investigations": 11
+      },
+      "cold_start_hgb": {
+        "failures": 58,
+        "regressions": 20,
+        "threshold": 0.769346,
+        "regression_recall": 0.65,
+        "investigate_precision": 0.9286,
+        "missed_regressions": 7,
+        "flakes_sent_to_rerun": 0.9737,
+        "flakes_escalated": 1,
+        "investigations": 14
+      },
+      "reruns_per_failure": {
+        "rerun_once": 1.0,
+        "hgb_then_rerun": 0.8116
+      },
+      "ablation_logreg": {
+        "without_none": {
+          "average_precision": 0.9922,
+          "new_failures_average_precision": 0.9691
+        },
+        "without_test_history": {
+          "average_precision": 0.9752,
+          "new_failures_average_precision": 0.9309
+        },
+        "without_retry_history": {
+          "average_precision": 0.969,
+          "new_failures_average_precision": 0.9157
+        },
+        "without_diff": {
+          "average_precision": 0.9923,
+          "new_failures_average_precision": 0.9589
+        },
+        "without_run_context": {
+          "average_precision": 0.9925,
+          "new_failures_average_precision": 0.9693
+        },
+        "without_failure_text": {
+          "average_precision": 0.9703,
+          "new_failures_average_precision": 0.8779
+        }
+      },
+      "seconds_total": 13.01
+    },
+    {
+      "seed": 2,
+      "reports_ingested": 5400,
+      "failures": {
+        "train": 3221,
+        "val": 1017,
+        "test": 1030
+      },
+      "causes": {
+        "flake": 4184,
+        "infra": 156,
+        "regression": 928
+      },
+      "test_regression_share": 0.1757,
+      "proxy_label_error_rate_train": 0.1226,
+      "data_seconds": 11.35,
+      "methods": {
+        "rerun_once": {
+          "average_precision": 0.5598,
+          "roc_auc": 0.8952,
+          "threshold": 0.5,
+          "regression_recall": 0.9282,
+          "investigate_precision": 0.5895,
+          "missed_regressions": 13,
+          "flakes_sent_to_rerun": 0.8622,
+          "flakes_escalated": 117,
+          "investigations": 285,
+          "new_failures": {
+            "average_precision": 0.3918,
+            "roc_auc": 0.8862,
+            "threshold": 0.5,
+            "regression_recall": 0.9146,
+            "investigate_precision": 0.419,
+            "missed_regressions": 7,
+            "flakes_sent_to_rerun": 0.8577,
+            "flakes_escalated": 104,
+            "investigations": 179
+          }
+        },
+        "known_flaky_list": {
+          "average_precision": 0.5437,
+          "roc_auc": 0.8372,
+          "threshold": 0.5,
+          "regression_recall": 0.7569,
+          "investigate_precision": 0.6618,
+          "missed_regressions": 44,
+          "flakes_sent_to_rerun": 0.9176,
+          "flakes_escalated": 70,
+          "investigations": 207,
+          "new_failures": {
+            "average_precision": 0.421,
+            "roc_auc": 0.8613,
+            "threshold": 0.5,
+            "regression_recall": 0.8171,
+            "investigate_precision": 0.4926,
+            "missed_regressions": 15,
+            "flakes_sent_to_rerun": 0.9056,
+            "flakes_escalated": 69,
+            "investigations": 136
+          }
+        },
+        "fail_rate": {
+          "average_precision": 0.4662,
+          "roc_auc": 0.8143,
+          "threshold": 0.848485,
+          "regression_recall": 0.895,
+          "investigate_precision": 0.2788,
+          "missed_regressions": 19,
+          "flakes_sent_to_rerun": 0.5065,
+          "flakes_escalated": 419,
+          "investigations": 581,
+          "new_failures": {
+            "average_precision": 0.4596,
+            "roc_auc": 0.9102,
+            "threshold": 0.848485,
+            "regression_recall": 0.9756,
+            "investigate_precision": 0.1735,
+            "missed_regressions": 2,
+            "flakes_sent_to_rerun": 0.4788,
+            "flakes_escalated": 381,
+            "investigations": 461
+          }
+        },
+        "touches_module": {
+          "average_precision": 0.2781,
+          "roc_auc": 0.6646,
+          "threshold": 0.5,
+          "regression_recall": 0.5083,
+          "investigate_precision": 0.377,
+          "missed_regressions": 89,
+          "flakes_sent_to_rerun": 0.821,
+          "flakes_escalated": 152,
+          "investigations": 244,
+          "new_failures": {
+            "average_precision": 0.2879,
+            "roc_auc": 0.8088,
+            "threshold": 0.5,
+            "regression_recall": 0.7927,
+            "investigate_precision": 0.3368,
+            "missed_regressions": 17,
+            "flakes_sent_to_rerun": 0.8249,
+            "flakes_escalated": 128,
+            "investigations": 193
+          }
+        },
+        "logreg_truth_labels": {
+          "average_precision": 0.964,
+          "roc_auc": 0.9899,
+          "threshold": 0.59614,
+          "regression_recall": 0.9171,
+          "investigate_precision": 0.9486,
+          "missed_regressions": 15,
+          "flakes_sent_to_rerun": 0.9894,
+          "flakes_escalated": 9,
+          "investigations": 175,
+          "new_failures": {
+            "average_precision": 0.9573,
+            "roc_auc": 0.9911,
+            "threshold": 0.59614,
+            "regression_recall": 0.9024,
+            "investigate_precision": 0.9136,
+            "missed_regressions": 8,
+            "flakes_sent_to_rerun": 0.9904,
+            "flakes_escalated": 7,
+            "investigations": 81
+          }
+        },
+        "hgb_truth_labels": {
+          "average_precision": 0.9622,
+          "roc_auc": 0.9855,
+          "threshold": 0.269656,
+          "regression_recall": 0.9171,
+          "investigate_precision": 0.9326,
+          "missed_regressions": 15,
+          "flakes_sent_to_rerun": 0.9859,
+          "flakes_escalated": 12,
+          "investigations": 178,
+          "new_failures": {
+            "average_precision": 0.9487,
+            "roc_auc": 0.9898,
+            "threshold": 0.269656,
+            "regression_recall": 0.8902,
+            "investigate_precision": 0.8795,
+            "missed_regressions": 9,
+            "flakes_sent_to_rerun": 0.9863,
+            "flakes_escalated": 10,
+            "investigations": 83
+          }
+        },
+        "hgb_retry_labels": {
+          "average_precision": 0.9412,
+          "roc_auc": 0.9689,
+          "threshold": 0.3657,
+          "regression_recall": 0.9282,
+          "investigate_precision": 0.8358,
+          "missed_regressions": 13,
+          "flakes_sent_to_rerun": 0.9611,
+          "flakes_escalated": 33,
+          "investigations": 201,
+          "new_failures": {
+            "average_precision": 0.9013,
+            "roc_auc": 0.972,
+            "threshold": 0.3657,
+            "regression_recall": 0.939,
+            "investigate_precision": 0.7264,
+            "missed_regressions": 5,
+            "flakes_sent_to_rerun": 0.9603,
+            "flakes_escalated": 29,
+            "investigations": 106
+          }
+        },
+        "hgb_retry_labels_retry_threshold": {
+          "average_precision": 0.9412,
+          "roc_auc": 0.9689,
+          "threshold": 0.046304,
+          "regression_recall": 0.9945,
+          "investigate_precision": 0.1985,
+          "missed_regressions": 1,
+          "flakes_sent_to_rerun": 0.1437,
+          "flakes_escalated": 727,
+          "investigations": 907,
+          "new_failures": {
+            "average_precision": 0.9013,
+            "roc_auc": 0.972,
+            "threshold": 0.046304,
+            "regression_recall": 1.0,
+            "investigate_precision": 0.1171,
+            "missed_regressions": 0,
+            "flakes_sent_to_rerun": 0.1546,
+            "flakes_escalated": 618,
+            "investigations": 700
+          }
+        },
+        "hgb_then_rerun": {
+          "average_precision": 0.5731,
+          "roc_auc": 0.9157,
+          "threshold": 0.5,
+          "regression_recall": 0.9834,
+          "investigate_precision": 0.5798,
+          "missed_regressions": 3,
+          "flakes_sent_to_rerun": 0.8481,
+          "flakes_escalated": 129,
+          "investigations": 307,
+          "new_failures": {
+            "average_precision": 0.4048,
+            "roc_auc": 0.9098,
+            "threshold": 0.5,
+            "regression_recall": 0.9756,
+            "investigate_precision": 0.4124,
+            "missed_regressions": 2,
+            "flakes_sent_to_rerun": 0.844,
+            "flakes_escalated": 114,
+            "investigations": 194
+          }
+        }
+      },
+      "test_new_failures": 813,
+      "test_new_failure_regression_share": 0.1009,
+      "cold_start_logreg": {
+        "failures": 43,
+        "regressions": 7,
+        "threshold": 0.59614,
+        "regression_recall": 0.7143,
+        "investigate_precision": 1.0,
+        "missed_regressions": 2,
+        "flakes_sent_to_rerun": 1.0,
+        "flakes_escalated": 0,
+        "investigations": 5
+      },
+      "cold_start_hgb": {
+        "failures": 43,
+        "regressions": 7,
+        "threshold": 0.269656,
+        "regression_recall": 0.8571,
+        "investigate_precision": 0.8571,
+        "missed_regressions": 1,
+        "flakes_sent_to_rerun": 0.9722,
+        "flakes_escalated": 1,
+        "investigations": 7
+      },
+      "reruns_per_failure": {
+        "rerun_once": 1.0,
+        "hgb_then_rerun": 0.8272
+      },
+      "ablation_logreg": {
+        "without_none": {
+          "average_precision": 0.964,
+          "new_failures_average_precision": 0.9573
+        },
+        "without_test_history": {
+          "average_precision": 0.938,
+          "new_failures_average_precision": 0.9222
+        },
+        "without_retry_history": {
+          "average_precision": 0.9179,
+          "new_failures_average_precision": 0.8977
+        },
+        "without_diff": {
+          "average_precision": 0.9665,
+          "new_failures_average_precision": 0.9503
+        },
+        "without_run_context": {
+          "average_precision": 0.9623,
+          "new_failures_average_precision": 0.9505
+        },
+        "without_failure_text": {
+          "average_precision": 0.9346,
+          "new_failures_average_precision": 0.8534
+        }
+      },
+      "seconds_total": 12.44
+    },
+    {
+      "seed": 3,
+      "reports_ingested": 5355,
+      "failures": {
+        "train": 3338,
+        "val": 729,
+        "test": 1065
+      },
+      "causes": {
+        "flake": 3842,
+        "infra": 211,
+        "regression": 1079
+      },
+      "test_regression_share": 0.2197,
+      "proxy_label_error_rate_train": 0.1207,
+      "data_seconds": 10.59,
+      "methods": {
+        "rerun_once": {
+          "average_precision": 0.6286,
+          "roc_auc": 0.8978,
+          "threshold": 0.5,
+          "regression_recall": 0.9316,
+          "investigate_precision": 0.6586,
+          "missed_regressions": 16,
+          "flakes_sent_to_rerun": 0.864,
+          "flakes_escalated": 113,
+          "investigations": 331,
+          "new_failures": {
+            "average_precision": 0.4274,
+            "roc_auc": 0.8859,
+            "threshold": 0.5,
+            "regression_recall": 0.8966,
+            "investigate_precision": 0.4643,
+            "missed_regressions": 9,
+            "flakes_sent_to_rerun": 0.8752,
+            "flakes_escalated": 90,
+            "investigations": 168
+          }
+        },
+        "known_flaky_list": {
+          "average_precision": 0.6453,
+          "roc_auc": 0.8773,
+          "threshold": 0.5,
+          "regression_recall": 0.8462,
+          "investigate_precision": 0.7226,
+          "missed_regressions": 36,
+          "flakes_sent_to_rerun": 0.9085,
+          "flakes_escalated": 76,
+          "investigations": 274,
+          "new_failures": {
+            "average_precision": 0.4095,
+            "roc_auc": 0.8503,
+            "threshold": 0.5,
+            "regression_recall": 0.8046,
+            "investigate_precision": 0.4828,
+            "missed_regressions": 17,
+            "flakes_sent_to_rerun": 0.896,
+            "flakes_escalated": 75,
+            "investigations": 145
+          }
+        },
+        "fail_rate": {
+          "average_precision": 0.5096,
+          "roc_auc": 0.8061,
+          "threshold": 0.8,
+          "regression_recall": 0.9145,
+          "investigate_precision": 0.2407,
+          "missed_regressions": 20,
+          "flakes_sent_to_rerun": 0.1877,
+          "flakes_escalated": 675,
+          "investigations": 889,
+          "new_failures": {
+            "average_precision": 0.4734,
+            "roc_auc": 0.9176,
+            "threshold": 0.8,
+            "regression_recall": 0.9885,
+            "investigate_precision": 0.1268,
+            "missed_regressions": 1,
+            "flakes_sent_to_rerun": 0.1789,
+            "flakes_escalated": 592,
+            "investigations": 678
+          }
+        },
+        "touches_module": {
+          "average_precision": 0.2978,
+          "roc_auc": 0.6266,
+          "threshold": 0.5,
+          "regression_recall": 0.4444,
+          "investigate_precision": 0.3954,
+          "missed_regressions": 130,
+          "flakes_sent_to_rerun": 0.8087,
+          "flakes_escalated": 159,
+          "investigations": 263,
+          "new_failures": {
+            "average_precision": 0.2841,
+            "roc_auc": 0.7965,
+            "threshold": 0.5,
+            "regression_recall": 0.7816,
+            "investigate_precision": 0.3333,
+            "missed_regressions": 19,
+            "flakes_sent_to_rerun": 0.8114,
+            "flakes_escalated": 136,
+            "investigations": 204
+          }
+        },
+        "logreg_truth_labels": {
+          "average_precision": 0.9918,
+          "roc_auc": 0.9968,
+          "threshold": 0.72097,
+          "regression_recall": 0.9274,
+          "investigate_precision": 0.9909,
+          "missed_regressions": 17,
+          "flakes_sent_to_rerun": 0.9976,
+          "flakes_escalated": 2,
+          "investigations": 219,
+          "new_failures": {
+            "average_precision": 0.9749,
+            "roc_auc": 0.9947,
+            "threshold": 0.72097,
+            "regression_recall": 0.8851,
+            "investigate_precision": 0.9747,
+            "missed_regressions": 10,
+            "flakes_sent_to_rerun": 0.9972,
+            "flakes_escalated": 2,
+            "investigations": 79
+          }
+        },
+        "hgb_truth_labels": {
+          "average_precision": 0.9928,
+          "roc_auc": 0.9974,
+          "threshold": 0.677623,
+          "regression_recall": 0.9274,
+          "investigate_precision": 0.9864,
+          "missed_regressions": 17,
+          "flakes_sent_to_rerun": 0.9964,
+          "flakes_escalated": 3,
+          "investigations": 220,
+          "new_failures": {
+            "average_precision": 0.9711,
+            "roc_auc": 0.9945,
+            "threshold": 0.677623,
+            "regression_recall": 0.8736,
+            "investigate_precision": 0.9744,
+            "missed_regressions": 11,
+            "flakes_sent_to_rerun": 0.9972,
+            "flakes_escalated": 2,
+            "investigations": 78
+          }
+        },
+        "hgb_retry_labels": {
+          "average_precision": 0.9649,
+          "roc_auc": 0.9685,
+          "threshold": 0.392348,
+          "regression_recall": 0.9359,
+          "investigate_precision": 0.9163,
+          "missed_regressions": 15,
+          "flakes_sent_to_rerun": 0.9759,
+          "flakes_escalated": 20,
+          "investigations": 239,
+          "new_failures": {
+            "average_precision": 0.9237,
+            "roc_auc": 0.9538,
+            "threshold": 0.392348,
+            "regression_recall": 0.8966,
+            "investigate_precision": 0.8387,
+            "missed_regressions": 9,
+            "flakes_sent_to_rerun": 0.9792,
+            "flakes_escalated": 15,
+            "investigations": 93
+          }
+        },
+        "hgb_retry_labels_retry_threshold": {
+          "average_precision": 0.9649,
+          "roc_auc": 0.9685,
+          "threshold": 0.086835,
+          "regression_recall": 0.9744,
+          "investigate_precision": 0.3032,
+          "missed_regressions": 6,
+          "flakes_sent_to_rerun": 0.3694,
+          "flakes_escalated": 524,
+          "investigations": 752,
+          "new_failures": {
+            "average_precision": 0.9237,
+            "roc_auc": 0.9538,
+            "threshold": 0.086835,
+            "regression_recall": 0.9655,
+            "investigate_precision": 0.16,
+            "missed_regressions": 3,
+            "flakes_sent_to_rerun": 0.3883,
+            "flakes_escalated": 441,
+            "investigations": 525
+          }
+        },
+        "hgb_then_rerun": {
+          "average_precision": 0.6457,
+          "roc_auc": 0.9131,
+          "threshold": 0.5,
+          "regression_recall": 0.9658,
+          "investigate_precision": 0.6608,
+          "missed_regressions": 8,
+          "flakes_sent_to_rerun": 0.8604,
+          "flakes_escalated": 116,
+          "investigations": 342,
+          "new_failures": {
+            "average_precision": 0.4717,
+            "roc_auc": 0.9247,
+            "threshold": 0.5,
+            "regression_recall": 0.977,
+            "investigate_precision": 0.4802,
+            "missed_regressions": 2,
+            "flakes_sent_to_rerun": 0.8724,
+            "flakes_escalated": 92,
+            "investigations": 177
+          }
+        }
+      },
+      "test_new_failures": 808,
+      "test_new_failure_regression_share": 0.1077,
+      "cold_start_logreg": {
+        "failures": 56,
+        "regressions": 21,
+        "threshold": 0.72097,
+        "regression_recall": 0.8095,
+        "investigate_precision": 1.0,
+        "missed_regressions": 4,
+        "flakes_sent_to_rerun": 1.0,
+        "flakes_escalated": 0,
+        "investigations": 17
+      },
+      "cold_start_hgb": {
+        "failures": 56,
+        "regressions": 21,
+        "threshold": 0.677623,
+        "regression_recall": 0.8095,
+        "investigate_precision": 0.9444,
+        "missed_regressions": 4,
+        "flakes_sent_to_rerun": 0.9714,
+        "flakes_escalated": 1,
+        "investigations": 18
+      },
+      "reruns_per_failure": {
+        "rerun_once": 1.0,
+        "hgb_then_rerun": 0.7934
+      },
+      "ablation_logreg": {
+        "without_none": {
+          "average_precision": 0.9918,
+          "new_failures_average_precision": 0.9749
+        },
+        "without_test_history": {
+          "average_precision": 0.9615,
+          "new_failures_average_precision": 0.9275
+        },
+        "without_retry_history": {
+          "average_precision": 0.9752,
+          "new_failures_average_precision": 0.938
+        },
+        "without_diff": {
+          "average_precision": 0.9944,
+          "new_failures_average_precision": 0.9822
+        },
+        "without_run_context": {
+          "average_precision": 0.9913,
+          "new_failures_average_precision": 0.9751
+        },
+        "without_failure_text": {
+          "average_precision": 0.9667,
+          "new_failures_average_precision": 0.8968
+        }
+      },
+      "seconds_total": 11.42
+    }
+  ]
+}

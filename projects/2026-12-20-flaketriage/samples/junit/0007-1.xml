@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<testsuites>
+  <properties>
+    <property name="repo" value="shop"/>
+    <property name="run_id" value="shop-run-0007"/>
+    <property name="commit" value="c0ffee0007"/>
+    <property name="seq" value="7"/>
+    <property name="attempt" value="1"/>
+    <property name="runner" value="runner-4"/>
+    <property name="changed_paths" value="src/cart/models.py"/>
+  </properties>
+  <testsuite name="tests/test_billing.py" tests="2">
+    <testcase name="test_refund" file="tests/test_billing.py" time="0.12"/>
+    <testcase name="test_invoice_total" file="tests/test_billing.py" time="0.08"/>
+  </testsuite>
+  <testsuite name="tests/test_search.py" tests="2">
+    <testcase name="test_query_live_index" file="tests/test_search.py" time="2.4"/>
+    <testcase name="test_rank_order" file="tests/test_search.py" time="0.05"/>
+  </testsuite>
+  <testsuite name="tests/test_cart.py" tests="1">
+    <testcase name="test_add_item" file="tests/test_cart.py" time="0.03"/>
+  </testsuite>
+</testsuites>

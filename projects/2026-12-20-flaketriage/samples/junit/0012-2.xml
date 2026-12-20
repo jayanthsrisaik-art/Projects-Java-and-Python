@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<testsuites>
+  <properties>
+    <property name="repo" value="shop"/>
+    <property name="run_id" value="shop-run-0012"/>
+    <property name="commit" value="c0ffee0012"/>
+    <property name="seq" value="12"/>
+    <property name="attempt" value="2"/>
+    <property name="runner" value="runner-4"/>
+    <property name="changed_paths" value="src/cart/api.py"/>
+  </properties>
+  <testsuite name="tests/test_search.py" tests="1">
+    <testcase name="test_query_live_index" file="tests/test_search.py" time="2.4"/>
+  </testsuite>
+</testsuites>
