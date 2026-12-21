@@ -1,0 +1,36 @@
+{
+  "columns": [
+    {
+      "name": "event_id",
+      "type": "int"
+    },
+    {
+      "name": "ts",
+      "type": "int"
+    },
+    {
+      "name": "event_date",
+      "type": "date"
+    },
+    {
+      "name": "user_id",
+      "type": "int"
+    },
+    {
+      "name": "country",
+      "type": "string"
+    },
+    {
+      "name": "event_type",
+      "type": "string"
+    },
+    {
+      "name": "sku",
+      "type": "string"
+    },
+    {
+      "name": "amount",
+      "type": "float"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+[
+  {"name": "one_day_purchases", "where": "event_date = '2026-11-10' AND event_type = 'purchase'", "select": "event_id,ts,user_id,sku,amount"},
+  {"name": "small_countries_non_views", "where": "country IN ('SE', 'PL') AND event_type != 'view'", "select": null},
+  {"name": "refunds_over_50", "where": "amount < -50", "select": "event_id,country,amount"},
+  {"name": "sku_lookup", "where": "sku IN ('SKU-00772', 'SKU-01972')", "select": "event_id,event_type,sku"},
+  {"name": "heavy_user_carts", "where": "user_id BETWEEN 1 AND 3 AND event_type = 'cart' AND sku IS NOT NULL", "select": "event_id,user_id,sku"}
+]
