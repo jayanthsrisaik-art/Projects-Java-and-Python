@@ -1,0 +1,20 @@
+traces: 40   skew correction: none
+latency ms: p50 39.93  p90 75.40  max 84.81
+slow traces (>= p90): 5   detached async spans: 105 (run 135.78 ms/trace past the response)
+
+operation                    spans crit ms/tr  crit % slow crit % incl ms/tr self ms/tr
+inventory:check                240      11.81   24.6%        0.0%      90.86      88.33
+gateway:call pricing            40      11.08   23.0%       22.6%      26.84      16.45
+tax:calc                        40      10.35   21.5%       56.3%      20.18      12.53
+auth:verify                     40       3.82    8.0%        5.3%       3.93       3.82
+recs:suggest                    40       3.79    7.9%        0.0%      19.26      19.20
+gateway:render                  40       2.68    5.6%        9.7%       7.08       7.08
+gateway:GET /checkout           40       2.43    5.0%        3.8%      48.07       2.43
+gateway:call auth               40       2.12    4.4%        2.2%       5.94       2.12
+cart:call cartdb                40       0.00    0.0%        0.0%       8.42       7.53
+cart:get                        40       0.00    0.0%        0.0%       9.91       1.45
+cartdb:query                    40       0.00    0.0%        0.0%       6.15       0.00
+email:send                      40       0.00    0.0%        0.0%     102.82     102.82
+gateway:call cart               40       0.00    0.0%        0.0%      11.59      11.48
+gateway:publish email           40       0.00    0.0%        0.0%       0.34       0.34
+pricing:quote                   40       0.00    0.0%        0.0%      24.93       7.51

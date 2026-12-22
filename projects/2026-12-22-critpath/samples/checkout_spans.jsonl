@@ -1,0 +1,800 @@
+{"trace_id":"t007-00000","span_id":"000001","parent_span_id":null,"service":"gateway","name":"GET /checkout","kind":"server","start_us":1766399999991682,"end_us":1766400000023551}
+{"trace_id":"t007-00000","span_id":"000002","parent_span_id":"000001","service":"gateway","name":"call auth","kind":"client","start_us":1766399999993330,"end_us":1766399999997226}
+{"trace_id":"t007-00000","span_id":"000003","parent_span_id":"000002","service":"auth","name":"verify","kind":"server","start_us":1766399999995069,"end_us":1766399999997359}
+{"trace_id":"t007-00000","span_id":"000004","parent_span_id":"000001","service":"gateway","name":"call cart","kind":"client","start_us":1766399999997226,"end_us":1766400000006049}
+{"trace_id":"t007-00000","span_id":"000008","parent_span_id":"000001","service":"gateway","name":"call pricing","kind":"client","start_us":1766399999997226,"end_us":1766400000012971}
+{"trace_id":"t007-00000","span_id":"000007","parent_span_id":"000006","service":"cartdb","name":"query","kind":"server","start_us":1766399999999042,"end_us":1766400000003391}
+{"trace_id":"t007-00000","span_id":"000011","parent_span_id":"000001","service":"recs","name":"suggest","kind":"server","start_us":1766400000005841,"end_us":1766400000023296}
+{"trace_id":"t007-00000","span_id":"00000a","parent_span_id":"000009","service":"tax","name":"calc","kind":"server","start_us":1766400000009804,"end_us":1766400000018184}
+{"trace_id":"t007-00000","span_id":"00000b","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400000010047,"end_us":1766400000021225}
+{"trace_id":"t007-00000","span_id":"00000c","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400000010081,"end_us":1766400000025897}
+{"trace_id":"t007-00000","span_id":"000010","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400000010146,"end_us":1766400000025890}
+{"trace_id":"t007-00000","span_id":"00000f","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400000010405,"end_us":1766400000023403}
+{"trace_id":"t007-00000","span_id":"00000d","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400000010557,"end_us":1766400000021185}
+{"trace_id":"t007-00000","span_id":"00000e","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400000010835,"end_us":1766400000025111}
+{"trace_id":"t007-00000","span_id":"000005","parent_span_id":"000004","service":"cart","name":"get","kind":"server","start_us":1766400000012184,"end_us":1766400000019156}
+{"trace_id":"t007-00000","span_id":"000006","parent_span_id":"000005","service":"cart","name":"call cartdb","kind":"client","start_us":1766400000013191,"end_us":1766400000018837}
+{"trace_id":"t007-00000","span_id":"000009","parent_span_id":"000008","service":"pricing","name":"quote","kind":"server","start_us":1766400000015055,"end_us":1766400000030020}
+{"trace_id":"t007-00000","span_id":"000012","parent_span_id":"000001","service":"gateway","name":"render","kind":"internal","start_us":1766400000016228,"end_us":1766400000022900}
+{"trace_id":"t007-00000","span_id":"000013","parent_span_id":"000001","service":"gateway","name":"publish email","kind":"producer","start_us":1766400000016228,"end_us":1766400000016474}
+{"trace_id":"t007-00000","span_id":"000014","parent_span_id":"000013","service":"email","name":"send","kind":"consumer","start_us":1766400000055828,"end_us":1766400000118965}
+{"trace_id":"t007-00001","span_id":"000001","parent_span_id":null,"service":"gateway","name":"GET /checkout","kind":"server","start_us":1766400000991682,"end_us":1766400001031608}
+{"trace_id":"t007-00001","span_id":"000002","parent_span_id":"000001","service":"gateway","name":"call auth","kind":"client","start_us":1766400000994211,"end_us":1766400001000255}
+{"trace_id":"t007-00001","span_id":"000003","parent_span_id":"000002","service":"auth","name":"verify","kind":"server","start_us":1766400000996775,"end_us":1766400001000030}
+{"trace_id":"t007-00001","span_id":"000004","parent_span_id":"000001","service":"gateway","name":"call cart","kind":"client","start_us":1766400001000255,"end_us":1766400001013128}
+{"trace_id":"t007-00001","span_id":"000008","parent_span_id":"000001","service":"gateway","name":"call pricing","kind":"client","start_us":1766400001000255,"end_us":1766400001016312}
+{"trace_id":"t007-00001","span_id":"000007","parent_span_id":"000006","service":"cartdb","name":"query","kind":"server","start_us":1766400001004527,"end_us":1766400001010897}
+{"trace_id":"t007-00001","span_id":"000011","parent_span_id":"000001","service":"recs","name":"suggest","kind":"server","start_us":1766400001007827,"end_us":1766400001026854}
+{"trace_id":"t007-00001","span_id":"00000b","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400001013000,"end_us":1766400001030682}
+{"trace_id":"t007-00001","span_id":"00000a","parent_span_id":"000009","service":"tax","name":"calc","kind":"server","start_us":1766400001013007,"end_us":1766400001023019}
+{"trace_id":"t007-00001","span_id":"000010","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400001013164,"end_us":1766400001028014}
+{"trace_id":"t007-00001","span_id":"00000e","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400001013212,"end_us":1766400001027365}
+{"trace_id":"t007-00001","span_id":"00000c","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400001013348,"end_us":1766400001032062}
+{"trace_id":"t007-00001","span_id":"00000d","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400001013589,"end_us":1766400001032423}
+{"trace_id":"t007-00001","span_id":"00000f","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400001015482,"end_us":1766400001026991}
+{"trace_id":"t007-00001","span_id":"000005","parent_span_id":"000004","service":"cart","name":"get","kind":"server","start_us":1766400001015859,"end_us":1766400001026671}
+{"trace_id":"t007-00001","span_id":"000006","parent_span_id":"000005","service":"cart","name":"call cartdb","kind":"client","start_us":1766400001016815,"end_us":1766400001025951}
+{"trace_id":"t007-00001","span_id":"000009","parent_span_id":"000008","service":"pricing","name":"quote","kind":"server","start_us":1766400001018811,"end_us":1766400001033535}
+{"trace_id":"t007-00001","span_id":"000012","parent_span_id":"000001","service":"gateway","name":"render","kind":"internal","start_us":1766400001021723,"end_us":1766400001030535}
+{"trace_id":"t007-00001","span_id":"000013","parent_span_id":"000001","service":"gateway","name":"publish email","kind":"producer","start_us":1766400001021723,"end_us":1766400001022078}
+{"trace_id":"t007-00001","span_id":"000014","parent_span_id":"000013","service":"email","name":"send","kind":"consumer","start_us":1766400001067497,"end_us":1766400001181593}
+{"trace_id":"t007-00002","span_id":"000001","parent_span_id":null,"service":"gateway","name":"GET /checkout","kind":"server","start_us":1766400001991682,"end_us":1766400002034755}
+{"trace_id":"t007-00002","span_id":"000002","parent_span_id":"000001","service":"gateway","name":"call auth","kind":"client","start_us":1766400001994481,"end_us":1766400002002139}
+{"trace_id":"t007-00002","span_id":"000003","parent_span_id":"000002","service":"auth","name":"verify","kind":"server","start_us":1766400001997038,"end_us":1766400002002229}
+{"trace_id":"t007-00002","span_id":"000004","parent_span_id":"000001","service":"gateway","name":"call cart","kind":"client","start_us":1766400002002139,"end_us":1766400002009966}
+{"trace_id":"t007-00002","span_id":"000008","parent_span_id":"000001","service":"gateway","name":"call pricing","kind":"client","start_us":1766400002002139,"end_us":1766400002016975}
+{"trace_id":"t007-00002","span_id":"000007","parent_span_id":"000006","service":"cartdb","name":"query","kind":"server","start_us":1766400002003722,"end_us":1766400002008766}
+{"trace_id":"t007-00002","span_id":"000011","parent_span_id":"000001","service":"recs","name":"suggest","kind":"server","start_us":1766400002009854,"end_us":1766400002033117}
+{"trace_id":"t007-00002","span_id":"00000a","parent_span_id":"000009","service":"tax","name":"calc","kind":"server","start_us":1766400002012469,"end_us":1766400002023715}
+{"trace_id":"t007-00002","span_id":"00000e","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400002014854,"end_us":1766400002034364}
+{"trace_id":"t007-00002","span_id":"00000d","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400002015171,"end_us":1766400002027819}
+{"trace_id":"t007-00002","span_id":"00000b","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400002015197,"end_us":1766400002026425}
+{"trace_id":"t007-00002","span_id":"00000c","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400002015337,"end_us":1766400002030175}
+{"trace_id":"t007-00002","span_id":"00000f","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400002015462,"end_us":1766400002025732}
+{"trace_id":"t007-00002","span_id":"000010","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400002016427,"end_us":1766400002033389}
+{"trace_id":"t007-00002","span_id":"000005","parent_span_id":"000004","service":"cart","name":"get","kind":"server","start_us":1766400002017136,"end_us":1766400002024433}
+{"trace_id":"t007-00002","span_id":"000006","parent_span_id":"000005","service":"cart","name":"call cartdb","kind":"client","start_us":1766400002018270,"end_us":1766400002024102}
+{"trace_id":"t007-00002","span_id":"000009","parent_span_id":"000008","service":"pricing","name":"quote","kind":"server","start_us":1766400002019862,"end_us":1766400002033957}
+{"trace_id":"t007-00002","span_id":"000012","parent_span_id":"000001","service":"gateway","name":"render","kind":"internal","start_us":1766400002027156,"end_us":1766400002033475}
+{"trace_id":"t007-00002","span_id":"000013","parent_span_id":"000001","service":"gateway","name":"publish email","kind":"producer","start_us":1766400002027156,"end_us":1766400002027599}
+{"trace_id":"t007-00002","span_id":"000014","parent_span_id":"000013","service":"email","name":"send","kind":"consumer","start_us":1766400002090562,"end_us":1766400002218772}
+{"trace_id":"t007-00003","span_id":"000001","parent_span_id":null,"service":"gateway","name":"GET /checkout","kind":"server","start_us":1766400002991682,"end_us":1766400003031849}
+{"trace_id":"t007-00003","span_id":"000002","parent_span_id":"000001","service":"gateway","name":"call auth","kind":"client","start_us":1766400002994319,"end_us":1766400002999020}
+{"trace_id":"t007-00003","span_id":"000003","parent_span_id":"000002","service":"auth","name":"verify","kind":"server","start_us":1766400002995422,"end_us":1766400002999493}
+{"trace_id":"t007-00003","span_id":"000004","parent_span_id":"000001","service":"gateway","name":"call cart","kind":"client","start_us":1766400002999020,"end_us":1766400003016531}
+{"trace_id":"t007-00003","span_id":"000008","parent_span_id":"000001","service":"gateway","name":"call pricing","kind":"client","start_us":1766400002999020,"end_us":1766400003014062}
+{"trace_id":"t007-00003","span_id":"000007","parent_span_id":"000006","service":"cartdb","name":"query","kind":"server","start_us":1766400003001071,"end_us":1766400003009854}
+{"trace_id":"t007-00003","span_id":"000011","parent_span_id":"000001","service":"recs","name":"suggest","kind":"server","start_us":1766400003009731,"end_us":1766400003031618}
+{"trace_id":"t007-00003","span_id":"00000d","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400003011873,"end_us":1766400003029764}
+{"trace_id":"t007-00003","span_id":"00000a","parent_span_id":"000009","service":"tax","name":"calc","kind":"server","start_us":1766400003012101,"end_us":1766400003019327}
+{"trace_id":"t007-00003","span_id":"00000b","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400003012563,"end_us":1766400003030559}
+{"trace_id":"t007-00003","span_id":"00000f","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400003012748,"end_us":1766400003024448}
+{"trace_id":"t007-00003","span_id":"000010","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400003013598,"end_us":1766400003031663}
+{"trace_id":"t007-00003","span_id":"00000c","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400003013640,"end_us":1766400003031463}
+{"trace_id":"t007-00003","span_id":"000005","parent_span_id":"000004","service":"cart","name":"get","kind":"server","start_us":1766400003013953,"end_us":1766400003027500}
+{"trace_id":"t007-00003","span_id":"00000e","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400003014567,"end_us":1766400003028525}
+{"trace_id":"t007-00003","span_id":"000006","parent_span_id":"000005","service":"cart","name":"call cartdb","kind":"client","start_us":1766400003014732,"end_us":1766400003027070}
+{"trace_id":"t007-00003","span_id":"000009","parent_span_id":"000008","service":"pricing","name":"quote","kind":"server","start_us":1766400003019224,"end_us":1766400003030863}
+{"trace_id":"t007-00003","span_id":"000012","parent_span_id":"000001","service":"gateway","name":"render","kind":"internal","start_us":1766400003025085,"end_us":1766400003030609}
+{"trace_id":"t007-00003","span_id":"000013","parent_span_id":"000001","service":"gateway","name":"publish email","kind":"producer","start_us":1766400003025085,"end_us":1766400003025576}
+{"trace_id":"t007-00003","span_id":"000014","parent_span_id":"000013","service":"email","name":"send","kind":"consumer","start_us":1766400003072399,"end_us":1766400003174525}
+{"trace_id":"t007-00004","span_id":"000001","parent_span_id":null,"service":"gateway","name":"GET /checkout","kind":"server","start_us":1766400003991682,"end_us":1766400004031192}
+{"trace_id":"t007-00004","span_id":"000002","parent_span_id":"000001","service":"gateway","name":"call auth","kind":"client","start_us":1766400003993550,"end_us":1766400003998471}
+{"trace_id":"t007-00004","span_id":"000003","parent_span_id":"000002","service":"auth","name":"verify","kind":"server","start_us":1766400003995847,"end_us":1766400003998691}
+{"trace_id":"t007-00004","span_id":"000004","parent_span_id":"000001","service":"gateway","name":"call cart","kind":"client","start_us":1766400003998471,"end_us":1766400004006935}
+{"trace_id":"t007-00004","span_id":"000008","parent_span_id":"000001","service":"gateway","name":"call pricing","kind":"client","start_us":1766400003998471,"end_us":1766400004015305}
+{"trace_id":"t007-00004","span_id":"000007","parent_span_id":"000006","service":"cartdb","name":"query","kind":"server","start_us":1766400004000517,"end_us":1766400004005172}
+{"trace_id":"t007-00004","span_id":"000011","parent_span_id":"000001","service":"recs","name":"suggest","kind":"server","start_us":1766400004006522,"end_us":1766400004026921}
+{"trace_id":"t007-00004","span_id":"00000b","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400004011170,"end_us":1766400004029162}
+{"trace_id":"t007-00004","span_id":"00000e","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400004011396,"end_us":1766400004024165}
+{"trace_id":"t007-00004","span_id":"00000d","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400004011816,"end_us":1766400004029659}
+{"trace_id":"t007-00004","span_id":"00000f","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400004011827,"end_us":1766400004029427}
+{"trace_id":"t007-00004","span_id":"000010","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400004011925,"end_us":1766400004026981}
+{"trace_id":"t007-00004","span_id":"00000c","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400004012200,"end_us":1766400004027765}
+{"trace_id":"t007-00004","span_id":"00000a","parent_span_id":"000009","service":"tax","name":"calc","kind":"server","start_us":1766400004012643,"end_us":1766400004021834}
+{"trace_id":"t007-00004","span_id":"000005","parent_span_id":"000004","service":"cart","name":"get","kind":"server","start_us":1766400004013601,"end_us":1766400004020955}
+{"trace_id":"t007-00004","span_id":"000006","parent_span_id":"000005","service":"cart","name":"call cartdb","kind":"client","start_us":1766400004014687,"end_us":1766400004020525}
+{"trace_id":"t007-00004","span_id":"000009","parent_span_id":"000008","service":"pricing","name":"quote","kind":"server","start_us":1766400004016894,"end_us":1766400004032466}
+{"trace_id":"t007-00004","span_id":"000012","parent_span_id":"000001","service":"gateway","name":"render","kind":"internal","start_us":1766400004022023,"end_us":1766400004029820}
+{"trace_id":"t007-00004","span_id":"000013","parent_span_id":"000001","service":"gateway","name":"publish email","kind":"producer","start_us":1766400004022023,"end_us":1766400004022506}
+{"trace_id":"t007-00004","span_id":"000014","parent_span_id":"000013","service":"email","name":"send","kind":"consumer","start_us":1766400004050613,"end_us":1766400004155374}
+{"trace_id":"t007-00005","span_id":"000001","parent_span_id":null,"service":"gateway","name":"GET /checkout","kind":"server","start_us":1766400004991682,"end_us":1766400005029929}
+{"trace_id":"t007-00005","span_id":"000002","parent_span_id":"000001","service":"gateway","name":"call auth","kind":"client","start_us":1766400004994362,"end_us":1766400004998854}
+{"trace_id":"t007-00005","span_id":"000003","parent_span_id":"000002","service":"auth","name":"verify","kind":"server","start_us":1766400004995363,"end_us":1766400004999131}
+{"trace_id":"t007-00005","span_id":"000004","parent_span_id":"000001","service":"gateway","name":"call cart","kind":"client","start_us":1766400004998854,"end_us":1766400005009154}
+{"trace_id":"t007-00005","span_id":"000008","parent_span_id":"000001","service":"gateway","name":"call pricing","kind":"client","start_us":1766400004998854,"end_us":1766400005016869}
+{"trace_id":"t007-00005","span_id":"000007","parent_span_id":"000006","service":"cartdb","name":"query","kind":"server","start_us":1766400005002209,"end_us":1766400005006981}
+{"trace_id":"t007-00005","span_id":"000011","parent_span_id":"000001","service":"recs","name":"suggest","kind":"server","start_us":1766400005007790,"end_us":1766400005024893}
+{"trace_id":"t007-00005","span_id":"00000d","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400005011565,"end_us":1766400005024880}
+{"trace_id":"t007-00005","span_id":"00000e","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400005011603,"end_us":1766400005031454}
+{"trace_id":"t007-00005","span_id":"00000f","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400005011639,"end_us":1766400005024295}
+{"trace_id":"t007-00005","span_id":"000010","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400005011802,"end_us":1766400005023098}
+{"trace_id":"t007-00005","span_id":"00000b","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400005012130,"end_us":1766400005025521}
+{"trace_id":"t007-00005","span_id":"00000c","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400005012575,"end_us":1766400005022770}
+{"trace_id":"t007-00005","span_id":"000005","parent_span_id":"000004","service":"cart","name":"get","kind":"server","start_us":1766400005013825,"end_us":1766400005023541}
+{"trace_id":"t007-00005","span_id":"00000a","parent_span_id":"000009","service":"tax","name":"calc","kind":"server","start_us":1766400005014607,"end_us":1766400005023531}
+{"trace_id":"t007-00005","span_id":"000006","parent_span_id":"000005","service":"cart","name":"call cartdb","kind":"client","start_us":1766400005014994,"end_us":1766400005022849}
+{"trace_id":"t007-00005","span_id":"000009","parent_span_id":"000008","service":"pricing","name":"quote","kind":"server","start_us":1766400005018292,"end_us":1766400005033740}
+{"trace_id":"t007-00005","span_id":"000012","parent_span_id":"000001","service":"gateway","name":"render","kind":"internal","start_us":1766400005022010,"end_us":1766400005029292}
+{"trace_id":"t007-00005","span_id":"000013","parent_span_id":"000001","service":"gateway","name":"publish email","kind":"producer","start_us":1766400005022010,"end_us":1766400005022237}
+{"trace_id":"t007-00005","span_id":"000014","parent_span_id":"000013","service":"email","name":"send","kind":"consumer","start_us":1766400005040901,"end_us":1766400005155957}
+{"trace_id":"t007-00006","span_id":"000001","parent_span_id":null,"service":"gateway","name":"GET /checkout","kind":"server","start_us":1766400005991682,"end_us":1766400006027379}
+{"trace_id":"t007-00006","span_id":"000002","parent_span_id":"000001","service":"gateway","name":"call auth","kind":"client","start_us":1766400005992827,"end_us":1766400006000791}
+{"trace_id":"t007-00006","span_id":"000003","parent_span_id":"000002","service":"auth","name":"verify","kind":"server","start_us":1766400005994529,"end_us":1766400005999736}
+{"trace_id":"t007-00006","span_id":"000004","parent_span_id":"000001","service":"gateway","name":"call cart","kind":"client","start_us":1766400006000791,"end_us":1766400006010992}
+{"trace_id":"t007-00006","span_id":"000008","parent_span_id":"000001","service":"gateway","name":"call pricing","kind":"client","start_us":1766400006000791,"end_us":1766400006012988}
+{"trace_id":"t007-00006","span_id":"000007","parent_span_id":"000006","service":"cartdb","name":"query","kind":"server","start_us":1766400006002846,"end_us":1766400006009611}
+{"trace_id":"t007-00006","span_id":"000011","parent_span_id":"000001","service":"recs","name":"suggest","kind":"server","start_us":1766400006008775,"end_us":1766400006026946}
+{"trace_id":"t007-00006","span_id":"00000a","parent_span_id":"000009","service":"tax","name":"calc","kind":"server","start_us":1766400006011673,"end_us":1766400006018884}
+{"trace_id":"t007-00006","span_id":"00000d","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400006013655,"end_us":1766400006028403}
+{"trace_id":"t007-00006","span_id":"00000c","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400006013718,"end_us":1766400006023871}
+{"trace_id":"t007-00006","span_id":"000010","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400006013823,"end_us":1766400006032146}
+{"trace_id":"t007-00006","span_id":"00000f","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400006013886,"end_us":1766400006028953}
+{"trace_id":"t007-00006","span_id":"00000b","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400006014042,"end_us":1766400006025821}
+{"trace_id":"t007-00006","span_id":"00000e","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400006014854,"end_us":1766400006029176}
+{"trace_id":"t007-00006","span_id":"000005","parent_span_id":"000004","service":"cart","name":"get","kind":"server","start_us":1766400006015756,"end_us":1766400006025391}
+{"trace_id":"t007-00006","span_id":"000006","parent_span_id":"000005","service":"cart","name":"call cartdb","kind":"client","start_us":1766400006017119,"end_us":1766400006024864}
+{"trace_id":"t007-00006","span_id":"000009","parent_span_id":"000008","service":"pricing","name":"quote","kind":"server","start_us":1766400006019113,"end_us":1766400006030037}
+{"trace_id":"t007-00006","span_id":"000012","parent_span_id":"000001","service":"gateway","name":"render","kind":"internal","start_us":1766400006020658,"end_us":1766400006025941}
+{"trace_id":"t007-00006","span_id":"000013","parent_span_id":"000001","service":"gateway","name":"publish email","kind":"producer","start_us":1766400006020658,"end_us":1766400006020935}
+{"trace_id":"t007-00006","span_id":"000014","parent_span_id":"000013","service":"email","name":"send","kind":"consumer","start_us":1766400006044624,"end_us":1766400006111383}
+{"trace_id":"t007-00007","span_id":"000001","parent_span_id":null,"service":"gateway","name":"GET /checkout","kind":"server","start_us":1766400006991682,"end_us":1766400007030185}
+{"trace_id":"t007-00007","span_id":"000002","parent_span_id":"000001","service":"gateway","name":"call auth","kind":"client","start_us":1766400006994423,"end_us":1766400006998549}
+{"trace_id":"t007-00007","span_id":"000003","parent_span_id":"000002","service":"auth","name":"verify","kind":"server","start_us":1766400006995585,"end_us":1766400006998554}
+{"trace_id":"t007-00007","span_id":"000004","parent_span_id":"000001","service":"gateway","name":"call cart","kind":"client","start_us":1766400006998549,"end_us":1766400007015260}
+{"trace_id":"t007-00007","span_id":"000008","parent_span_id":"000001","service":"gateway","name":"call pricing","kind":"client","start_us":1766400006998549,"end_us":1766400007011510}
+{"trace_id":"t007-00007","span_id":"000007","parent_span_id":"000006","service":"cartdb","name":"query","kind":"server","start_us":1766400007002550,"end_us":1766400007011413}
+{"trace_id":"t007-00007","span_id":"000011","parent_span_id":"000001","service":"recs","name":"suggest","kind":"server","start_us":1766400007006238,"end_us":1766400007026523}
+{"trace_id":"t007-00007","span_id":"00000a","parent_span_id":"000009","service":"tax","name":"calc","kind":"server","start_us":1766400007009608,"end_us":1766400007018625}
+{"trace_id":"t007-00007","span_id":"00000b","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400007011320,"end_us":1766400007025315}
+{"trace_id":"t007-00007","span_id":"00000c","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400007011535,"end_us":1766400007023863}
+{"trace_id":"t007-00007","span_id":"00000e","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400007011640,"end_us":1766400007024901}
+{"trace_id":"t007-00007","span_id":"00000f","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400007012275,"end_us":1766400007028707}
+{"trace_id":"t007-00007","span_id":"00000d","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400007012356,"end_us":1766400007028931}
+{"trace_id":"t007-00007","span_id":"000010","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400007013025,"end_us":1766400007029298}
+{"trace_id":"t007-00007","span_id":"000005","parent_span_id":"000004","service":"cart","name":"get","kind":"server","start_us":1766400007013596,"end_us":1766400007027073}
+{"trace_id":"t007-00007","span_id":"000006","parent_span_id":"000005","service":"cart","name":"call cartdb","kind":"client","start_us":1766400007014542,"end_us":1766400007026641}
+{"trace_id":"t007-00007","span_id":"000009","parent_span_id":"000008","service":"pricing","name":"quote","kind":"server","start_us":1766400007016568,"end_us":1766400007028588}
+{"trace_id":"t007-00007","span_id":"000012","parent_span_id":"000001","service":"gateway","name":"render","kind":"internal","start_us":1766400007020795,"end_us":1766400007029014}
+{"trace_id":"t007-00007","span_id":"000013","parent_span_id":"000001","service":"gateway","name":"publish email","kind":"producer","start_us":1766400007020795,"end_us":1766400007021170}
+{"trace_id":"t007-00007","span_id":"000014","parent_span_id":"000013","service":"email","name":"send","kind":"consumer","start_us":1766400007079781,"end_us":1766400007194413}
+{"trace_id":"t007-00008","span_id":"000001","parent_span_id":null,"service":"gateway","name":"GET /checkout","kind":"server","start_us":1766400007991682,"end_us":1766400008051137}
+{"trace_id":"t007-00008","span_id":"000002","parent_span_id":"000001","service":"gateway","name":"call auth","kind":"client","start_us":1766400007993142,"end_us":1766400007998544}
+{"trace_id":"t007-00008","span_id":"000003","parent_span_id":"000002","service":"auth","name":"verify","kind":"server","start_us":1766400007994153,"end_us":1766400007997596}
+{"trace_id":"t007-00008","span_id":"000004","parent_span_id":"000001","service":"gateway","name":"call cart","kind":"client","start_us":1766400007998544,"end_us":1766400008011480}
+{"trace_id":"t007-00008","span_id":"000008","parent_span_id":"000001","service":"gateway","name":"call pricing","kind":"client","start_us":1766400007998544,"end_us":1766400008041693}
+{"trace_id":"t007-00008","span_id":"000007","parent_span_id":"000006","service":"cartdb","name":"query","kind":"server","start_us":1766400008001545,"end_us":1766400008007991}
+{"trace_id":"t007-00008","span_id":"000011","parent_span_id":"000001","service":"recs","name":"suggest","kind":"server","start_us":1766400008006615,"end_us":1766400008022037}
+{"trace_id":"t007-00008","span_id":"00000a","parent_span_id":"000009","service":"tax","name":"calc","kind":"server","start_us":1766400008009893,"end_us":1766400008047499}
+{"trace_id":"t007-00008","span_id":"00000f","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400008011290,"end_us":1766400008023978}
+{"trace_id":"t007-00008","span_id":"00000c","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400008011762,"end_us":1766400008028599}
+{"trace_id":"t007-00008","span_id":"00000d","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400008012063,"end_us":1766400008022838}
+{"trace_id":"t007-00008","span_id":"000010","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400008012141,"end_us":1766400008025050}
+{"trace_id":"t007-00008","span_id":"00000b","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400008012317,"end_us":1766400008032074}
+{"trace_id":"t007-00008","span_id":"00000e","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400008012328,"end_us":1766400008025372}
+{"trace_id":"t007-00008","span_id":"000005","parent_span_id":"000004","service":"cart","name":"get","kind":"server","start_us":1766400008014108,"end_us":1766400008024886}
+{"trace_id":"t007-00008","span_id":"000006","parent_span_id":"000005","service":"cart","name":"call cartdb","kind":"client","start_us":1766400008015236,"end_us":1766400008024273}
+{"trace_id":"t007-00008","span_id":"000009","parent_span_id":"000008","service":"pricing","name":"quote","kind":"server","start_us":1766400008016826,"end_us":1766400008058832}
+{"trace_id":"t007-00008","span_id":"000012","parent_span_id":"000001","service":"gateway","name":"render","kind":"internal","start_us":1766400008041693,"end_us":1766400008050606}
+{"trace_id":"t007-00008","span_id":"000013","parent_span_id":"000001","service":"gateway","name":"publish email","kind":"producer","start_us":1766400008041693,"end_us":1766400008041898}
+{"trace_id":"t007-00008","span_id":"000014","parent_span_id":"000013","service":"email","name":"send","kind":"consumer","start_us":1766400008079854,"end_us":1766400008205446}
+{"trace_id":"t007-00009","span_id":"000001","parent_span_id":null,"service":"gateway","name":"GET /checkout","kind":"server","start_us":1766400008991682,"end_us":1766400009032068}
+{"trace_id":"t007-00009","span_id":"000002","parent_span_id":"000001","service":"gateway","name":"call auth","kind":"client","start_us":1766400008993581,"end_us":1766400009000648}
+{"trace_id":"t007-00009","span_id":"000003","parent_span_id":"000002","service":"auth","name":"verify","kind":"server","start_us":1766400008994666,"end_us":1766400009000448}
+{"trace_id":"t007-00009","span_id":"000004","parent_span_id":"000001","service":"gateway","name":"call cart","kind":"client","start_us":1766400009000648,"end_us":1766400009014300}
+{"trace_id":"t007-00009","span_id":"000008","parent_span_id":"000001","service":"gateway","name":"call pricing","kind":"client","start_us":1766400009000648,"end_us":1766400009014625}
+{"trace_id":"t007-00009","span_id":"000007","parent_span_id":"000006","service":"cartdb","name":"query","kind":"server","start_us":1766400009002214,"end_us":1766400009010315}
+{"trace_id":"t007-00009","span_id":"000011","parent_span_id":"000001","service":"recs","name":"suggest","kind":"server","start_us":1766400009008789,"end_us":1766400009025067}
+{"trace_id":"t007-00009","span_id":"00000a","parent_span_id":"000009","service":"tax","name":"calc","kind":"server","start_us":1766400009012339,"end_us":1766400009021289}
+{"trace_id":"t007-00009","span_id":"00000f","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400009013601,"end_us":1766400009024084}
+{"trace_id":"t007-00009","span_id":"000010","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400009013613,"end_us":1766400009032969}
+{"trace_id":"t007-00009","span_id":"00000b","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400009013648,"end_us":1766400009032050}
+{"trace_id":"t007-00009","span_id":"00000c","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400009014806,"end_us":1766400009026006}
+{"trace_id":"t007-00009","span_id":"00000d","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400009015199,"end_us":1766400009028097}
+{"trace_id":"t007-00009","span_id":"000005","parent_span_id":"000004","service":"cart","name":"get","kind":"server","start_us":1766400009015680,"end_us":1766400009027838}
+{"trace_id":"t007-00009","span_id":"000006","parent_span_id":"000005","service":"cart","name":"call cartdb","kind":"client","start_us":1766400009016704,"end_us":1766400009027062}
+{"trace_id":"t007-00009","span_id":"000009","parent_span_id":"000008","service":"pricing","name":"quote","kind":"server","start_us":1766400009018582,"end_us":1766400009031611}
+{"trace_id":"t007-00009","span_id":"00000e","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400009018719,"end_us":1766400009034611}
+{"trace_id":"t007-00009","span_id":"000012","parent_span_id":"000001","service":"gateway","name":"render","kind":"internal","start_us":1766400009022762,"end_us":1766400009031299}
+{"trace_id":"t007-00009","span_id":"000013","parent_span_id":"000001","service":"gateway","name":"publish email","kind":"producer","start_us":1766400009022762,"end_us":1766400009023151}
+{"trace_id":"t007-00009","span_id":"000014","parent_span_id":"000013","service":"email","name":"send","kind":"consumer","start_us":1766400009082736,"end_us":1766400009217992}
+{"trace_id":"t007-00010","span_id":"000001","parent_span_id":null,"service":"gateway","name":"GET /checkout","kind":"server","start_us":1766400009991682,"end_us":1766400010029549}
+{"trace_id":"t007-00010","span_id":"000002","parent_span_id":"000001","service":"gateway","name":"call auth","kind":"client","start_us":1766400009994121,"end_us":1766400010000205}
+{"trace_id":"t007-00010","span_id":"000003","parent_span_id":"000002","service":"auth","name":"verify","kind":"server","start_us":1766400009996072,"end_us":1766400009999875}
+{"trace_id":"t007-00010","span_id":"000004","parent_span_id":"000001","service":"gateway","name":"call cart","kind":"client","start_us":1766400010000205,"end_us":1766400010010415}
+{"trace_id":"t007-00010","span_id":"000008","parent_span_id":"000001","service":"gateway","name":"call pricing","kind":"client","start_us":1766400010000205,"end_us":1766400010017076}
+{"trace_id":"t007-00010","span_id":"000007","parent_span_id":"000006","service":"cartdb","name":"query","kind":"server","start_us":1766400010001439,"end_us":1766400010007800}
+{"trace_id":"t007-00010","span_id":"000011","parent_span_id":"000001","service":"recs","name":"suggest","kind":"server","start_us":1766400010008334,"end_us":1766400010029890}
+{"trace_id":"t007-00010","span_id":"000010","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400010012952,"end_us":1766400010025727}
+{"trace_id":"t007-00010","span_id":"00000d","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400010013236,"end_us":1766400010024147}
+{"trace_id":"t007-00010","span_id":"00000f","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400010013328,"end_us":1766400010028570}
+{"trace_id":"t007-00010","span_id":"00000c","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400010013379,"end_us":1766400010024775}
+{"trace_id":"t007-00010","span_id":"00000b","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400010013451,"end_us":1766400010025651}
+{"trace_id":"t007-00010","span_id":"00000e","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400010013575,"end_us":1766400010032448}
+{"trace_id":"t007-00010","span_id":"00000a","parent_span_id":"000009","service":"tax","name":"calc","kind":"server","start_us":1766400010013670,"end_us":1766400010022036}
+{"trace_id":"t007-00010","span_id":"000005","parent_span_id":"000004","service":"cart","name":"get","kind":"server","start_us":1766400010015385,"end_us":1766400010023850}
+{"trace_id":"t007-00010","span_id":"000006","parent_span_id":"000005","service":"cart","name":"call cartdb","kind":"client","start_us":1766400010015934,"end_us":1766400010023087}
+{"trace_id":"t007-00010","span_id":"000009","parent_span_id":"000008","service":"pricing","name":"quote","kind":"server","start_us":1766400010020922,"end_us":1766400010032508}
+{"trace_id":"t007-00010","span_id":"000012","parent_span_id":"000001","service":"gateway","name":"render","kind":"internal","start_us":1766400010022916,"end_us":1766400010029000}
+{"trace_id":"t007-00010","span_id":"000013","parent_span_id":"000001","service":"gateway","name":"publish email","kind":"producer","start_us":1766400010022916,"end_us":1766400010023236}
+{"trace_id":"t007-00010","span_id":"000014","parent_span_id":"000013","service":"email","name":"send","kind":"consumer","start_us":1766400010060447,"end_us":1766400010196762}
+{"trace_id":"t007-00011","span_id":"000001","parent_span_id":null,"service":"gateway","name":"GET /checkout","kind":"server","start_us":1766400010991682,"end_us":1766400011069623}
+{"trace_id":"t007-00011","span_id":"000002","parent_span_id":"000001","service":"gateway","name":"call auth","kind":"client","start_us":1766400010994428,"end_us":1766400011000205}
+{"trace_id":"t007-00011","span_id":"000003","parent_span_id":"000002","service":"auth","name":"verify","kind":"server","start_us":1766400010995351,"end_us":1766400011000189}
+{"trace_id":"t007-00011","span_id":"000004","parent_span_id":"000001","service":"gateway","name":"call cart","kind":"client","start_us":1766400011000205,"end_us":1766400011016025}
+{"trace_id":"t007-00011","span_id":"000008","parent_span_id":"000001","service":"gateway","name":"call pricing","kind":"client","start_us":1766400011000205,"end_us":1766400011062871}
+{"trace_id":"t007-00011","span_id":"000007","parent_span_id":"000006","service":"cartdb","name":"query","kind":"server","start_us":1766400011003811,"end_us":1766400011011939}
+{"trace_id":"t007-00011","span_id":"000011","parent_span_id":"000001","service":"recs","name":"suggest","kind":"server","start_us":1766400011007988,"end_us":1766400011024953}
+{"trace_id":"t007-00011","span_id":"00000a","parent_span_id":"000009","service":"tax","name":"calc","kind":"server","start_us":1766400011011188,"end_us":1766400011068845}
+{"trace_id":"t007-00011","span_id":"00000b","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400011012933,"end_us":1766400011030756}
+{"trace_id":"t007-00011","span_id":"00000e","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400011013496,"end_us":1766400011029325}
+{"trace_id":"t007-00011","span_id":"00000f","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400011013636,"end_us":1766400011023741}
+{"trace_id":"t007-00011","span_id":"00000d","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400011013710,"end_us":1766400011030696}
+{"trace_id":"t007-00011","span_id":"00000c","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400011013731,"end_us":1766400011026769}
+{"trace_id":"t007-00011","span_id":"000010","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400011015455,"end_us":1766400011031901}
+{"trace_id":"t007-00011","span_id":"000005","parent_span_id":"000004","service":"cart","name":"get","kind":"server","start_us":1766400011015823,"end_us":1766400011030306}
+{"trace_id":"t007-00011","span_id":"000006","parent_span_id":"000005","service":"cart","name":"call cartdb","kind":"client","start_us":1766400011016323,"end_us":1766400011029810}
+{"trace_id":"t007-00011","span_id":"000009","parent_span_id":"000008","service":"pricing","name":"quote","kind":"server","start_us":1766400011018020,"end_us":1766400011079553}
+{"trace_id":"t007-00011","span_id":"000012","parent_span_id":"000001","service":"gateway","name":"render","kind":"internal","start_us":1766400011062871,"end_us":1766400011069101}
+{"trace_id":"t007-00011","span_id":"000013","parent_span_id":"000001","service":"gateway","name":"publish email","kind":"producer","start_us":1766400011062871,"end_us":1766400011063220}
+{"trace_id":"t007-00011","span_id":"000014","parent_span_id":"000013","service":"email","name":"send","kind":"consumer","start_us":1766400011111375,"end_us":1766400011204976}
+{"trace_id":"t007-00012","span_id":"000001","parent_span_id":null,"service":"gateway","name":"GET /checkout","kind":"server","start_us":1766400011991682,"end_us":1766400012029193}
+{"trace_id":"t007-00012","span_id":"000002","parent_span_id":"000001","service":"gateway","name":"call auth","kind":"client","start_us":1766400011994017,"end_us":1766400011997196}
+{"trace_id":"t007-00012","span_id":"000003","parent_span_id":"000002","service":"auth","name":"verify","kind":"server","start_us":1766400011995120,"end_us":1766400011997256}
+{"trace_id":"t007-00012","span_id":"000004","parent_span_id":"000001","service":"gateway","name":"call cart","kind":"client","start_us":1766400011997196,"end_us":1766400012011010}
+{"trace_id":"t007-00012","span_id":"000008","parent_span_id":"000001","service":"gateway","name":"call pricing","kind":"client","start_us":1766400011997196,"end_us":1766400012014930}
+{"trace_id":"t007-00012","span_id":"000007","parent_span_id":"000006","service":"cartdb","name":"query","kind":"server","start_us":1766400012000193,"end_us":1766400012006717}
+{"trace_id":"t007-00012","span_id":"000011","parent_span_id":"000001","service":"recs","name":"suggest","kind":"server","start_us":1766400012004913,"end_us":1766400012018947}
+{"trace_id":"t007-00012","span_id":"00000a","parent_span_id":"000009","service":"tax","name":"calc","kind":"server","start_us":1766400012009838,"end_us":1766400012021550}
+{"trace_id":"t007-00012","span_id":"00000d","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400012009942,"end_us":1766400012023875}
+{"trace_id":"t007-00012","span_id":"00000f","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400012010056,"end_us":1766400012029415}
+{"trace_id":"t007-00012","span_id":"00000c","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400012010084,"end_us":1766400012029825}
+{"trace_id":"t007-00012","span_id":"000010","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400012010766,"end_us":1766400012024552}
+{"trace_id":"t007-00012","span_id":"00000b","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400012010768,"end_us":1766400012030256}
+{"trace_id":"t007-00012","span_id":"00000e","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400012010948,"end_us":1766400012030923}
+{"trace_id":"t007-00012","span_id":"000005","parent_span_id":"000004","service":"cart","name":"get","kind":"server","start_us":1766400012013024,"end_us":1766400012025221}
+{"trace_id":"t007-00012","span_id":"000006","parent_span_id":"000005","service":"cart","name":"call cartdb","kind":"client","start_us":1766400012013722,"end_us":1766400012024522}
+{"trace_id":"t007-00012","span_id":"000009","parent_span_id":"000008","service":"pricing","name":"quote","kind":"server","start_us":1766400012016291,"end_us":1766400012031821}
+{"trace_id":"t007-00012","span_id":"000012","parent_span_id":"000001","service":"gateway","name":"render","kind":"internal","start_us":1766400012018946,"end_us":1766400012027768}
+{"trace_id":"t007-00012","span_id":"000013","parent_span_id":"000001","service":"gateway","name":"publish email","kind":"producer","start_us":1766400012018946,"end_us":1766400012019435}
+{"trace_id":"t007-00012","span_id":"000014","parent_span_id":"000013","service":"email","name":"send","kind":"consumer","start_us":1766400012045031,"end_us":1766400012133561}
+{"trace_id":"t007-00013","span_id":"000001","parent_span_id":null,"service":"gateway","name":"GET /checkout","kind":"server","start_us":1766400012991682,"end_us":1766400013063053}
+{"trace_id":"t007-00013","span_id":"000002","parent_span_id":"000001","service":"gateway","name":"call auth","kind":"client","start_us":1766400012994326,"end_us":1766400013000676}
+{"trace_id":"t007-00013","span_id":"000003","parent_span_id":"000002","service":"auth","name":"verify","kind":"server","start_us":1766400012995263,"end_us":1766400012999157}
+{"trace_id":"t007-00013","span_id":"000004","parent_span_id":"000001","service":"gateway","name":"call cart","kind":"client","start_us":1766400013000676,"end_us":1766400013010536}
+{"trace_id":"t007-00013","span_id":"000008","parent_span_id":"000001","service":"gateway","name":"call pricing","kind":"client","start_us":1766400013000676,"end_us":1766400013053992}
+{"trace_id":"t007-00013","span_id":"000007","parent_span_id":"000006","service":"cartdb","name":"query","kind":"server","start_us":1766400013002043,"end_us":1766400013008097}
+{"trace_id":"t007-00013","span_id":"000011","parent_span_id":"000001","service":"recs","name":"suggest","kind":"server","start_us":1766400013008993,"end_us":1766400013026927}
+{"trace_id":"t007-00013","span_id":"00000a","parent_span_id":"000009","service":"tax","name":"calc","kind":"server","start_us":1766400013010732,"end_us":1766400013057599}
+{"trace_id":"t007-00013","span_id":"00000c","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400013013375,"end_us":1766400013030932}
+{"trace_id":"t007-00013","span_id":"00000b","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400013013615,"end_us":1766400013030781}
+{"trace_id":"t007-00013","span_id":"00000f","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400013013822,"end_us":1766400013028757}
+{"trace_id":"t007-00013","span_id":"000010","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400013014670,"end_us":1766400013032055}
+{"trace_id":"t007-00013","span_id":"00000d","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400013015667,"end_us":1766400013025910}
+{"trace_id":"t007-00013","span_id":"000005","parent_span_id":"000004","service":"cart","name":"get","kind":"server","start_us":1766400013015758,"end_us":1766400013025013}
+{"trace_id":"t007-00013","span_id":"00000e","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400013015885,"end_us":1766400013035424}
+{"trace_id":"t007-00013","span_id":"000006","parent_span_id":"000005","service":"cart","name":"call cartdb","kind":"client","start_us":1766400013016622,"end_us":1766400013024265}
+{"trace_id":"t007-00013","span_id":"000009","parent_span_id":"000008","service":"pricing","name":"quote","kind":"server","start_us":1766400013018427,"end_us":1766400013070547}
+{"trace_id":"t007-00013","span_id":"000012","parent_span_id":"000001","service":"gateway","name":"render","kind":"internal","start_us":1766400013053992,"end_us":1766400013062121}
+{"trace_id":"t007-00013","span_id":"000013","parent_span_id":"000001","service":"gateway","name":"publish email","kind":"producer","start_us":1766400013053992,"end_us":1766400013054251}
+{"trace_id":"t007-00013","span_id":"000014","parent_span_id":"000013","service":"email","name":"send","kind":"consumer","start_us":1766400013106261,"end_us":1766400013186046}
+{"trace_id":"t007-00014","span_id":"000001","parent_span_id":null,"service":"gateway","name":"GET /checkout","kind":"server","start_us":1766400013991682,"end_us":1766400014037090}
+{"trace_id":"t007-00014","span_id":"000002","parent_span_id":"000001","service":"gateway","name":"call auth","kind":"client","start_us":1766400013992750,"end_us":1766400014002913}
+{"trace_id":"t007-00014","span_id":"000003","parent_span_id":"000002","service":"auth","name":"verify","kind":"server","start_us":1766400013993962,"end_us":1766400013999883}
+{"trace_id":"t007-00014","span_id":"000004","parent_span_id":"000001","service":"gateway","name":"call cart","kind":"client","start_us":1766400014002913,"end_us":1766400014013636}
+{"trace_id":"t007-00014","span_id":"000008","parent_span_id":"000001","service":"gateway","name":"call pricing","kind":"client","start_us":1766400014002913,"end_us":1766400014016981}
+{"trace_id":"t007-00014","span_id":"000007","parent_span_id":"000006","service":"cartdb","name":"query","kind":"server","start_us":1766400014004601,"end_us":1766400014012150}
+{"trace_id":"t007-00014","span_id":"000011","parent_span_id":"000001","service":"recs","name":"suggest","kind":"server","start_us":1766400014013371,"end_us":1766400014034369}
+{"trace_id":"t007-00014","span_id":"000010","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400014015642,"end_us":1766400014028579}
+{"trace_id":"t007-00014","span_id":"00000c","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400014015742,"end_us":1766400014034584}
+{"trace_id":"t007-00014","span_id":"00000d","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400014016012,"end_us":1766400014035936}
+{"trace_id":"t007-00014","span_id":"00000f","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400014016124,"end_us":1766400014034315}
+{"trace_id":"t007-00014","span_id":"00000a","parent_span_id":"000009","service":"tax","name":"calc","kind":"server","start_us":1766400014016203,"end_us":1766400014022930}
+{"trace_id":"t007-00014","span_id":"00000b","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400014016681,"end_us":1766400014028673}
+{"trace_id":"t007-00014","span_id":"00000e","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400014016931,"end_us":1766400014033464}
+{"trace_id":"t007-00014","span_id":"000005","parent_span_id":"000004","service":"cart","name":"get","kind":"server","start_us":1766400014018069,"end_us":1766400014027715}
+{"trace_id":"t007-00014","span_id":"000006","parent_span_id":"000005","service":"cart","name":"call cartdb","kind":"client","start_us":1766400014018653,"end_us":1766400014027367}
+{"trace_id":"t007-00014","span_id":"000009","parent_span_id":"000008","service":"pricing","name":"quote","kind":"server","start_us":1766400014021411,"end_us":1766400014033931}
+{"trace_id":"t007-00014","span_id":"000012","parent_span_id":"000001","service":"gateway","name":"render","kind":"internal","start_us":1766400014027572,"end_us":1766400014036037}
+{"trace_id":"t007-00014","span_id":"000013","parent_span_id":"000001","service":"gateway","name":"publish email","kind":"producer","start_us":1766400014027572,"end_us":1766400014027850}
+{"trace_id":"t007-00014","span_id":"000014","parent_span_id":"000013","service":"email","name":"send","kind":"consumer","start_us":1766400014081035,"end_us":1766400014216691}
+{"trace_id":"t007-00015","span_id":"000001","parent_span_id":null,"service":"gateway","name":"GET /checkout","kind":"server","start_us":1766400014991682,"end_us":1766400015027560}
+{"trace_id":"t007-00015","span_id":"000002","parent_span_id":"000001","service":"gateway","name":"call auth","kind":"client","start_us":1766400014993874,"end_us":1766400014998128}
+{"trace_id":"t007-00015","span_id":"000003","parent_span_id":"000002","service":"auth","name":"verify","kind":"server","start_us":1766400014994967,"end_us":1766400014998442}
+{"trace_id":"t007-00015","span_id":"000004","parent_span_id":"000001","service":"gateway","name":"call cart","kind":"client","start_us":1766400014998128,"end_us":1766400015006198}
+{"trace_id":"t007-00015","span_id":"000008","parent_span_id":"000001","service":"gateway","name":"call pricing","kind":"client","start_us":1766400014998128,"end_us":1766400015009667}
+{"trace_id":"t007-00015","span_id":"000007","parent_span_id":"000006","service":"cartdb","name":"query","kind":"server","start_us":1766400014999950,"end_us":1766400015004007}
+{"trace_id":"t007-00015","span_id":"000011","parent_span_id":"000001","service":"recs","name":"suggest","kind":"server","start_us":1766400015005709,"end_us":1766400015026328}
+{"trace_id":"t007-00015","span_id":"00000a","parent_span_id":"000009","service":"tax","name":"calc","kind":"server","start_us":1766400015009134,"end_us":1766400015015742}
+{"trace_id":"t007-00015","span_id":"00000f","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400015010829,"end_us":1766400015029845}
+{"trace_id":"t007-00015","span_id":"00000b","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400015010967,"end_us":1766400015027921}
+{"trace_id":"t007-00015","span_id":"00000c","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400015011118,"end_us":1766400015030650}
+{"trace_id":"t007-00015","span_id":"00000d","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400015011178,"end_us":1766400015025342}
+{"trace_id":"t007-00015","span_id":"00000e","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400015011186,"end_us":1766400015023158}
+{"trace_id":"t007-00015","span_id":"000010","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400015011241,"end_us":1766400015030069}
+{"trace_id":"t007-00015","span_id":"000005","parent_span_id":"000004","service":"cart","name":"get","kind":"server","start_us":1766400015013273,"end_us":1766400015020544}
+{"trace_id":"t007-00015","span_id":"000006","parent_span_id":"000005","service":"cart","name":"call cartdb","kind":"client","start_us":1766400015014372,"end_us":1766400015019918}
+{"trace_id":"t007-00015","span_id":"000009","parent_span_id":"000008","service":"pricing","name":"quote","kind":"server","start_us":1766400015016150,"end_us":1766400015026914}
+{"trace_id":"t007-00015","span_id":"000012","parent_span_id":"000001","service":"gateway","name":"render","kind":"internal","start_us":1766400015021084,"end_us":1766400015026440}
+{"trace_id":"t007-00015","span_id":"000013","parent_span_id":"000001","service":"gateway","name":"publish email","kind":"producer","start_us":1766400015021084,"end_us":1766400015021395}
+{"trace_id":"t007-00015","span_id":"000014","parent_span_id":"000013","service":"email","name":"send","kind":"consumer","start_us":1766400015061428,"end_us":1766400015133099}
+{"trace_id":"t007-00016","span_id":"000001","parent_span_id":null,"service":"gateway","name":"GET /checkout","kind":"server","start_us":1766400015991682,"end_us":1766400016067086}
+{"trace_id":"t007-00016","span_id":"000002","parent_span_id":"000001","service":"gateway","name":"call auth","kind":"client","start_us":1766400015993724,"end_us":1766400016000904}
+{"trace_id":"t007-00016","span_id":"000003","parent_span_id":"000002","service":"auth","name":"verify","kind":"server","start_us":1766400015994713,"end_us":1766400015998675}
+{"trace_id":"t007-00016","span_id":"000004","parent_span_id":"000001","service":"gateway","name":"call cart","kind":"client","start_us":1766400016000904,"end_us":1766400016015140}
+{"trace_id":"t007-00016","span_id":"000008","parent_span_id":"000001","service":"gateway","name":"call pricing","kind":"client","start_us":1766400016000904,"end_us":1766400016057607}
+{"trace_id":"t007-00016","span_id":"000007","parent_span_id":"000006","service":"cartdb","name":"query","kind":"server","start_us":1766400016004982,"end_us":1766400016011396}
+{"trace_id":"t007-00016","span_id":"000011","parent_span_id":"000001","service":"recs","name":"suggest","kind":"server","start_us":1766400016008492,"end_us":1766400016029919}
+{"trace_id":"t007-00016","span_id":"00000d","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400016013634,"end_us":1766400016029257}
+{"trace_id":"t007-00016","span_id":"00000c","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400016013705,"end_us":1766400016026176}
+{"trace_id":"t007-00016","span_id":"00000b","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400016013797,"end_us":1766400016027794}
+{"trace_id":"t007-00016","span_id":"00000a","parent_span_id":"000009","service":"tax","name":"calc","kind":"server","start_us":1766400016013827,"end_us":1766400016062984}
+{"trace_id":"t007-00016","span_id":"000010","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400016014044,"end_us":1766400016030632}
+{"trace_id":"t007-00016","span_id":"00000f","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400016014389,"end_us":1766400016027451}
+{"trace_id":"t007-00016","span_id":"00000e","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400016015057,"end_us":1766400016026234}
+{"trace_id":"t007-00016","span_id":"000005","parent_span_id":"000004","service":"cart","name":"get","kind":"server","start_us":1766400016015990,"end_us":1766400016029257}
+{"trace_id":"t007-00016","span_id":"000006","parent_span_id":"000005","service":"cart","name":"call cartdb","kind":"client","start_us":1766400016016617,"end_us":1766400016028485}
+{"trace_id":"t007-00016","span_id":"000009","parent_span_id":"000008","service":"pricing","name":"quote","kind":"server","start_us":1766400016020504,"end_us":1766400016074768}
+{"trace_id":"t007-00016","span_id":"000012","parent_span_id":"000001","service":"gateway","name":"render","kind":"internal","start_us":1766400016057607,"end_us":1766400016065661}
+{"trace_id":"t007-00016","span_id":"000013","parent_span_id":"000001","service":"gateway","name":"publish email","kind":"producer","start_us":1766400016057607,"end_us":1766400016057944}
+{"trace_id":"t007-00016","span_id":"000014","parent_span_id":"000013","service":"email","name":"send","kind":"consumer","start_us":1766400016082356,"end_us":1766400016180214}
+{"trace_id":"t007-00017","span_id":"000001","parent_span_id":null,"service":"gateway","name":"GET /checkout","kind":"server","start_us":1766400016991682,"end_us":1766400017060380}
+{"trace_id":"t007-00017","span_id":"000002","parent_span_id":"000001","service":"gateway","name":"call auth","kind":"client","start_us":1766400016992939,"end_us":1766400016997217}
+{"trace_id":"t007-00017","span_id":"000003","parent_span_id":"000002","service":"auth","name":"verify","kind":"server","start_us":1766400016993913,"end_us":1766400016997681}
+{"trace_id":"t007-00017","span_id":"000004","parent_span_id":"000001","service":"gateway","name":"call cart","kind":"client","start_us":1766400016997217,"end_us":1766400017008776}
+{"trace_id":"t007-00017","span_id":"000008","parent_span_id":"000001","service":"gateway","name":"call pricing","kind":"client","start_us":1766400016997217,"end_us":1766400017051904}
+{"trace_id":"t007-00017","span_id":"000007","parent_span_id":"000006","service":"cartdb","name":"query","kind":"server","start_us":1766400017000117,"end_us":1766400017006674}
+{"trace_id":"t007-00017","span_id":"000011","parent_span_id":"000001","service":"recs","name":"suggest","kind":"server","start_us":1766400017004934,"end_us":1766400017028352}
+{"trace_id":"t007-00017","span_id":"00000c","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400017009967,"end_us":1766400017023476}
+{"trace_id":"t007-00017","span_id":"000010","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400017010054,"end_us":1766400017029418}
+{"trace_id":"t007-00017","span_id":"00000e","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400017010471,"end_us":1766400017029670}
+{"trace_id":"t007-00017","span_id":"00000f","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400017010477,"end_us":1766400017023668}
+{"trace_id":"t007-00017","span_id":"00000d","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400017011728,"end_us":1766400017024478}
+{"trace_id":"t007-00017","span_id":"00000b","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400017011895,"end_us":1766400017023546}
+{"trace_id":"t007-00017","span_id":"000005","parent_span_id":"000004","service":"cart","name":"get","kind":"server","start_us":1766400017012936,"end_us":1766400017022906}
+{"trace_id":"t007-00017","span_id":"000006","parent_span_id":"000005","service":"cart","name":"call cartdb","kind":"client","start_us":1766400017013518,"end_us":1766400017022239}
+{"trace_id":"t007-00017","span_id":"00000a","parent_span_id":"000009","service":"tax","name":"calc","kind":"server","start_us":1766400017014007,"end_us":1766400017055787}
+{"trace_id":"t007-00017","span_id":"000009","parent_span_id":"000008","service":"pricing","name":"quote","kind":"server","start_us":1766400017017351,"end_us":1766400017066716}
+{"trace_id":"t007-00017","span_id":"000012","parent_span_id":"000001","service":"gateway","name":"render","kind":"internal","start_us":1766400017051904,"end_us":1766400017059449}
+{"trace_id":"t007-00017","span_id":"000013","parent_span_id":"000001","service":"gateway","name":"publish email","kind":"producer","start_us":1766400017051904,"end_us":1766400017052366}
+{"trace_id":"t007-00017","span_id":"000014","parent_span_id":"000013","service":"email","name":"send","kind":"consumer","start_us":1766400017094683,"end_us":1766400017201086}
+{"trace_id":"t007-00018","span_id":"000001","parent_span_id":null,"service":"gateway","name":"GET /checkout","kind":"server","start_us":1766400017991682,"end_us":1766400018030119}
+{"trace_id":"t007-00018","span_id":"000002","parent_span_id":"000001","service":"gateway","name":"call auth","kind":"client","start_us":1766400017992891,"end_us":1766400017997909}
+{"trace_id":"t007-00018","span_id":"000003","parent_span_id":"000002","service":"auth","name":"verify","kind":"server","start_us":1766400017994583,"end_us":1766400017998160}
+{"trace_id":"t007-00018","span_id":"000004","parent_span_id":"000001","service":"gateway","name":"call cart","kind":"client","start_us":1766400017997909,"end_us":1766400018012488}
+{"trace_id":"t007-00018","span_id":"000008","parent_span_id":"000001","service":"gateway","name":"call pricing","kind":"client","start_us":1766400017997909,"end_us":1766400018015857}
+{"trace_id":"t007-00018","span_id":"000007","parent_span_id":"000006","service":"cartdb","name":"query","kind":"server","start_us":1766400018004174,"end_us":1766400018010385}
+{"trace_id":"t007-00018","span_id":"000011","parent_span_id":"000001","service":"recs","name":"suggest","kind":"server","start_us":1766400018007118,"end_us":1766400018030504}
+{"trace_id":"t007-00018","span_id":"00000d","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400018010607,"end_us":1766400018024157}
+{"trace_id":"t007-00018","span_id":"00000c","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400018010718,"end_us":1766400018022991}
+{"trace_id":"t007-00018","span_id":"00000e","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400018010808,"end_us":1766400018026644}
+{"trace_id":"t007-00018","span_id":"000010","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400018010828,"end_us":1766400018022321}
+{"trace_id":"t007-00018","span_id":"00000b","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400018011371,"end_us":1766400018025693}
+{"trace_id":"t007-00018","span_id":"00000f","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400018011387,"end_us":1766400018026136}
+{"trace_id":"t007-00018","span_id":"00000a","parent_span_id":"000009","service":"tax","name":"calc","kind":"server","start_us":1766400018012763,"end_us":1766400018022745}
+{"trace_id":"t007-00018","span_id":"000005","parent_span_id":"000004","service":"cart","name":"get","kind":"server","start_us":1766400018016544,"end_us":1766400018026958}
+{"trace_id":"t007-00018","span_id":"000009","parent_span_id":"000008","service":"pricing","name":"quote","kind":"server","start_us":1766400018017003,"end_us":1766400018033051}
+{"trace_id":"t007-00018","span_id":"000006","parent_span_id":"000005","service":"cart","name":"call cartdb","kind":"client","start_us":1766400018017621,"end_us":1766400018026478}
+{"trace_id":"t007-00018","span_id":"000012","parent_span_id":"000001","service":"gateway","name":"render","kind":"internal","start_us":1766400018023580,"end_us":1766400018028626}
+{"trace_id":"t007-00018","span_id":"000013","parent_span_id":"000001","service":"gateway","name":"publish email","kind":"producer","start_us":1766400018023580,"end_us":1766400018023949}
+{"trace_id":"t007-00018","span_id":"000014","parent_span_id":"000013","service":"email","name":"send","kind":"consumer","start_us":1766400018056526,"end_us":1766400018168174}
+{"trace_id":"t007-00019","span_id":"000001","parent_span_id":null,"service":"gateway","name":"GET /checkout","kind":"server","start_us":1766400018991682,"end_us":1766400019061078}
+{"trace_id":"t007-00019","span_id":"000002","parent_span_id":"000001","service":"gateway","name":"call auth","kind":"client","start_us":1766400018994556,"end_us":1766400019001406}
+{"trace_id":"t007-00019","span_id":"000003","parent_span_id":"000002","service":"auth","name":"verify","kind":"server","start_us":1766400018995682,"end_us":1766400019001296}
+{"trace_id":"t007-00019","span_id":"000004","parent_span_id":"000001","service":"gateway","name":"call cart","kind":"client","start_us":1766400019001406,"end_us":1766400019011345}
+{"trace_id":"t007-00019","span_id":"000008","parent_span_id":"000001","service":"gateway","name":"call pricing","kind":"client","start_us":1766400019001406,"end_us":1766400019053803}
+{"trace_id":"t007-00019","span_id":"000007","parent_span_id":"000006","service":"cartdb","name":"query","kind":"server","start_us":1766400019004074,"end_us":1766400019008136}
+{"trace_id":"t007-00019","span_id":"000011","parent_span_id":"000001","service":"recs","name":"suggest","kind":"server","start_us":1766400019011660,"end_us":1766400019028264}
+{"trace_id":"t007-00019","span_id":"00000a","parent_span_id":"000009","service":"tax","name":"calc","kind":"server","start_us":1766400019013286,"end_us":1766400019059114}
+{"trace_id":"t007-00019","span_id":"00000d","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400019014307,"end_us":1766400019025360}
+{"trace_id":"t007-00019","span_id":"00000e","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400019014429,"end_us":1766400019031926}
+{"trace_id":"t007-00019","span_id":"00000f","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400019015097,"end_us":1766400019027757}
+{"trace_id":"t007-00019","span_id":"00000c","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400019015196,"end_us":1766400019029849}
+{"trace_id":"t007-00019","span_id":"00000b","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400019015324,"end_us":1766400019032478}
+{"trace_id":"t007-00019","span_id":"000010","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400019015345,"end_us":1766400019030577}
+{"trace_id":"t007-00019","span_id":"000005","parent_span_id":"000004","service":"cart","name":"get","kind":"server","start_us":1766400019016733,"end_us":1766400019025732}
+{"trace_id":"t007-00019","span_id":"000006","parent_span_id":"000005","service":"cart","name":"call cartdb","kind":"client","start_us":1766400019017471,"end_us":1766400019025403}
+{"trace_id":"t007-00019","span_id":"000009","parent_span_id":"000008","service":"pricing","name":"quote","kind":"server","start_us":1766400019019307,"end_us":1766400019069365}
+{"trace_id":"t007-00019","span_id":"000012","parent_span_id":"000001","service":"gateway","name":"render","kind":"internal","start_us":1766400019053803,"end_us":1766400019059844}
+{"trace_id":"t007-00019","span_id":"000013","parent_span_id":"000001","service":"gateway","name":"publish email","kind":"producer","start_us":1766400019053803,"end_us":1766400019054226}
+{"trace_id":"t007-00019","span_id":"000014","parent_span_id":"000013","service":"email","name":"send","kind":"consumer","start_us":1766400019115278,"end_us":1766400019234970}
+{"trace_id":"t007-00020","span_id":"000001","parent_span_id":null,"service":"gateway","name":"GET /checkout","kind":"server","start_us":1766400019991682,"end_us":1766400020033240}
+{"trace_id":"t007-00020","span_id":"000002","parent_span_id":"000001","service":"gateway","name":"call auth","kind":"client","start_us":1766400019994442,"end_us":1766400020001635}
+{"trace_id":"t007-00020","span_id":"000003","parent_span_id":"000002","service":"auth","name":"verify","kind":"server","start_us":1766400019995558,"end_us":1766400020001188}
+{"trace_id":"t007-00020","span_id":"000004","parent_span_id":"000001","service":"gateway","name":"call cart","kind":"client","start_us":1766400020001635,"end_us":1766400020015769}
+{"trace_id":"t007-00020","span_id":"000008","parent_span_id":"000001","service":"gateway","name":"call pricing","kind":"client","start_us":1766400020001635,"end_us":1766400020019783}
+{"trace_id":"t007-00020","span_id":"000007","parent_span_id":"000006","service":"cartdb","name":"query","kind":"server","start_us":1766400020005760,"end_us":1766400020013248}
+{"trace_id":"t007-00020","span_id":"000011","parent_span_id":"000001","service":"recs","name":"suggest","kind":"server","start_us":1766400020010008,"end_us":1766400020033909}
+{"trace_id":"t007-00020","span_id":"00000a","parent_span_id":"000009","service":"tax","name":"calc","kind":"server","start_us":1766400020013372,"end_us":1766400020024837}
+{"trace_id":"t007-00020","span_id":"00000d","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400020014385,"end_us":1766400020030290}
+{"trace_id":"t007-00020","span_id":"000010","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400020014426,"end_us":1766400020024770}
+{"trace_id":"t007-00020","span_id":"00000b","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400020014669,"end_us":1766400020026087}
+{"trace_id":"t007-00020","span_id":"00000c","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400020015275,"end_us":1766400020031614}
+{"trace_id":"t007-00020","span_id":"00000e","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400020015701,"end_us":1766400020034614}
+{"trace_id":"t007-00020","span_id":"00000f","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400020016298,"end_us":1766400020035741}
+{"trace_id":"t007-00020","span_id":"000005","parent_span_id":"000004","service":"cart","name":"get","kind":"server","start_us":1766400020017420,"end_us":1766400020029247}
+{"trace_id":"t007-00020","span_id":"000006","parent_span_id":"000005","service":"cart","name":"call cartdb","kind":"client","start_us":1766400020018899,"end_us":1766400020028712}
+{"trace_id":"t007-00020","span_id":"000009","parent_span_id":"000008","service":"pricing","name":"quote","kind":"server","start_us":1766400020020034,"end_us":1766400020034991}
+{"trace_id":"t007-00020","span_id":"000012","parent_span_id":"000001","service":"gateway","name":"render","kind":"internal","start_us":1766400020027011,"end_us":1766400020032411}
+{"trace_id":"t007-00020","span_id":"000013","parent_span_id":"000001","service":"gateway","name":"publish email","kind":"producer","start_us":1766400020027011,"end_us":1766400020027438}
+{"trace_id":"t007-00020","span_id":"000014","parent_span_id":"000013","service":"email","name":"send","kind":"consumer","start_us":1766400020052981,"end_us":1766400020138512}
+{"trace_id":"t007-00021","span_id":"000001","parent_span_id":null,"service":"gateway","name":"GET /checkout","kind":"server","start_us":1766400020991682,"end_us":1766400021076263}
+{"trace_id":"t007-00021","span_id":"000002","parent_span_id":"000001","service":"gateway","name":"call auth","kind":"client","start_us":1766400020992724,"end_us":1766400020998563}
+{"trace_id":"t007-00021","span_id":"000003","parent_span_id":"000002","service":"auth","name":"verify","kind":"server","start_us":1766400020993887,"end_us":1766400020998750}
+{"trace_id":"t007-00021","span_id":"000004","parent_span_id":"000001","service":"gateway","name":"call cart","kind":"client","start_us":1766400020998563,"end_us":1766400021010322}
+{"trace_id":"t007-00021","span_id":"000008","parent_span_id":"000001","service":"gateway","name":"call pricing","kind":"client","start_us":1766400020998563,"end_us":1766400021066952}
+{"trace_id":"t007-00021","span_id":"000007","parent_span_id":"000006","service":"cartdb","name":"query","kind":"server","start_us":1766400021003302,"end_us":1766400021007457}
+{"trace_id":"t007-00021","span_id":"000011","parent_span_id":"000001","service":"recs","name":"suggest","kind":"server","start_us":1766400021006542,"end_us":1766400021025277}
+{"trace_id":"t007-00021","span_id":"00000a","parent_span_id":"000009","service":"tax","name":"calc","kind":"server","start_us":1766400021010173,"end_us":1766400021073866}
+{"trace_id":"t007-00021","span_id":"00000f","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400021011352,"end_us":1766400021027717}
+{"trace_id":"t007-00021","span_id":"00000e","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400021011526,"end_us":1766400021023673}
+{"trace_id":"t007-00021","span_id":"00000d","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400021011600,"end_us":1766400021029918}
+{"trace_id":"t007-00021","span_id":"00000c","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400021011800,"end_us":1766400021029768}
+{"trace_id":"t007-00021","span_id":"000010","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400021012215,"end_us":1766400021030084}
+{"trace_id":"t007-00021","span_id":"00000b","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400021012408,"end_us":1766400021032187}
+{"trace_id":"t007-00021","span_id":"000005","parent_span_id":"000004","service":"cart","name":"get","kind":"server","start_us":1766400021016132,"end_us":1766400021023646}
+{"trace_id":"t007-00021","span_id":"000009","parent_span_id":"000008","service":"pricing","name":"quote","kind":"server","start_us":1766400021016627,"end_us":1766400021084094}
+{"trace_id":"t007-00021","span_id":"000006","parent_span_id":"000005","service":"cart","name":"call cartdb","kind":"client","start_us":1766400021017136,"end_us":1766400021022920}
+{"trace_id":"t007-00021","span_id":"000012","parent_span_id":"000001","service":"gateway","name":"render","kind":"internal","start_us":1766400021066952,"end_us":1766400021075506}
+{"trace_id":"t007-00021","span_id":"000013","parent_span_id":"000001","service":"gateway","name":"publish email","kind":"producer","start_us":1766400021066952,"end_us":1766400021067214}
+{"trace_id":"t007-00021","span_id":"000014","parent_span_id":"000013","service":"email","name":"send","kind":"consumer","start_us":1766400021095715,"end_us":1766400021227812}
+{"trace_id":"t007-00022","span_id":"000001","parent_span_id":null,"service":"gateway","name":"GET /checkout","kind":"server","start_us":1766400021991682,"end_us":1766400022030285}
+{"trace_id":"t007-00022","span_id":"000002","parent_span_id":"000001","service":"gateway","name":"call auth","kind":"client","start_us":1766400021993441,"end_us":1766400021999021}
+{"trace_id":"t007-00022","span_id":"000003","parent_span_id":"000002","service":"auth","name":"verify","kind":"server","start_us":1766400021994551,"end_us":1766400021998395}
+{"trace_id":"t007-00022","span_id":"000004","parent_span_id":"000001","service":"gateway","name":"call cart","kind":"client","start_us":1766400021999021,"end_us":1766400022009605}
+{"trace_id":"t007-00022","span_id":"000008","parent_span_id":"000001","service":"gateway","name":"call pricing","kind":"client","start_us":1766400021999021,"end_us":1766400022012656}
+{"trace_id":"t007-00022","span_id":"000007","parent_span_id":"000006","service":"cartdb","name":"query","kind":"server","start_us":1766400022001908,"end_us":1766400022006685}
+{"trace_id":"t007-00022","span_id":"000011","parent_span_id":"000001","service":"recs","name":"suggest","kind":"server","start_us":1766400022006983,"end_us":1766400022021390}
+{"trace_id":"t007-00022","span_id":"00000a","parent_span_id":"000009","service":"tax","name":"calc","kind":"server","start_us":1766400022010405,"end_us":1766400022019177}
+{"trace_id":"t007-00022","span_id":"00000e","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400022011803,"end_us":1766400022031427}
+{"trace_id":"t007-00022","span_id":"000010","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400022011892,"end_us":1766400022028272}
+{"trace_id":"t007-00022","span_id":"00000c","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400022011945,"end_us":1766400022025211}
+{"trace_id":"t007-00022","span_id":"00000d","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400022012035,"end_us":1766400022023928}
+{"trace_id":"t007-00022","span_id":"00000b","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400022012689,"end_us":1766400022031126}
+{"trace_id":"t007-00022","span_id":"00000f","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400022015017,"end_us":1766400022032966}
+{"trace_id":"t007-00022","span_id":"000005","parent_span_id":"000004","service":"cart","name":"get","kind":"server","start_us":1766400022015050,"end_us":1766400022023031}
+{"trace_id":"t007-00022","span_id":"000006","parent_span_id":"000005","service":"cart","name":"call cartdb","kind":"client","start_us":1766400022016196,"end_us":1766400022022557}
+{"trace_id":"t007-00022","span_id":"000009","parent_span_id":"000008","service":"pricing","name":"quote","kind":"server","start_us":1766400022016893,"end_us":1766400022029692}
+{"trace_id":"t007-00022","span_id":"000012","parent_span_id":"000001","service":"gateway","name":"render","kind":"internal","start_us":1766400022021127,"end_us":1766400022028901}
+{"trace_id":"t007-00022","span_id":"000013","parent_span_id":"000001","service":"gateway","name":"publish email","kind":"producer","start_us":1766400022021127,"end_us":1766400022021517}
+{"trace_id":"t007-00022","span_id":"000014","parent_span_id":"000013","service":"email","name":"send","kind":"consumer","start_us":1766400022059494,"end_us":1766400022130839}
+{"trace_id":"t007-00023","span_id":"000001","parent_span_id":null,"service":"gateway","name":"GET /checkout","kind":"server","start_us":1766400022991682,"end_us":1766400023032145}
+{"trace_id":"t007-00023","span_id":"000002","parent_span_id":"000001","service":"gateway","name":"call auth","kind":"client","start_us":1766400022993491,"end_us":1766400023000626}
+{"trace_id":"t007-00023","span_id":"000003","parent_span_id":"000002","service":"auth","name":"verify","kind":"server","start_us":1766400022996297,"end_us":1766400023000017}
+{"trace_id":"t007-00023","span_id":"000004","parent_span_id":"000001","service":"gateway","name":"call cart","kind":"client","start_us":1766400023000626,"end_us":1766400023015262}
+{"trace_id":"t007-00023","span_id":"000008","parent_span_id":"000001","service":"gateway","name":"call pricing","kind":"client","start_us":1766400023000626,"end_us":1766400023015146}
+{"trace_id":"t007-00023","span_id":"000007","parent_span_id":"000006","service":"cartdb","name":"query","kind":"server","start_us":1766400023003795,"end_us":1766400023011665}
+{"trace_id":"t007-00023","span_id":"000011","parent_span_id":"000001","service":"recs","name":"suggest","kind":"server","start_us":1766400023009608,"end_us":1766400023029868}
+{"trace_id":"t007-00023","span_id":"00000a","parent_span_id":"000009","service":"tax","name":"calc","kind":"server","start_us":1766400023012812,"end_us":1766400023021329}
+{"trace_id":"t007-00023","span_id":"00000e","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400023013353,"end_us":1766400023028787}
+{"trace_id":"t007-00023","span_id":"00000b","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400023013763,"end_us":1766400023028315}
+{"trace_id":"t007-00023","span_id":"000010","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400023013945,"end_us":1766400023031118}
+{"trace_id":"t007-00023","span_id":"00000c","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400023014222,"end_us":1766400023033524}
+{"trace_id":"t007-00023","span_id":"00000d","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400023014527,"end_us":1766400023028414}
+{"trace_id":"t007-00023","span_id":"00000f","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400023015581,"end_us":1766400023030773}
+{"trace_id":"t007-00023","span_id":"000005","parent_span_id":"000004","service":"cart","name":"get","kind":"server","start_us":1766400023015973,"end_us":1766400023028861}
+{"trace_id":"t007-00023","span_id":"000006","parent_span_id":"000005","service":"cart","name":"call cartdb","kind":"client","start_us":1766400023016702,"end_us":1766400023028200}
+{"trace_id":"t007-00023","span_id":"000009","parent_span_id":"000008","service":"pricing","name":"quote","kind":"server","start_us":1766400023019170,"end_us":1766400023032239}
+{"trace_id":"t007-00023","span_id":"000012","parent_span_id":"000001","service":"gateway","name":"render","kind":"internal","start_us":1766400023025064,"end_us":1766400023030904}
+{"trace_id":"t007-00023","span_id":"000013","parent_span_id":"000001","service":"gateway","name":"publish email","kind":"producer","start_us":1766400023025064,"end_us":1766400023025382}
+{"trace_id":"t007-00023","span_id":"000014","parent_span_id":"000013","service":"email","name":"send","kind":"consumer","start_us":1766400023077804,"end_us":1766400023147596}
+{"trace_id":"t007-00024","span_id":"000001","parent_span_id":null,"service":"gateway","name":"GET /checkout","kind":"server","start_us":1766400023991682,"end_us":1766400024030211}
+{"trace_id":"t007-00024","span_id":"000002","parent_span_id":"000001","service":"gateway","name":"call auth","kind":"client","start_us":1766400023993393,"end_us":1766400023998083}
+{"trace_id":"t007-00024","span_id":"000003","parent_span_id":"000002","service":"auth","name":"verify","kind":"server","start_us":1766400023994547,"end_us":1766400023998146}
+{"trace_id":"t007-00024","span_id":"000004","parent_span_id":"000001","service":"gateway","name":"call cart","kind":"client","start_us":1766400023998083,"end_us":1766400024009211}
+{"trace_id":"t007-00024","span_id":"000008","parent_span_id":"000001","service":"gateway","name":"call pricing","kind":"client","start_us":1766400023998083,"end_us":1766400024014399}
+{"trace_id":"t007-00024","span_id":"000007","parent_span_id":"000006","service":"cartdb","name":"query","kind":"server","start_us":1766400024000270,"end_us":1766400024005392}
+{"trace_id":"t007-00024","span_id":"000011","parent_span_id":"000001","service":"recs","name":"suggest","kind":"server","start_us":1766400024006100,"end_us":1766400024027748}
+{"trace_id":"t007-00024","span_id":"00000a","parent_span_id":"000009","service":"tax","name":"calc","kind":"server","start_us":1766400024009740,"end_us":1766400024020400}
+{"trace_id":"t007-00024","span_id":"00000b","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400024010984,"end_us":1766400024030623}
+{"trace_id":"t007-00024","span_id":"000010","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400024011043,"end_us":1766400024023493}
+{"trace_id":"t007-00024","span_id":"00000f","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400024011223,"end_us":1766400024023082}
+{"trace_id":"t007-00024","span_id":"00000d","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400024011415,"end_us":1766400024022667}
+{"trace_id":"t007-00024","span_id":"00000c","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400024012145,"end_us":1766400024030307}
+{"trace_id":"t007-00024","span_id":"00000e","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400024012300,"end_us":1766400024024974}
+{"trace_id":"t007-00024","span_id":"000005","parent_span_id":"000004","service":"cart","name":"get","kind":"server","start_us":1766400024013430,"end_us":1766400024023122}
+{"trace_id":"t007-00024","span_id":"000006","parent_span_id":"000005","service":"cart","name":"call cartdb","kind":"client","start_us":1766400024014628,"end_us":1766400024022646}
+{"trace_id":"t007-00024","span_id":"000009","parent_span_id":"000008","service":"pricing","name":"quote","kind":"server","start_us":1766400024016004,"end_us":1766400024031061}
+{"trace_id":"t007-00024","span_id":"000012","parent_span_id":"000001","service":"gateway","name":"render","kind":"internal","start_us":1766400024020939,"end_us":1766400024029654}
+{"trace_id":"t007-00024","span_id":"000013","parent_span_id":"000001","service":"gateway","name":"publish email","kind":"producer","start_us":1766400024020939,"end_us":1766400024021156}
+{"trace_id":"t007-00024","span_id":"000014","parent_span_id":"000013","service":"email","name":"send","kind":"consumer","start_us":1766400024076808,"end_us":1766400024209272}
+{"trace_id":"t007-00025","span_id":"000001","parent_span_id":null,"service":"gateway","name":"GET /checkout","kind":"server","start_us":1766400024991682,"end_us":1766400025028648}
+{"trace_id":"t007-00025","span_id":"000002","parent_span_id":"000001","service":"gateway","name":"call auth","kind":"client","start_us":1766400024992963,"end_us":1766400024998650}
+{"trace_id":"t007-00025","span_id":"000003","parent_span_id":"000002","service":"auth","name":"verify","kind":"server","start_us":1766400024994662,"end_us":1766400024996722}
+{"trace_id":"t007-00025","span_id":"000004","parent_span_id":"000001","service":"gateway","name":"call cart","kind":"client","start_us":1766400024998650,"end_us":1766400025007169}
+{"trace_id":"t007-00025","span_id":"000008","parent_span_id":"000001","service":"gateway","name":"call pricing","kind":"client","start_us":1766400024998650,"end_us":1766400025019655}
+{"trace_id":"t007-00025","span_id":"000007","parent_span_id":"000006","service":"cartdb","name":"query","kind":"server","start_us":1766400025000683,"end_us":1766400025005851}
+{"trace_id":"t007-00025","span_id":"000011","parent_span_id":"000001","service":"recs","name":"suggest","kind":"server","start_us":1766400025006595,"end_us":1766400025025621}
+{"trace_id":"t007-00025","span_id":"00000b","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400025011522,"end_us":1766400025028450}
+{"trace_id":"t007-00025","span_id":"00000d","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400025011559,"end_us":1766400025022952}
+{"trace_id":"t007-00025","span_id":"00000c","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400025011808,"end_us":1766400025030635}
+{"trace_id":"t007-00025","span_id":"00000e","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400025011850,"end_us":1766400025023294}
+{"trace_id":"t007-00025","span_id":"000010","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400025011851,"end_us":1766400025027477}
+{"trace_id":"t007-00025","span_id":"00000f","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400025011966,"end_us":1766400025030595}
+{"trace_id":"t007-00025","span_id":"00000a","parent_span_id":"000009","service":"tax","name":"calc","kind":"server","start_us":1766400025013547,"end_us":1766400025024235}
+{"trace_id":"t007-00025","span_id":"000005","parent_span_id":"000004","service":"cart","name":"get","kind":"server","start_us":1766400025014414,"end_us":1766400025021546}
+{"trace_id":"t007-00025","span_id":"000006","parent_span_id":"000005","service":"cart","name":"call cartdb","kind":"client","start_us":1766400025015164,"end_us":1766400025021195}
+{"trace_id":"t007-00025","span_id":"000009","parent_span_id":"000008","service":"pricing","name":"quote","kind":"server","start_us":1766400025018248,"end_us":1766400025035518}
+{"trace_id":"t007-00025","span_id":"000012","parent_span_id":"000001","service":"gateway","name":"render","kind":"internal","start_us":1766400025019769,"end_us":1766400025027317}
+{"trace_id":"t007-00025","span_id":"000013","parent_span_id":"000001","service":"gateway","name":"publish email","kind":"producer","start_us":1766400025019769,"end_us":1766400025019978}
+{"trace_id":"t007-00025","span_id":"000014","parent_span_id":"000013","service":"email","name":"send","kind":"consumer","start_us":1766400025065163,"end_us":1766400025179770}
+{"trace_id":"t007-00026","span_id":"000001","parent_span_id":null,"service":"gateway","name":"GET /checkout","kind":"server","start_us":1766400025991682,"end_us":1766400026076490}
+{"trace_id":"t007-00026","span_id":"000002","parent_span_id":"000001","service":"gateway","name":"call auth","kind":"client","start_us":1766400025993343,"end_us":1766400025998282}
+{"trace_id":"t007-00026","span_id":"000003","parent_span_id":"000002","service":"auth","name":"verify","kind":"server","start_us":1766400025994812,"end_us":1766400025998751}
+{"trace_id":"t007-00026","span_id":"000004","parent_span_id":"000001","service":"gateway","name":"call cart","kind":"client","start_us":1766400025998282,"end_us":1766400026010877}
+{"trace_id":"t007-00026","span_id":"000008","parent_span_id":"000001","service":"gateway","name":"call pricing","kind":"client","start_us":1766400025998282,"end_us":1766400026067284}
+{"trace_id":"t007-00026","span_id":"000007","parent_span_id":"000006","service":"cartdb","name":"query","kind":"server","start_us":1766400026002309,"end_us":1766400026008140}
+{"trace_id":"t007-00026","span_id":"000011","parent_span_id":"000001","service":"recs","name":"suggest","kind":"server","start_us":1766400026006618,"end_us":1766400026028140}
+{"trace_id":"t007-00026","span_id":"00000a","parent_span_id":"000009","service":"tax","name":"calc","kind":"server","start_us":1766400026009652,"end_us":1766400026073623}
+{"trace_id":"t007-00026","span_id":"00000f","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400026010983,"end_us":1766400026022882}
+{"trace_id":"t007-00026","span_id":"00000c","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400026011299,"end_us":1766400026024470}
+{"trace_id":"t007-00026","span_id":"00000b","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400026011543,"end_us":1766400026031293}
+{"trace_id":"t007-00026","span_id":"00000d","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400026011784,"end_us":1766400026029626}
+{"trace_id":"t007-00026","span_id":"000010","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400026011836,"end_us":1766400026029726}
+{"trace_id":"t007-00026","span_id":"00000e","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400026012712,"end_us":1766400026028166}
+{"trace_id":"t007-00026","span_id":"000005","parent_span_id":"000004","service":"cart","name":"get","kind":"server","start_us":1766400026014205,"end_us":1766400026024209}
+{"trace_id":"t007-00026","span_id":"000006","parent_span_id":"000005","service":"cart","name":"call cartdb","kind":"client","start_us":1766400026015330,"end_us":1766400026023740}
+{"trace_id":"t007-00026","span_id":"000009","parent_span_id":"000008","service":"pricing","name":"quote","kind":"server","start_us":1766400026016194,"end_us":1766400026084353}
+{"trace_id":"t007-00026","span_id":"000012","parent_span_id":"000001","service":"gateway","name":"render","kind":"internal","start_us":1766400026067284,"end_us":1766400026075008}
+{"trace_id":"t007-00026","span_id":"000013","parent_span_id":"000001","service":"gateway","name":"publish email","kind":"producer","start_us":1766400026067284,"end_us":1766400026067684}
+{"trace_id":"t007-00026","span_id":"000014","parent_span_id":"000013","service":"email","name":"send","kind":"consumer","start_us":1766400026105392,"end_us":1766400026226406}
+{"trace_id":"t007-00027","span_id":"000001","parent_span_id":null,"service":"gateway","name":"GET /checkout","kind":"server","start_us":1766400026991682,"end_us":1766400027034394}
+{"trace_id":"t007-00027","span_id":"000002","parent_span_id":"000001","service":"gateway","name":"call auth","kind":"client","start_us":1766400026993045,"end_us":1766400027000661}
+{"trace_id":"t007-00027","span_id":"000003","parent_span_id":"000002","service":"auth","name":"verify","kind":"server","start_us":1766400026995134,"end_us":1766400027000790}
+{"trace_id":"t007-00027","span_id":"000004","parent_span_id":"000001","service":"gateway","name":"call cart","kind":"client","start_us":1766400027000661,"end_us":1766400027011220}
+{"trace_id":"t007-00027","span_id":"000008","parent_span_id":"000001","service":"gateway","name":"call pricing","kind":"client","start_us":1766400027000661,"end_us":1766400027015541}
+{"trace_id":"t007-00027","span_id":"000007","parent_span_id":"000006","service":"cartdb","name":"query","kind":"server","start_us":1766400027003877,"end_us":1766400027009387}
+{"trace_id":"t007-00027","span_id":"000011","parent_span_id":"000001","service":"recs","name":"suggest","kind":"server","start_us":1766400027008271,"end_us":1766400027031559}
+{"trace_id":"t007-00027","span_id":"00000e","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400027013361,"end_us":1766400027030199}
+{"trace_id":"t007-00027","span_id":"00000b","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400027013368,"end_us":1766400027027239}
+{"trace_id":"t007-00027","span_id":"00000f","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400027013431,"end_us":1766400027032126}
+{"trace_id":"t007-00027","span_id":"00000a","parent_span_id":"000009","service":"tax","name":"calc","kind":"server","start_us":1766400027013686,"end_us":1766400027020399}
+{"trace_id":"t007-00027","span_id":"00000d","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400027014184,"end_us":1766400027026307}
+{"trace_id":"t007-00027","span_id":"000010","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400027014374,"end_us":1766400027026797}
+{"trace_id":"t007-00027","span_id":"00000c","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400027016519,"end_us":1766400027031273}
+{"trace_id":"t007-00027","span_id":"000005","parent_span_id":"000004","service":"cart","name":"get","kind":"server","start_us":1766400027016955,"end_us":1766400027025279}
+{"trace_id":"t007-00027","span_id":"000006","parent_span_id":"000005","service":"cart","name":"call cartdb","kind":"client","start_us":1766400027018242,"end_us":1766400027024698}
+{"trace_id":"t007-00027","span_id":"000009","parent_span_id":"000008","service":"pricing","name":"quote","kind":"server","start_us":1766400027019205,"end_us":1766400027032391}
+{"trace_id":"t007-00027","span_id":"000012","parent_span_id":"000001","service":"gateway","name":"render","kind":"internal","start_us":1766400027025938,"end_us":1766400027033857}
+{"trace_id":"t007-00027","span_id":"000013","parent_span_id":"000001","service":"gateway","name":"publish email","kind":"producer","start_us":1766400027025938,"end_us":1766400027026327}
+{"trace_id":"t007-00027","span_id":"000014","parent_span_id":"000013","service":"email","name":"send","kind":"consumer","start_us":1766400027076111,"end_us":1766400027172957}
+{"trace_id":"t007-00028","span_id":"000001","parent_span_id":null,"service":"gateway","name":"GET /checkout","kind":"server","start_us":1766400027991682,"end_us":1766400028029257}
+{"trace_id":"t007-00028","span_id":"000002","parent_span_id":"000001","service":"gateway","name":"call auth","kind":"client","start_us":1766400027993190,"end_us":1766400027997487}
+{"trace_id":"t007-00028","span_id":"000003","parent_span_id":"000002","service":"auth","name":"verify","kind":"server","start_us":1766400027995097,"end_us":1766400027997143}
+{"trace_id":"t007-00028","span_id":"000004","parent_span_id":"000001","service":"gateway","name":"call cart","kind":"client","start_us":1766400027997487,"end_us":1766400028007141}
+{"trace_id":"t007-00028","span_id":"000008","parent_span_id":"000001","service":"gateway","name":"call pricing","kind":"client","start_us":1766400027997487,"end_us":1766400028014439}
+{"trace_id":"t007-00028","span_id":"000007","parent_span_id":"000006","service":"cartdb","name":"query","kind":"server","start_us":1766400028000779,"end_us":1766400028005609}
+{"trace_id":"t007-00028","span_id":"000011","parent_span_id":"000001","service":"recs","name":"suggest","kind":"server","start_us":1766400028005057,"end_us":1766400028022214}
+{"trace_id":"t007-00028","span_id":"00000a","parent_span_id":"000009","service":"tax","name":"calc","kind":"server","start_us":1766400028009573,"end_us":1766400028020357}
+{"trace_id":"t007-00028","span_id":"00000b","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400028010573,"end_us":1766400028028435}
+{"trace_id":"t007-00028","span_id":"00000f","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400028010631,"end_us":1766400028029512}
+{"trace_id":"t007-00028","span_id":"00000c","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400028010852,"end_us":1766400028023776}
+{"trace_id":"t007-00028","span_id":"000010","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400028010920,"end_us":1766400028029881}
+{"trace_id":"t007-00028","span_id":"00000d","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400028011155,"end_us":1766400028029429}
+{"trace_id":"t007-00028","span_id":"00000e","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400028013217,"end_us":1766400028031530}
+{"trace_id":"t007-00028","span_id":"000005","parent_span_id":"000004","service":"cart","name":"get","kind":"server","start_us":1766400028013757,"end_us":1766400028021602}
+{"trace_id":"t007-00028","span_id":"000006","parent_span_id":"000005","service":"cart","name":"call cartdb","kind":"client","start_us":1766400028014337,"end_us":1766400028021146}
+{"trace_id":"t007-00028","span_id":"000009","parent_span_id":"000008","service":"pricing","name":"quote","kind":"server","start_us":1766400028015577,"end_us":1766400028031329}
+{"trace_id":"t007-00028","span_id":"000012","parent_span_id":"000001","service":"gateway","name":"render","kind":"internal","start_us":1766400028019529,"end_us":1766400028027793}
+{"trace_id":"t007-00028","span_id":"000013","parent_span_id":"000001","service":"gateway","name":"publish email","kind":"producer","start_us":1766400028019529,"end_us":1766400028019742}
+{"trace_id":"t007-00028","span_id":"000014","parent_span_id":"000013","service":"email","name":"send","kind":"consumer","start_us":1766400028075654,"end_us":1766400028200594}
+{"trace_id":"t007-00029","span_id":"000001","parent_span_id":null,"service":"gateway","name":"GET /checkout","kind":"server","start_us":1766400028991682,"end_us":1766400029028129}
+{"trace_id":"t007-00029","span_id":"000002","parent_span_id":"000001","service":"gateway","name":"call auth","kind":"client","start_us":1766400028993826,"end_us":1766400029002938}
+{"trace_id":"t007-00029","span_id":"000003","parent_span_id":"000002","service":"auth","name":"verify","kind":"server","start_us":1766400028996247,"end_us":1766400029001475}
+{"trace_id":"t007-00029","span_id":"000004","parent_span_id":"000001","service":"gateway","name":"call cart","kind":"client","start_us":1766400029002938,"end_us":1766400029013880}
+{"trace_id":"t007-00029","span_id":"000008","parent_span_id":"000001","service":"gateway","name":"call pricing","kind":"client","start_us":1766400029002938,"end_us":1766400029019652}
+{"trace_id":"t007-00029","span_id":"000007","parent_span_id":"000006","service":"cartdb","name":"query","kind":"server","start_us":1766400029005447,"end_us":1766400029010449}
+{"trace_id":"t007-00029","span_id":"000011","parent_span_id":"000001","service":"recs","name":"suggest","kind":"server","start_us":1766400029011234,"end_us":1766400029029373}
+{"trace_id":"t007-00029","span_id":"00000a","parent_span_id":"000009","service":"tax","name":"calc","kind":"server","start_us":1766400029014890,"end_us":1766400029025397}
+{"trace_id":"t007-00029","span_id":"000010","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400029015724,"end_us":1766400029032051}
+{"trace_id":"t007-00029","span_id":"00000f","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400029015763,"end_us":1766400029026209}
+{"trace_id":"t007-00029","span_id":"00000d","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400029015802,"end_us":1766400029027725}
+{"trace_id":"t007-00029","span_id":"00000e","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400029015995,"end_us":1766400029031639}
+{"trace_id":"t007-00029","span_id":"00000b","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400029016817,"end_us":1766400029029146}
+{"trace_id":"t007-00029","span_id":"00000c","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400029017365,"end_us":1766400029032584}
+{"trace_id":"t007-00029","span_id":"000005","parent_span_id":"000004","service":"cart","name":"get","kind":"server","start_us":1766400029018189,"end_us":1766400029028177}
+{"trace_id":"t007-00029","span_id":"000006","parent_span_id":"000005","service":"cart","name":"call cartdb","kind":"client","start_us":1766400029018774,"end_us":1766400029027600}
+{"trace_id":"t007-00029","span_id":"000009","parent_span_id":"000008","service":"pricing","name":"quote","kind":"server","start_us":1766400029021408,"end_us":1766400029035661}
+{"trace_id":"t007-00029","span_id":"000012","parent_span_id":"000001","service":"gateway","name":"render","kind":"internal","start_us":1766400029022221,"end_us":1766400029027355}
+{"trace_id":"t007-00029","span_id":"000013","parent_span_id":"000001","service":"gateway","name":"publish email","kind":"producer","start_us":1766400029022221,"end_us":1766400029022681}
+{"trace_id":"t007-00029","span_id":"000014","parent_span_id":"000013","service":"email","name":"send","kind":"consumer","start_us":1766400029061694,"end_us":1766400029167069}
+{"trace_id":"t007-00030","span_id":"000001","parent_span_id":null,"service":"gateway","name":"GET /checkout","kind":"server","start_us":1766400029991682,"end_us":1766400030033161}
+{"trace_id":"t007-00030","span_id":"000002","parent_span_id":"000001","service":"gateway","name":"call auth","kind":"client","start_us":1766400029994240,"end_us":1766400030004699}
+{"trace_id":"t007-00030","span_id":"000003","parent_span_id":"000002","service":"auth","name":"verify","kind":"server","start_us":1766400029997479,"end_us":1766400030002548}
+{"trace_id":"t007-00030","span_id":"000004","parent_span_id":"000001","service":"gateway","name":"call cart","kind":"client","start_us":1766400030004699,"end_us":1766400030013536}
+{"trace_id":"t007-00030","span_id":"000008","parent_span_id":"000001","service":"gateway","name":"call pricing","kind":"client","start_us":1766400030004699,"end_us":1766400030019178}
+{"trace_id":"t007-00030","span_id":"000007","parent_span_id":"000006","service":"cartdb","name":"query","kind":"server","start_us":1766400030005936,"end_us":1766400030010354}
+{"trace_id":"t007-00030","span_id":"000011","parent_span_id":"000001","service":"recs","name":"suggest","kind":"server","start_us":1766400030013172,"end_us":1766400030030758}
+{"trace_id":"t007-00030","span_id":"00000a","parent_span_id":"000009","service":"tax","name":"calc","kind":"server","start_us":1766400030016801,"end_us":1766400030025185}
+{"trace_id":"t007-00030","span_id":"000010","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400030017441,"end_us":1766400030028889}
+{"trace_id":"t007-00030","span_id":"00000d","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400030017596,"end_us":1766400030027982}
+{"trace_id":"t007-00030","span_id":"00000c","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400030017871,"end_us":1766400030029468}
+{"trace_id":"t007-00030","span_id":"00000b","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400030018214,"end_us":1766400030037778}
+{"trace_id":"t007-00030","span_id":"00000f","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400030018630,"end_us":1766400030035726}
+{"trace_id":"t007-00030","span_id":"00000e","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400030019259,"end_us":1766400030038305}
+{"trace_id":"t007-00030","span_id":"000005","parent_span_id":"000004","service":"cart","name":"get","kind":"server","start_us":1766400030019843,"end_us":1766400030026410}
+{"trace_id":"t007-00030","span_id":"000006","parent_span_id":"000005","service":"cart","name":"call cartdb","kind":"client","start_us":1766400030020381,"end_us":1766400030026010}
+{"trace_id":"t007-00030","span_id":"000009","parent_span_id":"000008","service":"pricing","name":"quote","kind":"server","start_us":1766400030022912,"end_us":1766400030035836}
+{"trace_id":"t007-00030","span_id":"000012","parent_span_id":"000001","service":"gateway","name":"render","kind":"internal","start_us":1766400030026813,"end_us":1766400030032235}
+{"trace_id":"t007-00030","span_id":"000013","parent_span_id":"000001","service":"gateway","name":"publish email","kind":"producer","start_us":1766400030026813,"end_us":1766400030027090}
+{"trace_id":"t007-00030","span_id":"000014","parent_span_id":"000013","service":"email","name":"send","kind":"consumer","start_us":1766400030048902,"end_us":1766400030147407}
+{"trace_id":"t007-00031","span_id":"000001","parent_span_id":null,"service":"gateway","name":"GET /checkout","kind":"server","start_us":1766400030991682,"end_us":1766400031028410}
+{"trace_id":"t007-00031","span_id":"000002","parent_span_id":"000001","service":"gateway","name":"call auth","kind":"client","start_us":1766400030993159,"end_us":1766400030996689}
+{"trace_id":"t007-00031","span_id":"000003","parent_span_id":"000002","service":"auth","name":"verify","kind":"server","start_us":1766400030994962,"end_us":1766400030997012}
+{"trace_id":"t007-00031","span_id":"000004","parent_span_id":"000001","service":"gateway","name":"call cart","kind":"client","start_us":1766400030996689,"end_us":1766400031010458}
+{"trace_id":"t007-00031","span_id":"000008","parent_span_id":"000001","service":"gateway","name":"call pricing","kind":"client","start_us":1766400030996689,"end_us":1766400031011095}
+{"trace_id":"t007-00031","span_id":"000007","parent_span_id":"000006","service":"cartdb","name":"query","kind":"server","start_us":1766400031000626,"end_us":1766400031008960}
+{"trace_id":"t007-00031","span_id":"000011","parent_span_id":"000001","service":"recs","name":"suggest","kind":"server","start_us":1766400031004497,"end_us":1766400031020916}
+{"trace_id":"t007-00031","span_id":"00000a","parent_span_id":"000009","service":"tax","name":"calc","kind":"server","start_us":1766400031009086,"end_us":1766400031017125}
+{"trace_id":"t007-00031","span_id":"00000f","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400031009482,"end_us":1766400031029268}
+{"trace_id":"t007-00031","span_id":"00000c","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400031009510,"end_us":1766400031028217}
+{"trace_id":"t007-00031","span_id":"00000d","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400031009520,"end_us":1766400031022231}
+{"trace_id":"t007-00031","span_id":"00000e","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400031009532,"end_us":1766400031024442}
+{"trace_id":"t007-00031","span_id":"00000b","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400031009585,"end_us":1766400031020152}
+{"trace_id":"t007-00031","span_id":"000010","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400031010268,"end_us":1766400031022380}
+{"trace_id":"t007-00031","span_id":"000005","parent_span_id":"000004","service":"cart","name":"get","kind":"server","start_us":1766400031011628,"end_us":1766400031024494}
+{"trace_id":"t007-00031","span_id":"000006","parent_span_id":"000005","service":"cart","name":"call cartdb","kind":"client","start_us":1766400031013056,"end_us":1766400031024084}
+{"trace_id":"t007-00031","span_id":"000009","parent_span_id":"000008","service":"pricing","name":"quote","kind":"server","start_us":1766400031014494,"end_us":1766400031028295}
+{"trace_id":"t007-00031","span_id":"000012","parent_span_id":"000001","service":"gateway","name":"render","kind":"internal","start_us":1766400031018775,"end_us":1766400031027767}
+{"trace_id":"t007-00031","span_id":"000013","parent_span_id":"000001","service":"gateway","name":"publish email","kind":"producer","start_us":1766400031018775,"end_us":1766400031019004}
+{"trace_id":"t007-00031","span_id":"000014","parent_span_id":"000013","service":"email","name":"send","kind":"consumer","start_us":1766400031048798,"end_us":1766400031180494}
+{"trace_id":"t007-00032","span_id":"000001","parent_span_id":null,"service":"gateway","name":"GET /checkout","kind":"server","start_us":1766400031991682,"end_us":1766400032049415}
+{"trace_id":"t007-00032","span_id":"000002","parent_span_id":"000001","service":"gateway","name":"call auth","kind":"client","start_us":1766400031994135,"end_us":1766400032000010}
+{"trace_id":"t007-00032","span_id":"000003","parent_span_id":"000002","service":"auth","name":"verify","kind":"server","start_us":1766400031998109,"end_us":1766400032000173}
+{"trace_id":"t007-00032","span_id":"000004","parent_span_id":"000001","service":"gateway","name":"call cart","kind":"client","start_us":1766400032000010,"end_us":1766400032009817}
+{"trace_id":"t007-00032","span_id":"000008","parent_span_id":"000001","service":"gateway","name":"call pricing","kind":"client","start_us":1766400032000010,"end_us":1766400032043602}
+{"trace_id":"t007-00032","span_id":"000007","parent_span_id":"000006","service":"cartdb","name":"query","kind":"server","start_us":1766400032001537,"end_us":1766400032006466}
+{"trace_id":"t007-00032","span_id":"000011","parent_span_id":"000001","service":"recs","name":"suggest","kind":"server","start_us":1766400032007945,"end_us":1766400032023907}
+{"trace_id":"t007-00032","span_id":"00000a","parent_span_id":"000009","service":"tax","name":"calc","kind":"server","start_us":1766400032011806,"end_us":1766400032049580}
+{"trace_id":"t007-00032","span_id":"00000b","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400032012962,"end_us":1766400032025022}
+{"trace_id":"t007-00032","span_id":"00000f","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400032013249,"end_us":1766400032023403}
+{"trace_id":"t007-00032","span_id":"00000d","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400032013762,"end_us":1766400032027843}
+{"trace_id":"t007-00032","span_id":"00000e","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400032014037,"end_us":1766400032027389}
+{"trace_id":"t007-00032","span_id":"00000c","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400032014041,"end_us":1766400032029870}
+{"trace_id":"t007-00032","span_id":"000010","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400032014351,"end_us":1766400032027014}
+{"trace_id":"t007-00032","span_id":"000005","parent_span_id":"000004","service":"cart","name":"get","kind":"server","start_us":1766400032015041,"end_us":1766400032024130}
+{"trace_id":"t007-00032","span_id":"000006","parent_span_id":"000005","service":"cart","name":"call cartdb","kind":"client","start_us":1766400032015543,"end_us":1766400032023414}
+{"trace_id":"t007-00032","span_id":"000009","parent_span_id":"000008","service":"pricing","name":"quote","kind":"server","start_us":1766400032018411,"end_us":1766400032060378}
+{"trace_id":"t007-00032","span_id":"000012","parent_span_id":"000001","service":"gateway","name":"render","kind":"internal","start_us":1766400032043602,"end_us":1766400032048621}
+{"trace_id":"t007-00032","span_id":"000013","parent_span_id":"000001","service":"gateway","name":"publish email","kind":"producer","start_us":1766400032043602,"end_us":1766400032043936}
+{"trace_id":"t007-00032","span_id":"000014","parent_span_id":"000013","service":"email","name":"send","kind":"consumer","start_us":1766400032084482,"end_us":1766400032154144}
+{"trace_id":"t007-00033","span_id":"000001","parent_span_id":null,"service":"gateway","name":"GET /checkout","kind":"server","start_us":1766400032991682,"end_us":1766400033029368}
+{"trace_id":"t007-00033","span_id":"000002","parent_span_id":"000001","service":"gateway","name":"call auth","kind":"client","start_us":1766400032994315,"end_us":1766400033000983}
+{"trace_id":"t007-00033","span_id":"000003","parent_span_id":"000002","service":"auth","name":"verify","kind":"server","start_us":1766400032995522,"end_us":1766400033000367}
+{"trace_id":"t007-00033","span_id":"000004","parent_span_id":"000001","service":"gateway","name":"call cart","kind":"client","start_us":1766400033000983,"end_us":1766400033011731}
+{"trace_id":"t007-00033","span_id":"000008","parent_span_id":"000001","service":"gateway","name":"call pricing","kind":"client","start_us":1766400033000983,"end_us":1766400033018684}
+{"trace_id":"t007-00033","span_id":"000007","parent_span_id":"000006","service":"cartdb","name":"query","kind":"server","start_us":1766400033003259,"end_us":1766400033009826}
+{"trace_id":"t007-00033","span_id":"000011","parent_span_id":"000001","service":"recs","name":"suggest","kind":"server","start_us":1766400033008946,"end_us":1766400033027992}
+{"trace_id":"t007-00033","span_id":"00000b","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400033013693,"end_us":1766400033029687}
+{"trace_id":"t007-00033","span_id":"00000d","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400033013716,"end_us":1766400033024946}
+{"trace_id":"t007-00033","span_id":"00000a","parent_span_id":"000009","service":"tax","name":"calc","kind":"server","start_us":1766400033013921,"end_us":1766400033024824}
+{"trace_id":"t007-00033","span_id":"00000e","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400033013941,"end_us":1766400033025161}
+{"trace_id":"t007-00033","span_id":"00000f","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400033014396,"end_us":1766400033033007}
+{"trace_id":"t007-00033","span_id":"00000c","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400033014649,"end_us":1766400033025678}
+{"trace_id":"t007-00033","span_id":"000010","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400033014777,"end_us":1766400033026420}
+{"trace_id":"t007-00033","span_id":"000005","parent_span_id":"000004","service":"cart","name":"get","kind":"server","start_us":1766400033015944,"end_us":1766400033026224}
+{"trace_id":"t007-00033","span_id":"000006","parent_span_id":"000005","service":"cart","name":"call cartdb","kind":"client","start_us":1766400033017317,"end_us":1766400033025447}
+{"trace_id":"t007-00033","span_id":"000012","parent_span_id":"000001","service":"gateway","name":"render","kind":"internal","start_us":1766400033021420,"end_us":1766400033028003}
+{"trace_id":"t007-00033","span_id":"000013","parent_span_id":"000001","service":"gateway","name":"publish email","kind":"producer","start_us":1766400033021420,"end_us":1766400033021853}
+{"trace_id":"t007-00033","span_id":"000009","parent_span_id":"000008","service":"pricing","name":"quote","kind":"server","start_us":1766400033021445,"end_us":1766400033035833}
+{"trace_id":"t007-00033","span_id":"000014","parent_span_id":"000013","service":"email","name":"send","kind":"consumer","start_us":1766400033053800,"end_us":1766400033133030}
+{"trace_id":"t007-00034","span_id":"000001","parent_span_id":null,"service":"gateway","name":"GET /checkout","kind":"server","start_us":1766400033991682,"end_us":1766400034030667}
+{"trace_id":"t007-00034","span_id":"000002","parent_span_id":"000001","service":"gateway","name":"call auth","kind":"client","start_us":1766400033993553,"end_us":1766400034002414}
+{"trace_id":"t007-00034","span_id":"000003","parent_span_id":"000002","service":"auth","name":"verify","kind":"server","start_us":1766400033995755,"end_us":1766400034001406}
+{"trace_id":"t007-00034","span_id":"000004","parent_span_id":"000001","service":"gateway","name":"call cart","kind":"client","start_us":1766400034002414,"end_us":1766400034013643}
+{"trace_id":"t007-00034","span_id":"000008","parent_span_id":"000001","service":"gateway","name":"call pricing","kind":"client","start_us":1766400034002414,"end_us":1766400034016086}
+{"trace_id":"t007-00034","span_id":"000007","parent_span_id":"000006","service":"cartdb","name":"query","kind":"server","start_us":1766400034005960,"end_us":1766400034011206}
+{"trace_id":"t007-00034","span_id":"000011","parent_span_id":"000001","service":"recs","name":"suggest","kind":"server","start_us":1766400034010594,"end_us":1766400034026375}
+{"trace_id":"t007-00034","span_id":"00000a","parent_span_id":"000009","service":"tax","name":"calc","kind":"server","start_us":1766400034013385,"end_us":1766400034020221}
+{"trace_id":"t007-00034","span_id":"00000f","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400034015402,"end_us":1766400034031877}
+{"trace_id":"t007-00034","span_id":"00000e","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400034015698,"end_us":1766400034030035}
+{"trace_id":"t007-00034","span_id":"00000d","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400034015735,"end_us":1766400034034979}
+{"trace_id":"t007-00034","span_id":"00000c","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400034015931,"end_us":1766400034028589}
+{"trace_id":"t007-00034","span_id":"00000b","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400034016436,"end_us":1766400034035280}
+{"trace_id":"t007-00034","span_id":"000005","parent_span_id":"000004","service":"cart","name":"get","kind":"server","start_us":1766400034017368,"end_us":1766400034027790}
+{"trace_id":"t007-00034","span_id":"000010","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400034017610,"end_us":1766400034032748}
+{"trace_id":"t007-00034","span_id":"000006","parent_span_id":"000005","service":"cart","name":"call cartdb","kind":"client","start_us":1766400034018385,"end_us":1766400034027011}
+{"trace_id":"t007-00034","span_id":"000009","parent_span_id":"000008","service":"pricing","name":"quote","kind":"server","start_us":1766400034020742,"end_us":1766400034032607}
+{"trace_id":"t007-00034","span_id":"000012","parent_span_id":"000001","service":"gateway","name":"render","kind":"internal","start_us":1766400034023012,"end_us":1766400034029186}
+{"trace_id":"t007-00034","span_id":"000013","parent_span_id":"000001","service":"gateway","name":"publish email","kind":"producer","start_us":1766400034023012,"end_us":1766400034023298}
+{"trace_id":"t007-00034","span_id":"000014","parent_span_id":"000013","service":"email","name":"send","kind":"consumer","start_us":1766400034050825,"end_us":1766400034117853}
+{"trace_id":"t007-00035","span_id":"000001","parent_span_id":null,"service":"gateway","name":"GET /checkout","kind":"server","start_us":1766400034991682,"end_us":1766400035073267}
+{"trace_id":"t007-00035","span_id":"000002","parent_span_id":"000001","service":"gateway","name":"call auth","kind":"client","start_us":1766400034994361,"end_us":1766400035001029}
+{"trace_id":"t007-00035","span_id":"000003","parent_span_id":"000002","service":"auth","name":"verify","kind":"server","start_us":1766400034995934,"end_us":1766400035000535}
+{"trace_id":"t007-00035","span_id":"000004","parent_span_id":"000001","service":"gateway","name":"call cart","kind":"client","start_us":1766400035001029,"end_us":1766400035010811}
+{"trace_id":"t007-00035","span_id":"000008","parent_span_id":"000001","service":"gateway","name":"call pricing","kind":"client","start_us":1766400035001029,"end_us":1766400035063498}
+{"trace_id":"t007-00035","span_id":"000007","parent_span_id":"000006","service":"cartdb","name":"query","kind":"server","start_us":1766400035003383,"end_us":1766400035008936}
+{"trace_id":"t007-00035","span_id":"000011","parent_span_id":"000001","service":"recs","name":"suggest","kind":"server","start_us":1766400035009739,"end_us":1766400035029442}
+{"trace_id":"t007-00035","span_id":"00000a","parent_span_id":"000009","service":"tax","name":"calc","kind":"server","start_us":1766400035012600,"end_us":1766400035067083}
+{"trace_id":"t007-00035","span_id":"00000b","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400035014005,"end_us":1766400035031726}
+{"trace_id":"t007-00035","span_id":"00000f","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400035014073,"end_us":1766400035030826}
+{"trace_id":"t007-00035","span_id":"00000d","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400035014189,"end_us":1766400035031543}
+{"trace_id":"t007-00035","span_id":"000010","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400035015102,"end_us":1766400035030280}
+{"trace_id":"t007-00035","span_id":"00000c","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400035015365,"end_us":1766400035029765}
+{"trace_id":"t007-00035","span_id":"00000e","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400035016286,"end_us":1766400035033672}
+{"trace_id":"t007-00035","span_id":"000005","parent_span_id":"000004","service":"cart","name":"get","kind":"server","start_us":1766400035016433,"end_us":1766400035024746}
+{"trace_id":"t007-00035","span_id":"000006","parent_span_id":"000005","service":"cart","name":"call cartdb","kind":"client","start_us":1766400035017481,"end_us":1766400035024140}
+{"trace_id":"t007-00035","span_id":"000009","parent_span_id":"000008","service":"pricing","name":"quote","kind":"server","start_us":1766400035019139,"end_us":1766400035077315}
+{"trace_id":"t007-00035","span_id":"000012","parent_span_id":"000001","service":"gateway","name":"render","kind":"internal","start_us":1766400035063498,"end_us":1766400035072157}
+{"trace_id":"t007-00035","span_id":"000013","parent_span_id":"000001","service":"gateway","name":"publish email","kind":"producer","start_us":1766400035063498,"end_us":1766400035063959}
+{"trace_id":"t007-00035","span_id":"000014","parent_span_id":"000013","service":"email","name":"send","kind":"consumer","start_us":1766400035079836,"end_us":1766400035201090}
+{"trace_id":"t007-00036","span_id":"000001","parent_span_id":null,"service":"gateway","name":"GET /checkout","kind":"server","start_us":1766400035991682,"end_us":1766400036033654}
+{"trace_id":"t007-00036","span_id":"000002","parent_span_id":"000001","service":"gateway","name":"call auth","kind":"client","start_us":1766400035993678,"end_us":1766400036000078}
+{"trace_id":"t007-00036","span_id":"000003","parent_span_id":"000002","service":"auth","name":"verify","kind":"server","start_us":1766400035995254,"end_us":1766400035998926}
+{"trace_id":"t007-00036","span_id":"000004","parent_span_id":"000001","service":"gateway","name":"call cart","kind":"client","start_us":1766400036000078,"end_us":1766400036012181}
+{"trace_id":"t007-00036","span_id":"000008","parent_span_id":"000001","service":"gateway","name":"call pricing","kind":"client","start_us":1766400036000078,"end_us":1766400036014793}
+{"trace_id":"t007-00036","span_id":"000007","parent_span_id":"000006","service":"cartdb","name":"query","kind":"server","start_us":1766400036002502,"end_us":1766400036010117}
+{"trace_id":"t007-00036","span_id":"000011","parent_span_id":"000001","service":"recs","name":"suggest","kind":"server","start_us":1766400036007993,"end_us":1766400036033368}
+{"trace_id":"t007-00036","span_id":"00000a","parent_span_id":"000009","service":"tax","name":"calc","kind":"server","start_us":1766400036012290,"end_us":1766400036020954}
+{"trace_id":"t007-00036","span_id":"00000d","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400036013219,"end_us":1766400036032325}
+{"trace_id":"t007-00036","span_id":"00000f","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400036013393,"end_us":1766400036033376}
+{"trace_id":"t007-00036","span_id":"00000e","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400036013440,"end_us":1766400036028413}
+{"trace_id":"t007-00036","span_id":"00000b","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400036013471,"end_us":1766400036024350}
+{"trace_id":"t007-00036","span_id":"000010","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400036013699,"end_us":1766400036027594}
+{"trace_id":"t007-00036","span_id":"00000c","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400036014257,"end_us":1766400036032639}
+{"trace_id":"t007-00036","span_id":"000005","parent_span_id":"000004","service":"cart","name":"get","kind":"server","start_us":1766400036015736,"end_us":1766400036026043}
+{"trace_id":"t007-00036","span_id":"000006","parent_span_id":"000005","service":"cart","name":"call cartdb","kind":"client","start_us":1766400036016616,"end_us":1766400036025517}
+{"trace_id":"t007-00036","span_id":"000009","parent_span_id":"000008","service":"pricing","name":"quote","kind":"server","start_us":1766400036018189,"end_us":1766400036031431}
+{"trace_id":"t007-00036","span_id":"000012","parent_span_id":"000001","service":"gateway","name":"render","kind":"internal","start_us":1766400036026795,"end_us":1766400036032191}
+{"trace_id":"t007-00036","span_id":"000013","parent_span_id":"000001","service":"gateway","name":"publish email","kind":"producer","start_us":1766400036026795,"end_us":1766400036027115}
+{"trace_id":"t007-00036","span_id":"000014","parent_span_id":"000013","service":"email","name":"send","kind":"consumer","start_us":1766400036069869,"end_us":1766400036175793}
+{"trace_id":"t007-00037","span_id":"000001","parent_span_id":null,"service":"gateway","name":"GET /checkout","kind":"server","start_us":1766400036991682,"end_us":1766400037060536}
+{"trace_id":"t007-00037","span_id":"000002","parent_span_id":"000001","service":"gateway","name":"call auth","kind":"client","start_us":1766400036994611,"end_us":1766400037000309}
+{"trace_id":"t007-00037","span_id":"000003","parent_span_id":"000002","service":"auth","name":"verify","kind":"server","start_us":1766400036995972,"end_us":1766400037000470}
+{"trace_id":"t007-00037","span_id":"000004","parent_span_id":"000001","service":"gateway","name":"call cart","kind":"client","start_us":1766400037000309,"end_us":1766400037013281}
+{"trace_id":"t007-00037","span_id":"000008","parent_span_id":"000001","service":"gateway","name":"call pricing","kind":"client","start_us":1766400037000309,"end_us":1766400037051511}
+{"trace_id":"t007-00037","span_id":"000007","parent_span_id":"000006","service":"cartdb","name":"query","kind":"server","start_us":1766400037002841,"end_us":1766400037011733}
+{"trace_id":"t007-00037","span_id":"000011","parent_span_id":"000001","service":"recs","name":"suggest","kind":"server","start_us":1766400037008562,"end_us":1766400037027495}
+{"trace_id":"t007-00037","span_id":"00000e","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400037013008,"end_us":1766400037026053}
+{"trace_id":"t007-00037","span_id":"00000b","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400037013172,"end_us":1766400037024996}
+{"trace_id":"t007-00037","span_id":"000010","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400037013252,"end_us":1766400037029720}
+{"trace_id":"t007-00037","span_id":"00000c","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400037013354,"end_us":1766400037033291}
+{"trace_id":"t007-00037","span_id":"00000d","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400037013429,"end_us":1766400037031305}
+{"trace_id":"t007-00037","span_id":"00000f","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400037013887,"end_us":1766400037025854}
+{"trace_id":"t007-00037","span_id":"000005","parent_span_id":"000004","service":"cart","name":"get","kind":"server","start_us":1766400037015823,"end_us":1766400037027697}
+{"trace_id":"t007-00037","span_id":"00000a","parent_span_id":"000009","service":"tax","name":"calc","kind":"server","start_us":1766400037016857,"end_us":1766400037057331}
+{"trace_id":"t007-00037","span_id":"000006","parent_span_id":"000005","service":"cart","name":"call cartdb","kind":"client","start_us":1766400037017139,"end_us":1766400037027312}
+{"trace_id":"t007-00037","span_id":"000009","parent_span_id":"000008","service":"pricing","name":"quote","kind":"server","start_us":1766400037019831,"end_us":1766400037068272}
+{"trace_id":"t007-00037","span_id":"000012","parent_span_id":"000001","service":"gateway","name":"render","kind":"internal","start_us":1766400037051511,"end_us":1766400037059549}
+{"trace_id":"t007-00037","span_id":"000013","parent_span_id":"000001","service":"gateway","name":"publish email","kind":"producer","start_us":1766400037051511,"end_us":1766400037051741}
+{"trace_id":"t007-00037","span_id":"000014","parent_span_id":"000013","service":"email","name":"send","kind":"consumer","start_us":1766400037075827,"end_us":1766400037177627}
+{"trace_id":"t007-00038","span_id":"000001","parent_span_id":null,"service":"gateway","name":"GET /checkout","kind":"server","start_us":1766400037991682,"end_us":1766400038027558}
+{"trace_id":"t007-00038","span_id":"000002","parent_span_id":"000001","service":"gateway","name":"call auth","kind":"client","start_us":1766400037993908,"end_us":1766400037996721}
+{"trace_id":"t007-00038","span_id":"000003","parent_span_id":"000002","service":"auth","name":"verify","kind":"server","start_us":1766400037994856,"end_us":1766400037996906}
+{"trace_id":"t007-00038","span_id":"000004","parent_span_id":"000001","service":"gateway","name":"call cart","kind":"client","start_us":1766400037996721,"end_us":1766400038005551}
+{"trace_id":"t007-00038","span_id":"000008","parent_span_id":"000001","service":"gateway","name":"call pricing","kind":"client","start_us":1766400037996721,"end_us":1766400038014090}
+{"trace_id":"t007-00038","span_id":"000007","parent_span_id":"000006","service":"cartdb","name":"query","kind":"server","start_us":1766400037999134,"end_us":1766400038003631}
+{"trace_id":"t007-00038","span_id":"000011","parent_span_id":"000001","service":"recs","name":"suggest","kind":"server","start_us":1766400038004950,"end_us":1766400038020329}
+{"trace_id":"t007-00038","span_id":"00000a","parent_span_id":"000009","service":"tax","name":"calc","kind":"server","start_us":1766400038009405,"end_us":1766400038021163}
+{"trace_id":"t007-00038","span_id":"000010","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400038009772,"end_us":1766400038021638}
+{"trace_id":"t007-00038","span_id":"00000f","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400038009947,"end_us":1766400038027875}
+{"trace_id":"t007-00038","span_id":"00000d","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400038009964,"end_us":1766400038029461}
+{"trace_id":"t007-00038","span_id":"00000e","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400038010431,"end_us":1766400038022645}
+{"trace_id":"t007-00038","span_id":"00000c","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400038010771,"end_us":1766400038023808}
+{"trace_id":"t007-00038","span_id":"00000b","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400038011554,"end_us":1766400038030101}
+{"trace_id":"t007-00038","span_id":"000005","parent_span_id":"000004","service":"cart","name":"get","kind":"server","start_us":1766400038012636,"end_us":1766400038019718}
+{"trace_id":"t007-00038","span_id":"000006","parent_span_id":"000005","service":"cart","name":"call cartdb","kind":"client","start_us":1766400038013490,"end_us":1766400038019333}
+{"trace_id":"t007-00038","span_id":"000009","parent_span_id":"000008","service":"pricing","name":"quote","kind":"server","start_us":1766400038014922,"end_us":1766400038031377}
+{"trace_id":"t007-00038","span_id":"000012","parent_span_id":"000001","service":"gateway","name":"render","kind":"internal","start_us":1766400038019638,"end_us":1766400038026251}
+{"trace_id":"t007-00038","span_id":"000013","parent_span_id":"000001","service":"gateway","name":"publish email","kind":"producer","start_us":1766400038019638,"end_us":1766400038019875}
+{"trace_id":"t007-00038","span_id":"000014","parent_span_id":"000013","service":"email","name":"send","kind":"consumer","start_us":1766400038075408,"end_us":1766400038163508}
+{"trace_id":"t007-00039","span_id":"000001","parent_span_id":null,"service":"gateway","name":"GET /checkout","kind":"server","start_us":1766400038991682,"end_us":1766400039026708}
+{"trace_id":"t007-00039","span_id":"000002","parent_span_id":"000001","service":"gateway","name":"call auth","kind":"client","start_us":1766400038993064,"end_us":1766400038996155}
+{"trace_id":"t007-00039","span_id":"000003","parent_span_id":"000002","service":"auth","name":"verify","kind":"server","start_us":1766400038994178,"end_us":1766400038996318}
+{"trace_id":"t007-00039","span_id":"000004","parent_span_id":"000001","service":"gateway","name":"call cart","kind":"client","start_us":1766400038996155,"end_us":1766400039008986}
+{"trace_id":"t007-00039","span_id":"000008","parent_span_id":"000001","service":"gateway","name":"call pricing","kind":"client","start_us":1766400038996155,"end_us":1766400039013800}
+{"trace_id":"t007-00039","span_id":"000007","parent_span_id":"000006","service":"cartdb","name":"query","kind":"server","start_us":1766400038998054,"end_us":1766400039006229}
+{"trace_id":"t007-00039","span_id":"000011","parent_span_id":"000001","service":"recs","name":"suggest","kind":"server","start_us":1766400039004034,"end_us":1766400039025987}
+{"trace_id":"t007-00039","span_id":"00000a","parent_span_id":"000009","service":"tax","name":"calc","kind":"server","start_us":1766400039008471,"end_us":1766400039020221}
+{"trace_id":"t007-00039","span_id":"00000f","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400039009240,"end_us":1766400039025815}
+{"trace_id":"t007-00039","span_id":"000010","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400039009246,"end_us":1766400039020106}
+{"trace_id":"t007-00039","span_id":"00000b","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400039009333,"end_us":1766400039020642}
+{"trace_id":"t007-00039","span_id":"00000e","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400039009427,"end_us":1766400039024853}
+{"trace_id":"t007-00039","span_id":"00000d","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400039009601,"end_us":1766400039021726}
+{"trace_id":"t007-00039","span_id":"00000c","parent_span_id":"000001","service":"inventory","name":"check","kind":"server","start_us":1766400039010690,"end_us":1766400039026566}
+{"trace_id":"t007-00039","span_id":"000005","parent_span_id":"000004","service":"cart","name":"get","kind":"server","start_us":1766400039011201,"end_us":1766400039022048}
+{"trace_id":"t007-00039","span_id":"000006","parent_span_id":"000005","service":"cart","name":"call cartdb","kind":"client","start_us":1766400039012407,"end_us":1766400039021702}
+{"trace_id":"t007-00039","span_id":"000009","parent_span_id":"000008","service":"pricing","name":"quote","kind":"server","start_us":1766400039015186,"end_us":1766400039030917}
+{"trace_id":"t007-00039","span_id":"000012","parent_span_id":"000001","service":"gateway","name":"render","kind":"internal","start_us":1766400039019478,"end_us":1766400039025924}
+{"trace_id":"t007-00039","span_id":"000013","parent_span_id":"000001","service":"gateway","name":"publish email","kind":"producer","start_us":1766400039019478,"end_us":1766400039019767}
+{"trace_id":"t007-00039","span_id":"000014","parent_span_id":"000013","service":"email","name":"send","kind":"consumer","start_us":1766400039038772,"end_us":1766400039123674}

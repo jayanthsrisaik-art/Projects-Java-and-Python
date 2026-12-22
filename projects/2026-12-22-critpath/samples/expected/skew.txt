@@ -1,0 +1,21 @@
+reference service: gateway (offset 0)
+service         offset ms
+auth                0.698
+cart               14.713
+cartdb             -0.103
+email              16.338
+gateway             0.000
+inventory          11.351
+pricing            17.505
+recs                6.798
+tax                 8.676
+
+edge                         rpc   msg                bound ms  note
+cart -> cartdb                40     0      [-15.054, -14.579]  
+gateway -> auth               40     0          [0.473, 0.923]  
+gateway -> cart               40     0        [14.493, 14.933]  
+gateway -> email               0    40          [-inf, 16.338]  messaging only: upper bound used
+gateway -> inventory         240     0         [5.144, 17.558]  
+gateway -> pricing            40     0        [17.287, 17.723]  
+gateway -> recs               40     0         [1.244, 12.352]  
+pricing -> tax                40     0        [-9.963, -7.695]  

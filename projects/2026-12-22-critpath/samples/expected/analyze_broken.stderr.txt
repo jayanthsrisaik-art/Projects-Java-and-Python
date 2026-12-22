@@ -1,0 +1,6 @@
+warning: line 9: end_us 5 is before start_us 10
+warning: line 10: kind must be one of ('server', 'client', 'internal', 'producer', 'consumer'), got 'rpc'
+warning: line 11: Expecting value: line 1 column 1 (char 0)
+warning: trace dup: duplicate span_id a; trace skipped
+warning: trace ok1: 1 span(s) not connected to the root (missing parent or cycle); excluded
+warning: trace tworoots: expected exactly 1 root span, found 2; trace skipped

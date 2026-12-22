@@ -1,0 +1,8 @@
+traces: 1   skew correction: batch
+latency ms: p50 20.00  p90 20.00  max 20.00
+slow traces (>= p90): 1   detached async spans: 0 (run 0.00 ms/trace past the response)
+
+operation                    spans crit ms/tr  crit % slow crit % incl ms/tr self ms/tr
+web:GET /                        1      10.00   50.0%       50.0%      20.00      10.00
+api:list                         1       8.00   40.0%       40.0%       8.00       8.00
+web:call api                     1       2.00   10.0%       10.0%      10.00       2.00

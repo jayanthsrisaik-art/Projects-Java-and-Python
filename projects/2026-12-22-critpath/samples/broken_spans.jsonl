@@ -1,0 +1,11 @@
+{"trace_id":"ok1","span_id":"a","parent_span_id":null,"service":"web","name":"GET /","kind":"server","start_us":1000,"end_us":21000}
+{"trace_id":"ok1","span_id":"b","parent_span_id":"a","service":"web","name":"call api","kind":"client","start_us":2000,"end_us":12000}
+{"trace_id":"ok1","span_id":"c","parent_span_id":"b","service":"api","name":"list","kind":"server","start_us":53000,"end_us":61000}
+{"trace_id":"ok1","span_id":"d","parent_span_id":"zz","service":"api","name":"lost","kind":"internal","start_us":54000,"end_us":55000}
+{"trace_id":"tworoots","span_id":"a","parent_span_id":null,"service":"web","name":"GET /","kind":"server","start_us":0,"end_us":10}
+{"trace_id":"tworoots","span_id":"b","parent_span_id":null,"service":"web","name":"GET /x","kind":"server","start_us":0,"end_us":10}
+{"trace_id":"dup","span_id":"a","parent_span_id":null,"service":"web","name":"GET /","kind":"server","start_us":0,"end_us":10}
+{"trace_id":"dup","span_id":"a","parent_span_id":null,"service":"web","name":"GET /","kind":"server","start_us":0,"end_us":10}
+{"trace_id":"bad","span_id":"x","parent_span_id":null,"service":"web","name":"GET /","kind":"server","start_us":10,"end_us":5}
+{"trace_id":"bad","span_id":"y","service":"web","name":"GET /","kind":"rpc","start_us":0,"end_us":5}
+not json
