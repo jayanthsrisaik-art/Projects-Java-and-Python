@@ -1,0 +1,19 @@
+[project]
+name = "deferroute"
+version = "0.1.0"
+description = "Support-ticket routing that auto-routes only when a calibrated bound on its misroute rate holds"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26,<3", "scipy>=1.11,<2", "scikit-learn>=1.4,<1.8"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.scripts]
+deferroute = "deferroute.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["deferroute"]

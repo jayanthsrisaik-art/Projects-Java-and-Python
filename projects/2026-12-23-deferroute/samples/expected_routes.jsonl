@@ -1,0 +1,10 @@
+{"id": "S1", "decision": "auto", "queue": "billing", "suggested_queue": "billing", "confidence": 0.9982, "runner_up": "returns"}
+{"id": "S2", "decision": "auto", "queue": "technical", "suggested_queue": "technical", "confidence": 0.9863, "runner_up": "billing"}
+{"id": "S3", "decision": "auto", "queue": "account", "suggested_queue": "account", "confidence": 0.9919, "runner_up": "returns"}
+{"id": "S4", "decision": "auto", "queue": "shipping", "suggested_queue": "shipping", "confidence": 0.9733, "runner_up": "billing"}
+{"id": "S5", "decision": "auto", "queue": "returns", "suggested_queue": "returns", "confidence": 0.9883, "runner_up": "technical"}
+{"id": "S6", "decision": "human_review", "queue": null, "suggested_queue": "technical", "confidence": 0.3794, "runner_up": "billing"}
+{"id": "S7", "decision": "human_review", "queue": null, "suggested_queue": "billing", "confidence": 0.5867, "runner_up": "shipping"}
+{"id": "S8", "decision": "auto", "queue": "account", "suggested_queue": "account", "confidence": 0.9968, "runner_up": "billing"}
+{"id": "S9", "decision": "auto", "queue": "returns", "suggested_queue": "returns", "confidence": 0.961, "runner_up": "billing"}
+{"id": "S10", "decision": "human_review", "queue": null, "suggested_queue": "shipping", "confidence": 0.2896, "runner_up": "billing"}

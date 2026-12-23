@@ -1,0 +1,128 @@
+{
+  "config": {
+    "n_threads": 5000,
+    "days": 180,
+    "seed": 0,
+    "p_followup": 0.35,
+    "p_secondary": 0.18,
+    "p_vague": 0.06,
+    "p_label_noise": 0.03,
+    "p_typo": 0.04,
+    "queue_weights": [
+      0.26,
+      0.24,
+      0.16,
+      0.2,
+      0.14
+    ],
+    "alpha": 0.05,
+    "delta": 0.1
+  },
+  "data": {
+    "tickets": 8505,
+    "threads": 5000,
+    "train_tickets": 5046,
+    "cal_tickets": 1735,
+    "test_tickets": 1724,
+    "cal_openers": 1000,
+    "test_openers": 1000,
+    "train_period": [
+      "2026-01-01T00:16:52+00:00",
+      "2026-04-27T19:57:19+00:00"
+    ],
+    "cal_first_open": "2026-04-17T19:53:38+00:00",
+    "test_first_open": "2026-05-24T07:21:08+00:00",
+    "recorded_label_noise_rate": 0.031863609641387416,
+    "test_label_counts": {
+      "billing": 252,
+      "shipping": 185,
+      "returns": 142,
+      "account": 170,
+      "technical": 251
+    },
+    "fresh_test_period_openers": 4153
+  },
+  "full_coverage": {
+    "majority_class": {
+      "label": "billing",
+      "accuracy": 0.252,
+      "macro_f1": 0.0805111821086262
+    },
+    "model": {
+      "accuracy": 0.879,
+      "macro_f1": 0.8742567990852596,
+      "aurc": 0.041620606467955075,
+      "accuracy_vs_true_label": 0.908
+    }
+  },
+  "selective": [
+    {
+      "method": "keyword_rules",
+      "tau": null,
+      "coverage": 0.685,
+      "n_selected": 685,
+      "errors": 62,
+      "selective_risk": 0.0905109489051095,
+      "test_risk_upper_bound": 0.10619491429574285,
+      "fresh_coverage": 0.7045509270406934,
+      "fresh_risk": 0.07655502392344497
+    },
+    {
+      "method": "model+naive_threshold",
+      "tau": 0.595,
+      "coverage": 0.909,
+      "n_selected": 909,
+      "errors": 72,
+      "selective_risk": 0.07920792079207921,
+      "test_risk_upper_bound": 0.09193732450168914,
+      "cal_coverage": 0.916,
+      "cal_risk": 0.04912663755458515,
+      "cal_risk_upper_bound": 0.05958464237286708,
+      "fresh_coverage": 0.9234288466169035,
+      "fresh_risk": 0.06232073011734029
+    },
+    {
+      "method": "model+ltt_threshold",
+      "tau": 0.7302460670307777,
+      "coverage": 0.863,
+      "n_selected": 863,
+      "errors": 54,
+      "selective_risk": 0.06257242178447277,
+      "test_risk_upper_bound": 0.07449296217376308,
+      "cal_coverage": 0.87,
+      "cal_risk": 0.03908045977011494,
+      "cal_risk_upper_bound": 0.04890447538795113,
+      "fresh_coverage": 0.8682879845894534,
+      "fresh_risk": 0.04742096505823627
+    }
+  ],
+  "selective_reference": {
+    "test_hindsight_max_coverage_at_alpha": 0.821
+  },
+  "guarantee_check": {
+    "n_resamples": 200,
+    "fresh_tickets": 8254,
+    "alpha": 0.05,
+    "delta": 0.1,
+    "ltt": {
+      "violation_rate": 0.0,
+      "mean_true_coverage": 0.6936642839835231,
+      "mean_true_risk": 0.04081962424023501,
+      "max_true_risk": 0.04817415730337079,
+      "no_threshold": 18
+    },
+    "naive": {
+      "violation_rate": 0.355,
+      "mean_true_coverage": 0.8648721831839109,
+      "mean_true_risk": 0.04961664298648211,
+      "max_true_risk": 0.066509557475779,
+      "no_threshold": 0
+    }
+  },
+  "leakage_ablation": {
+    "random_ticket_split_accuracy": 0.9271017048794826,
+    "chronological_thread_split_accuracy": 0.8648491879350348,
+    "random_split_test_tickets_whose_thread_is_in_train": 0.5767195767195767,
+    "random_split_test_tickets_with_exact_text_in_train": 0.12580834803057026
+  }
+}
