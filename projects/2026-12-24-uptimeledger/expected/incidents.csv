@@ -1,0 +1,4 @@
+incident_id,service,start,end,downtime_s,span_s,down_runs,regions_affected
+checkout-001,checkout,2026-03-31T19:10:25Z,2026-03-31T19:25:27Z,902,902,1,ap-south;eu-west;us-east
+checkout-002,checkout,2026-03-31T23:50:24Z,2026-04-01T00:20:24Z,1800,1800,1,ap-south;eu-west;us-east
+search-001,search,2026-04-01T06:00:27Z,2026-04-01T06:40:05Z,2378,2378,1,eu-west;us-east

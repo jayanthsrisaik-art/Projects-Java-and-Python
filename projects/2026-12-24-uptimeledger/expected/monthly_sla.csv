@@ -1,0 +1,5 @@
+service,month,window_s,eligible_s,downtime_s,availability,target,allowed_downtime_s,budget_remaining_s,breached
+checkout,2026-03,21600,21572,1478,0.931485,0.999,21.572,-1456.428,1
+checkout,2026-04,36000,33113,1224,0.963036,0.999,33.113,-1190.887,1
+search,2026-03,21600,21572,0,1.000000,0.995,107.860,107.860,0
+search,2026-04,36000,36000,2378,0.933944,0.995,180.000,-2198.000,1

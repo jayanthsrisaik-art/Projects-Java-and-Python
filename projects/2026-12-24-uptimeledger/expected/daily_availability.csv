@@ -1,0 +1,5 @@
+service,day,up_s,down_s,unknown_s,maintenance_s,availability
+checkout,2026-03-31,20094,1478,28,0,0.931485
+checkout,2026-04-01,31889,1224,1087,1800,0.963036
+search,2026-03-31,21572,0,28,0,1.000000
+search,2026-04-01,33622,2378,0,0,0.933944

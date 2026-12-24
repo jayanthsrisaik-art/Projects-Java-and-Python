@@ -1,0 +1,36 @@
+{
+  "conflicting_duplicate_instants": 1,
+  "duplicate_rows_collapsed": 57,
+  "incidents": 3,
+  "maintenance_rows_quarantined": 0,
+  "maintenance_windows": 1,
+  "probe_rows_accepted": 5717,
+  "probe_rows_quarantined": 5,
+  "quarantine_reasons": [
+    {
+      "reason": "invalid ok value 'maybe'",
+      "rows": 1,
+      "source": "probes"
+    },
+    {
+      "reason": "timestamp without UTC offset '2026-03-31 20:00:00'",
+      "rows": 1,
+      "source": "probes"
+    },
+    {
+      "reason": "unknown region 'mars-1' for service 'checkout'",
+      "rows": 1,
+      "source": "probes"
+    },
+    {
+      "reason": "unknown service 'payments'",
+      "rows": 1,
+      "source": "probes"
+    },
+    {
+      "reason": "unparseable timestamp 'not-a-time'",
+      "rows": 1,
+      "source": "probes"
+    }
+  ]
+}
