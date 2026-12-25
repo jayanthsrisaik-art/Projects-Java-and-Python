@@ -1,0 +1,27 @@
+day         chore                 min  assignee
+2026-12-25  cook dinner            45  Chi
+2026-12-25  dishes                 20  Ben
+2026-12-26  cook dinner            45  Ben
+2026-12-26  laundry                40  Chi
+2026-12-26  bathroom               35  Chi
+2026-12-26  dishes                 20  Ben
+2026-12-27  groceries              60  Ana (pinned)
+2026-12-27  cook dinner            45  Ben
+2026-12-27  dishes                 20  Ben
+2026-12-28  cook dinner            45  Ben
+2026-12-28  dishes                 20  Ben
+2026-12-28  trash                  10  Ben
+2026-12-29  cook dinner            45  Ben
+2026-12-29  laundry                40  Ben
+2026-12-29  dishes                 20  Ben
+2026-12-30  cook dinner            45  Chi
+2026-12-30  dishes                 20  Chi
+2026-12-31  cook dinner            45  Chi
+2026-12-31  dishes                 20  Ana
+2026-12-31  trash                  10  Ben
+
+member  share   balance now   projected after plan
+Ana      1.00         166.4                    -2.3
+Ben      1.00         -97.1                    -5.8
+Chi      1.00        -118.6                     4.2
+Eli      0.50          49.4                     3.9

@@ -1,0 +1,187 @@
+{
+ "members": [
+  {
+   "name": "Ana"
+  },
+  {
+   "name": "Ben"
+  },
+  {
+   "name": "Chi"
+  },
+  {
+   "name": "Eli",
+   "share": 0.5
+  }
+ ],
+ "chores": [
+  {
+   "name": "cook dinner",
+   "minutes": 45,
+   "every_days": 1,
+   "start": "2026-12-01",
+   "excluded": [
+    "Eli"
+   ]
+  },
+  {
+   "name": "dishes",
+   "minutes": 20,
+   "every_days": 1,
+   "start": "2026-12-01"
+  },
+  {
+   "name": "trash",
+   "minutes": 10,
+   "every_days": 3,
+   "start": "2026-12-01"
+  },
+  {
+   "name": "laundry",
+   "minutes": 40,
+   "every_days": 3,
+   "start": "2026-12-02"
+  },
+  {
+   "name": "bathroom",
+   "minutes": 35,
+   "every_days": 7,
+   "start": "2026-12-05"
+  },
+  {
+   "name": "groceries",
+   "minutes": 60,
+   "every_days": 7,
+   "start": "2026-12-06",
+   "excluded": [
+    "Eli"
+   ]
+  }
+ ],
+ "aways": [
+  {
+   "member": "Ben",
+   "start": "2026-12-20",
+   "end": "2026-12-22"
+  },
+  {
+   "member": "Chi",
+   "start": "2026-12-27",
+   "end": "2026-12-29"
+  }
+ ],
+ "history": [
+  {
+   "chore": "cook dinner",
+   "day": "2026-12-18",
+   "done_by": "Ana"
+  },
+  {
+   "chore": "dishes",
+   "day": "2026-12-18",
+   "done_by": "Eli"
+  },
+  {
+   "chore": "bathroom",
+   "day": "2026-12-19",
+   "done_by": "Eli"
+  },
+  {
+   "chore": "cook dinner",
+   "day": "2026-12-19",
+   "done_by": "Ana"
+  },
+  {
+   "chore": "dishes",
+   "day": "2026-12-19",
+   "done_by": "Chi"
+  },
+  {
+   "chore": "trash",
+   "day": "2026-12-19",
+   "done_by": "Ben"
+  },
+  {
+   "chore": "cook dinner",
+   "day": "2026-12-20",
+   "done_by": "Ana"
+  },
+  {
+   "chore": "dishes",
+   "day": "2026-12-20",
+   "done_by": "Chi"
+  },
+  {
+   "chore": "groceries",
+   "day": "2026-12-20",
+   "done_by": "Ana"
+  },
+  {
+   "chore": "laundry",
+   "day": "2026-12-20",
+   "done_by": "Ana"
+  },
+  {
+   "chore": "cook dinner",
+   "day": "2026-12-21",
+   "done_by": "Ana"
+  },
+  {
+   "chore": "dishes",
+   "day": "2026-12-21",
+   "done_by": "Eli"
+  },
+  {
+   "chore": "cook dinner",
+   "day": "2026-12-22",
+   "done_by": "Ana"
+  },
+  {
+   "chore": "dishes",
+   "day": "2026-12-22",
+   "done_by": "Chi"
+  },
+  {
+   "chore": "trash",
+   "day": "2026-12-22",
+   "done_by": "Chi"
+  },
+  {
+   "chore": "cook dinner",
+   "day": "2026-12-23",
+   "done_by": "Ana"
+  },
+  {
+   "chore": "dishes",
+   "day": "2026-12-23",
+   "done_by": "Chi"
+  },
+  {
+   "chore": "laundry",
+   "day": "2026-12-23",
+   "done_by": "Chi"
+  },
+  {
+   "chore": "cook dinner",
+   "day": "2026-12-24",
+   "done_by": "Ana"
+  },
+  {
+   "chore": "dishes",
+   "day": "2026-12-24",
+   "done_by": "Eli"
+  },
+  {
+   "chore": "trash",
+   "day": "2026-12-25",
+   "status": "skipped"
+  }
+ ],
+ "pins": [
+  {
+   "chore": "groceries",
+   "day": "2026-12-27",
+   "member": "Ana"
+  }
+ ]
+}
