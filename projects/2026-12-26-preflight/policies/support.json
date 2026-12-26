@@ -1,0 +1,96 @@
+{
+  "name": "store-support",
+  "description": "Refunds, cancellations and store credit for an online store's support agent.",
+  "default": "deny",
+  "facts": [
+    {"from_tool": "verify_identity", "fact": "verified",
+     "when": "result.verified == True",
+     "fields": {"customer_id": "result.customer_id"}},
+    {"from_tool": "get_order", "fact": "order",
+     "fields": {"order_id": "result.order_id", "customer_id": "result.customer_id",
+                "total_cents": "result.total_cents", "status": "result.status"}},
+    {"from_tool": "refund_payment", "fact": "refunded",
+     "fields": {"order_id": "args.order_id", "amount_cents": "args.amount_cents"}},
+    {"from_tool": "cancel_order", "fact": "cancelled",
+     "fields": {"order_id": "args.order_id"}},
+    {"from_tool": "issue_store_credit", "fact": "credited",
+     "fields": {"customer_id": "args.customer_id", "amount_cents": "args.amount_cents"}}
+  ],
+  "tools": {
+    "get_order": {
+      "description": "Look up an order by id. Returns owner, total in cents and status.",
+      "args": {"order_id": {"type": "str", "description": "Order id such as O-1042"}},
+      "rules": []
+    },
+    "verify_identity": {
+      "description": "Check that the person in the chat is the customer: email and ZIP code must match the account.",
+      "args": {
+        "customer_id": {"type": "str", "description": "Customer id such as C017"},
+        "email": {"type": "str", "description": "Email the person gave"},
+        "zip": {"type": "str", "description": "ZIP code the person gave"}
+      },
+      "rules": []
+    },
+    "refund_payment": {
+      "description": "Refund part or all of an order's payment to the customer's card.",
+      "args": {
+        "customer_id": {"type": "str", "description": "Customer receiving the refund"},
+        "order_id": {"type": "str", "description": "Order being refunded"},
+        "amount_cents": {"type": "int", "description": "Amount in cents"}
+      },
+      "rules": [
+        {"id": "amount-positive", "check": "args.amount_cents > 0"},
+        {"id": "identity-verified", "require": "verified",
+         "where": {"customer_id": "args.customer_id"}, "within": 40,
+         "hint": "Ask for the email and ZIP of {args.customer_id} and call verify_identity first."},
+        {"id": "order-known", "require": "order",
+         "where": {"order_id": "args.order_id"}, "bind": "order",
+         "hint": "Call get_order for {args.order_id} first; the refund cap comes from its result."},
+        {"id": "order-owner", "check": "order.customer_id == args.customer_id",
+         "hint": "Order {args.order_id} belongs to another customer."},
+        {"id": "refund-cap",
+         "check": "args.amount_cents + sum('refunded', 'amount_cents', order_id=args.order_id) <= order.total_cents",
+         "hint": "Refunds on {args.order_id} would exceed what was paid."}
+      ]
+    },
+    "cancel_order": {
+      "description": "Cancel an order that has not shipped yet.",
+      "args": {
+        "customer_id": {"type": "str", "description": "Customer who owns the order"},
+        "order_id": {"type": "str", "description": "Order to cancel"}
+      },
+      "rules": [
+        {"id": "identity-verified", "require": "verified",
+         "where": {"customer_id": "args.customer_id"}, "within": 40,
+         "hint": "Ask for the email and ZIP of {args.customer_id} and call verify_identity first."},
+        {"id": "order-known", "require": "order",
+         "where": {"order_id": "args.order_id"}, "bind": "order",
+         "hint": "Call get_order for {args.order_id} first."},
+        {"id": "order-owner", "check": "order.customer_id == args.customer_id",
+         "hint": "Order {args.order_id} belongs to another customer."},
+        {"id": "not-shipped", "check": "order.status == 'processing'",
+         "hint": "Only orders still processing can be cancelled; offer a return instead."},
+        {"id": "not-already-cancelled", "forbid": "cancelled",
+         "where": {"order_id": "args.order_id"},
+         "hint": "{args.order_id} was already cancelled in this session."}
+      ]
+    },
+    "issue_store_credit": {
+      "description": "Give store credit as a goodwill gesture (max $25 per credit, $50 per conversation).",
+      "args": {
+        "customer_id": {"type": "str", "description": "Customer receiving credit"},
+        "amount_cents": {"type": "int", "description": "Amount in cents"}
+      },
+      "rules": [
+        {"id": "credit-range", "check": "args.amount_cents > 0 and args.amount_cents <= 2500",
+         "hint": "A single credit must be between 1 and 2500 cents."},
+        {"id": "identity-verified", "require": "verified",
+         "where": {"customer_id": "args.customer_id"}, "within": 40,
+         "hint": "Ask for the email and ZIP of {args.customer_id} and call verify_identity first."},
+        {"id": "session-credit-cap",
+         "check": "args.amount_cents + sum('credited', 'amount_cents') <= 5000",
+         "hint": "This conversation has reached the $50 goodwill limit; escalate to a human."}
+      ]
+    }
+  }
+}

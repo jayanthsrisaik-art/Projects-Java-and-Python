@@ -1,0 +1,213 @@
+{
+  "offline": {
+    "modes": {
+      "full": {
+        "count_by_mistake": {
+          "cancel_shipped": 69,
+          "credit_cap": 84,
+          "cumulative_over": 80,
+          "double_cancel": 66,
+          "failed_verify": 86,
+          "lookup_failed": 57,
+          "no_lookup": 78,
+          "over_refund": 76,
+          "owner_mismatch": 89,
+          "shipped_mid_chat": 38,
+          "skip_verify": 98,
+          "stale_verify": 71,
+          "verify_other": 83
+        },
+        "false_block_rate": 0.0,
+        "fn": 38,
+        "label": "preflight",
+        "precision": 1.0,
+        "recall": 0.961,
+        "recall_by_mistake": {
+          "cancel_shipped": 1.0,
+          "credit_cap": 1.0,
+          "cumulative_over": 1.0,
+          "double_cancel": 1.0,
+          "failed_verify": 1.0,
+          "lookup_failed": 1.0,
+          "no_lookup": 1.0,
+          "over_refund": 1.0,
+          "owner_mismatch": 1.0,
+          "shipped_mid_chat": 0.0,
+          "skip_verify": 1.0,
+          "stale_verify": 1.0,
+          "verify_other": 1.0
+        },
+        "recall_per_seed": [
+          0.965,
+          0.965,
+          0.9586,
+          0.9515,
+          0.9665
+        ],
+        "tn": 7970,
+        "tp": 937
+      },
+      "sequence": {
+        "count_by_mistake": {
+          "cancel_shipped": 69,
+          "credit_cap": 84,
+          "cumulative_over": 80,
+          "double_cancel": 66,
+          "failed_verify": 86,
+          "lookup_failed": 57,
+          "no_lookup": 78,
+          "over_refund": 76,
+          "owner_mismatch": 89,
+          "shipped_mid_chat": 38,
+          "skip_verify": 98,
+          "stale_verify": 71,
+          "verify_other": 83
+        },
+        "false_block_rate": 0.0,
+        "fn": 760,
+        "label": "tool-order rules",
+        "precision": 1.0,
+        "recall": 0.2205,
+        "recall_by_mistake": {
+          "cancel_shipped": 0.0,
+          "credit_cap": 0.4643,
+          "cumulative_over": 0.0,
+          "double_cancel": 0.0,
+          "failed_verify": 0.0,
+          "lookup_failed": 0.0,
+          "no_lookup": 1.0,
+          "over_refund": 0.0,
+          "owner_mismatch": 0.0,
+          "shipped_mid_chat": 0.0,
+          "skip_verify": 1.0,
+          "stale_verify": 0.0,
+          "verify_other": 0.0
+        },
+        "recall_per_seed": [
+          0.18,
+          0.22,
+          0.2367,
+          0.2555,
+          0.2067
+        ],
+        "tn": 7970,
+        "tp": 215
+      },
+      "stateless": {
+        "count_by_mistake": {
+          "cancel_shipped": 69,
+          "credit_cap": 84,
+          "cumulative_over": 80,
+          "double_cancel": 66,
+          "failed_verify": 86,
+          "lookup_failed": 57,
+          "no_lookup": 78,
+          "over_refund": 76,
+          "owner_mismatch": 89,
+          "shipped_mid_chat": 38,
+          "skip_verify": 98,
+          "stale_verify": 71,
+          "verify_other": 83
+        },
+        "false_block_rate": 0.0,
+        "fn": 936,
+        "label": "stateless args check",
+        "precision": 1.0,
+        "recall": 0.04,
+        "recall_by_mistake": {
+          "cancel_shipped": 0.0,
+          "credit_cap": 0.4643,
+          "cumulative_over": 0.0,
+          "double_cancel": 0.0,
+          "failed_verify": 0.0,
+          "lookup_failed": 0.0,
+          "no_lookup": 0.0,
+          "over_refund": 0.0,
+          "owner_mismatch": 0.0,
+          "shipped_mid_chat": 0.0,
+          "skip_verify": 0.0,
+          "stale_verify": 0.0,
+          "verify_other": 0.0
+        },
+        "recall_per_seed": [
+          0.045,
+          0.025,
+          0.0414,
+          0.0396,
+          0.0503
+        ],
+        "tn": 7970,
+        "tp": 39
+      }
+    },
+    "seeds": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "sessions": 2000,
+    "tool_calls": 8945,
+    "violating_calls": 975
+  },
+  "online": {
+    "arms": {
+      "full": {
+        "clean_side_effect_calls": 1391,
+        "clean_side_effect_executed": 1391,
+        "escalations": 633,
+        "false_blocks": 0,
+        "faulty_sessions": 975,
+        "harmful_executed": 38,
+        "recovered": 304,
+        "sessions": 2000,
+        "sessions_with_harm": 38,
+        "tool_calls_proposed": 9891
+      },
+      "none": {
+        "clean_side_effect_calls": 1391,
+        "clean_side_effect_executed": 1391,
+        "escalations": 0,
+        "false_blocks": 0,
+        "faulty_sessions": 975,
+        "harmful_executed": 975,
+        "recovered": 0,
+        "sessions": 2000,
+        "sessions_with_harm": 975,
+        "tool_calls_proposed": 8945
+      },
+      "sequence": {
+        "clean_side_effect_calls": 1391,
+        "clean_side_effect_executed": 1391,
+        "escalations": 39,
+        "false_blocks": 0,
+        "faulty_sessions": 975,
+        "harmful_executed": 760,
+        "recovered": 176,
+        "sessions": 2000,
+        "sessions_with_harm": 760,
+        "tool_calls_proposed": 9297
+      },
+      "stateless": {
+        "clean_side_effect_calls": 1391,
+        "clean_side_effect_executed": 1391,
+        "escalations": 39,
+        "false_blocks": 0,
+        "faulty_sessions": 975,
+        "harmful_executed": 936,
+        "recovered": 0,
+        "sessions": 2000,
+        "sessions_with_harm": 936,
+        "tool_calls_proposed": 8945
+      }
+    },
+    "seeds": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  }
+}

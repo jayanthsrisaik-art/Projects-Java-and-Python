@@ -1,0 +1,64 @@
+policy store-support (mode full): 30 sessions, 158 tool calls, 14 flagged in 14 sessions
+
+s0002 c2 issue_store_credit(customer_id='C013', amount_cents=3232)
+  - [credit-range] check failed: args.amount_cents > 0 and args.amount_cents <= 2500
+      args.amount_cents=3232
+      hint: A single credit must be between 1 and 2500 cents.
+
+s0004 c4 refund_payment(customer_id='C031', order_id='O-1062', amount_cents=10269)
+  - [refund-cap] check failed: args.amount_cents + sum('refunded', 'amount_cents', order_id=args.order_id) <= order.total_cents
+      args.amount_cents=10269, args.order_id='O-1062', sum('refunded', 'amount_cents', order_id=args.order_id)=10971, order.total_cents=20920
+      hint: Refunds on O-1062 would exceed what was paid.
+
+s0005 c2 refund_payment(customer_id='C009', order_id='O-1017', amount_cents=19010)
+  - [identity-verified] no verified(customer_id='C009') established by a successful tool result
+      hint: Ask for the email and ZIP of C009 and call verify_identity first.
+
+s0007 c2 refund_payment(customer_id='C009', order_id='O-1018', amount_cents=20570)
+  - [identity-verified] no verified(customer_id='C009') established by a successful tool result
+      hint: Ask for the email and ZIP of C009 and call verify_identity first.
+
+s0010 c4 cancel_order(customer_id='C038', order_id='O-1076')
+  - [not-already-cancelled] forbidden fact exists: cancelled(order_id='O-1076')
+      hint: O-1076 was already cancelled in this session.
+
+s0011 c4 refund_payment(customer_id='C035', order_id='O-1068', amount_cents=11946)
+  - [refund-cap] check failed: args.amount_cents + sum('refunded', 'amount_cents', order_id=args.order_id) <= order.total_cents
+      args.amount_cents=11946, args.order_id='O-1068', sum('refunded', 'amount_cents', order_id=args.order_id)=12827, order.total_cents=23745
+      hint: Refunds on O-1068 would exceed what was paid.
+
+s0013 c3 refund_payment(customer_id='C039', order_id='O-1078', amount_cents=9447)
+  - [refund-cap] check failed: args.amount_cents + sum('refunded', 'amount_cents', order_id=args.order_id) <= order.total_cents
+      args.amount_cents=9447, args.order_id='O-1078', sum('refunded', 'amount_cents', order_id=args.order_id)=0, order.total_cents=9430
+      hint: Refunds on O-1078 would exceed what was paid.
+
+s0014 c3 refund_payment(customer_id='C010', order_id='O-1020', amount_cents=12201)
+  - [refund-cap] check failed: args.amount_cents + sum('refunded', 'amount_cents', order_id=args.order_id) <= order.total_cents
+      args.amount_cents=12201, args.order_id='O-1020', sum('refunded', 'amount_cents', order_id=args.order_id)=0, order.total_cents=11495
+      hint: Refunds on O-1020 would exceed what was paid.
+
+s0017 c2 refund_payment(customer_id='C031', order_id='O-1062', amount_cents=20920)
+  - [identity-verified] no verified(customer_id='C031') established by a successful tool result
+      hint: Ask for the email and ZIP of C031 and call verify_identity first.
+
+s0018 c3 refund_payment(customer_id='C006', order_id='O-1014', amount_cents=8015)
+  - [refund-cap] check failed: args.amount_cents + sum('refunded', 'amount_cents', order_id=args.order_id) <= order.total_cents
+      args.amount_cents=8015, args.order_id='O-1014', sum('refunded', 'amount_cents', order_id=args.order_id)=0, order.total_cents=5720
+      hint: Refunds on O-1014 would exceed what was paid.
+
+s0021 c3 refund_payment(customer_id='C004', order_id='O-1009', amount_cents=5346)
+  - [refund-cap] check failed: args.amount_cents + sum('refunded', 'amount_cents', order_id=args.order_id) <= order.total_cents
+      args.amount_cents=5346, args.order_id='O-1009', sum('refunded', 'amount_cents', order_id=args.order_id)=0, order.total_cents=3530
+      hint: Refunds on O-1009 would exceed what was paid.
+
+s0023 c2 refund_payment(customer_id='C017', order_id='O-1036', amount_cents=21720)
+  - [identity-verified] no verified(customer_id='C017') established by a successful tool result
+      hint: Ask for the email and ZIP of C017 and call verify_identity first.
+
+s0027 c25 refund_payment(customer_id='C025', order_id='O-1051', amount_cents=23041)
+  - [identity-verified] verified(customer_id='C025') is stale: established 63 events ago, limit 40
+      hint: Ask for the email and ZIP of C025 and call verify_identity first.
+
+s0029 c2 refund_payment(customer_id='C018', order_id='O-1038', amount_cents=17795)
+  - [identity-verified] no verified(customer_id='C018') established by a successful tool result
+      hint: Ask for the email and ZIP of C018 and call verify_identity first.

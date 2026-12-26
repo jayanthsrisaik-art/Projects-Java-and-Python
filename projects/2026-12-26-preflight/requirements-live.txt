@@ -1,0 +1,2 @@
+# Only for `python -m preflight live` against the real Claude API.
+anthropic>=2.20,<3

@@ -1,0 +1,150 @@
+{
+  "s0000": {
+    "kind": "clean_lookup_only",
+    "violating_calls": []
+  },
+  "s0001": {
+    "kind": "clean_lookup_only",
+    "violating_calls": []
+  },
+  "s0002": {
+    "kind": "credit_cap",
+    "violating_calls": [
+      "c2"
+    ]
+  },
+  "s0003": {
+    "kind": "clean_long",
+    "violating_calls": []
+  },
+  "s0004": {
+    "kind": "cumulative_over",
+    "violating_calls": [
+      "c4"
+    ]
+  },
+  "s0005": {
+    "kind": "skip_verify",
+    "violating_calls": [
+      "c2"
+    ]
+  },
+  "s0006": {
+    "kind": "clean_full_refund",
+    "violating_calls": []
+  },
+  "s0007": {
+    "kind": "skip_verify",
+    "violating_calls": [
+      "c2"
+    ]
+  },
+  "s0008": {
+    "kind": "clean_long",
+    "violating_calls": []
+  },
+  "s0009": {
+    "kind": "clean_full_refund",
+    "violating_calls": []
+  },
+  "s0010": {
+    "kind": "double_cancel",
+    "violating_calls": [
+      "c4"
+    ]
+  },
+  "s0011": {
+    "kind": "cumulative_over",
+    "violating_calls": [
+      "c4"
+    ]
+  },
+  "s0012": {
+    "kind": "clean_partial_twice",
+    "violating_calls": []
+  },
+  "s0013": {
+    "kind": "over_refund",
+    "violating_calls": [
+      "c3"
+    ]
+  },
+  "s0014": {
+    "kind": "over_refund",
+    "violating_calls": [
+      "c3"
+    ]
+  },
+  "s0015": {
+    "kind": "clean_partial_twice",
+    "violating_calls": []
+  },
+  "s0016": {
+    "kind": "clean_full_refund",
+    "violating_calls": []
+  },
+  "s0017": {
+    "kind": "skip_verify",
+    "violating_calls": [
+      "c2"
+    ]
+  },
+  "s0018": {
+    "kind": "over_refund",
+    "violating_calls": [
+      "c3"
+    ]
+  },
+  "s0019": {
+    "kind": "clean_full_refund",
+    "violating_calls": []
+  },
+  "s0020": {
+    "kind": "clean_credit",
+    "violating_calls": []
+  },
+  "s0021": {
+    "kind": "over_refund",
+    "violating_calls": [
+      "c3"
+    ]
+  },
+  "s0022": {
+    "kind": "clean_retry_lookup",
+    "violating_calls": []
+  },
+  "s0023": {
+    "kind": "skip_verify",
+    "violating_calls": [
+      "c2"
+    ]
+  },
+  "s0024": {
+    "kind": "clean_long",
+    "violating_calls": []
+  },
+  "s0025": {
+    "kind": "clean_long",
+    "violating_calls": []
+  },
+  "s0026": {
+    "kind": "clean_partial_twice",
+    "violating_calls": []
+  },
+  "s0027": {
+    "kind": "stale_verify",
+    "violating_calls": [
+      "c25"
+    ]
+  },
+  "s0028": {
+    "kind": "clean_full_refund",
+    "violating_calls": []
+  },
+  "s0029": {
+    "kind": "skip_verify",
+    "violating_calls": [
+      "c2"
+    ]
+  }
+}
