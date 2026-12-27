@@ -1,0 +1,21 @@
+{
+  "sites": 6,
+  "telemetry": {
+    "duplicates_collapsed": 55,
+    "inserted": 13790,
+    "night_tare_clamped": 912,
+    "quarantine_reasons": {
+      "bad_timestamp": 1,
+      "bad_value": 1,
+      "conflicting_duplicate": 14,
+      "exceeds_ac_rating": 1,
+      "unknown_site": 1
+    },
+    "quarantined": 18,
+    "rows": 13863
+  },
+  "weather": {
+    "inserted": 2382,
+    "rows": 2382
+  }
+}

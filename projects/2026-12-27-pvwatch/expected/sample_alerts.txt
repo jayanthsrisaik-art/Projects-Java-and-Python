@@ -1,0 +1,4 @@
+S002  2025-06-14 -> open        soiling         min_score=0.777  lost~105.5 kWh  ratio=0.883
+S003  2025-05-31 -> 2025-06-14  string_failure  min_score=0.858  lost~44.3 kWh  ratio=0.889
+S005  2025-05-18 -> 2025-05-22  outage          min_score=0.000  lost~186.4 kWh  ratio=0.0
+S005  2025-06-04 -> 2025-06-20  string_failure  min_score=0.853  lost~59.2 kWh  ratio=0.872

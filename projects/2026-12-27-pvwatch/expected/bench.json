@@ -1,0 +1,529 @@
+{
+  "runtime_s": 68.9,
+  "setup": {
+    "commissioning_days": 120,
+    "days": 365,
+    "false_episode_budget_per_healthy_site_year": 0.25,
+    "material_loss": 0.08,
+    "sites_per_fleet": 40,
+    "test_seeds": [
+      202,
+      303,
+      404
+    ],
+    "validation_seed": 101
+  },
+  "test_matched_budget_diagnostic": {
+    "0.05": {
+      "ml": {
+        "false_episodes_per_site_year": 0.046,
+        "k": 3,
+        "recall": 0.897,
+        "thr": 0.91
+      },
+      "peer": {
+        "false_episodes_per_site_year": 0.046,
+        "k": 2,
+        "recall": 0.757,
+        "thr": 0.83
+      },
+      "prior": {
+        "false_episodes_per_site_year": 0.015,
+        "k": 2,
+        "recall": 0.832,
+        "thr": 0.85
+      }
+    },
+    "0.1": {
+      "ml": {
+        "false_episodes_per_site_year": 0.046,
+        "k": 3,
+        "recall": 0.897,
+        "thr": 0.91
+      },
+      "peer": {
+        "false_episodes_per_site_year": 0.046,
+        "k": 2,
+        "recall": 0.757,
+        "thr": 0.83
+      },
+      "prior": {
+        "false_episodes_per_site_year": 0.093,
+        "k": 4,
+        "recall": 0.869,
+        "thr": 0.91
+      }
+    },
+    "0.2": {
+      "ml": {
+        "false_episodes_per_site_year": 0.124,
+        "k": 2,
+        "recall": 0.925,
+        "thr": 0.89
+      },
+      "peer": {
+        "false_episodes_per_site_year": 0.17,
+        "k": 4,
+        "recall": 0.813,
+        "thr": 0.9
+      },
+      "prior": {
+        "false_episodes_per_site_year": 0.155,
+        "k": 3,
+        "recall": 0.888,
+        "thr": 0.9
+      }
+    },
+    "0.4": {
+      "ml": {
+        "false_episodes_per_site_year": 0.371,
+        "k": 4,
+        "recall": 0.953,
+        "thr": 0.95
+      },
+      "peer": {
+        "false_episodes_per_site_year": 0.278,
+        "k": 3,
+        "recall": 0.86,
+        "thr": 0.89
+      },
+      "prior": {
+        "false_episodes_per_site_year": 0.386,
+        "k": 2,
+        "recall": 0.935,
+        "thr": 0.89
+      }
+    }
+  },
+  "test_per_fleet": {
+    "ml": [
+      {
+        "cause_accuracy": 0.939,
+        "cause_confusion": {
+          "derate->derate": 2,
+          "outage->outage": 13,
+          "shading->shading": 5,
+          "soiling->shading": 1,
+          "soiling->soiling": 4,
+          "soiling->string_failure": 1,
+          "string_failure->string_failure": 7
+        },
+        "detected": 33,
+        "events": 37,
+        "false_alert_days_per_100": 0.064,
+        "false_episodes": 2,
+        "false_episodes_per_site_year": 0.094,
+        "healthy_site_days": 7770,
+        "mean_delay_days": 5.24,
+        "median_delay_days": 2,
+        "per_cause_recall": {
+          "derate": "2/6",
+          "outage": "13/13",
+          "shading": "5/5",
+          "soiling": "6/6",
+          "string_failure": "7/7"
+        },
+        "recall": 0.892,
+        "seed": 202
+      },
+      {
+        "cause_accuracy": 0.815,
+        "cause_confusion": {
+          "outage->outage": 6,
+          "soiling->shading": 1,
+          "soiling->soiling": 6,
+          "soiling->string_failure": 4,
+          "string_failure->string_failure": 10
+        },
+        "detected": 27,
+        "events": 33,
+        "false_alert_days_per_100": 0.063,
+        "false_episodes": 2,
+        "false_episodes_per_site_year": 0.092,
+        "healthy_site_days": 7947,
+        "mean_delay_days": 2.52,
+        "median_delay_days": 2,
+        "per_cause_recall": {
+          "derate": "0/3",
+          "outage": "6/6",
+          "shading": "0/3",
+          "soiling": "11/11",
+          "string_failure": "10/10"
+        },
+        "recall": 0.818,
+        "seed": 303
+      },
+      {
+        "cause_accuracy": 0.889,
+        "cause_confusion": {
+          "derate->derate": 2,
+          "outage->outage": 14,
+          "shading->shading": 4,
+          "soiling->shading": 1,
+          "soiling->soiling": 4,
+          "soiling->string_failure": 2,
+          "string_failure->soiling": 1,
+          "string_failure->string_failure": 8
+        },
+        "detected": 36,
+        "events": 37,
+        "false_alert_days_per_100": 0.203,
+        "false_episodes": 4,
+        "false_episodes_per_site_year": 0.185,
+        "healthy_site_days": 7893,
+        "mean_delay_days": 3.19,
+        "median_delay_days": 1.0,
+        "per_cause_recall": {
+          "derate": "2/2",
+          "outage": "14/14",
+          "shading": "4/5",
+          "soiling": "7/7",
+          "string_failure": "9/9"
+        },
+        "recall": 0.973,
+        "seed": 404
+      }
+    ],
+    "peer": [
+      {
+        "detected": 29,
+        "events": 37,
+        "false_alert_days_per_100": 0.077,
+        "false_episodes": 2,
+        "false_episodes_per_site_year": 0.094,
+        "healthy_site_days": 7770,
+        "mean_delay_days": 8,
+        "median_delay_days": 2,
+        "per_cause_recall": {
+          "derate": "1/6",
+          "outage": "13/13",
+          "shading": "4/5",
+          "soiling": "6/6",
+          "string_failure": "5/7"
+        },
+        "recall": 0.784,
+        "seed": 202
+      },
+      {
+        "detected": 25,
+        "events": 33,
+        "false_alert_days_per_100": 0.881,
+        "false_episodes": 7,
+        "false_episodes_per_site_year": 0.322,
+        "healthy_site_days": 7947,
+        "mean_delay_days": 8.84,
+        "median_delay_days": 2,
+        "per_cause_recall": {
+          "derate": "0/3",
+          "outage": "6/6",
+          "shading": "0/3",
+          "soiling": "10/11",
+          "string_failure": "9/10"
+        },
+        "recall": 0.758,
+        "seed": 303
+      },
+      {
+        "detected": 32,
+        "events": 37,
+        "false_alert_days_per_100": 0.215,
+        "false_episodes": 4,
+        "false_episodes_per_site_year": 0.185,
+        "healthy_site_days": 7893,
+        "mean_delay_days": 8.88,
+        "median_delay_days": 2.0,
+        "per_cause_recall": {
+          "derate": "0/2",
+          "outage": "14/14",
+          "shading": "2/5",
+          "soiling": "7/7",
+          "string_failure": "9/9"
+        },
+        "recall": 0.865,
+        "seed": 404
+      }
+    ],
+    "prior": [
+      {
+        "detected": 34,
+        "events": 37,
+        "false_alert_days_per_100": 0.502,
+        "false_episodes": 10,
+        "false_episodes_per_site_year": 0.47,
+        "healthy_site_days": 7770,
+        "mean_delay_days": 6.12,
+        "median_delay_days": 1.0,
+        "per_cause_recall": {
+          "derate": "3/6",
+          "outage": "13/13",
+          "shading": "5/5",
+          "soiling": "6/6",
+          "string_failure": "7/7"
+        },
+        "recall": 0.919,
+        "seed": 202
+      },
+      {
+        "detected": 29,
+        "events": 33,
+        "false_alert_days_per_100": 0.315,
+        "false_episodes": 7,
+        "false_episodes_per_site_year": 0.322,
+        "healthy_site_days": 7947,
+        "mean_delay_days": 2.41,
+        "median_delay_days": 1,
+        "per_cause_recall": {
+          "derate": "1/3",
+          "outage": "6/6",
+          "shading": "1/3",
+          "soiling": "11/11",
+          "string_failure": "10/10"
+        },
+        "recall": 0.879,
+        "seed": 303
+      },
+      {
+        "detected": 37,
+        "events": 37,
+        "false_alert_days_per_100": 0.393,
+        "false_episodes": 8,
+        "false_episodes_per_site_year": 0.37,
+        "healthy_site_days": 7893,
+        "mean_delay_days": 3.78,
+        "median_delay_days": 1,
+        "per_cause_recall": {
+          "derate": "2/2",
+          "outage": "14/14",
+          "shading": "5/5",
+          "soiling": "7/7",
+          "string_failure": "9/9"
+        },
+        "recall": 1.0,
+        "seed": 404
+      }
+    ],
+    "zero_only": [
+      {
+        "detected": 13,
+        "events": 37,
+        "false_alert_days_per_100": 0.0,
+        "false_episodes": 0,
+        "false_episodes_per_site_year": 0.0,
+        "healthy_site_days": 7770,
+        "mean_delay_days": 0,
+        "median_delay_days": 0,
+        "per_cause_recall": {
+          "derate": "0/6",
+          "outage": "13/13",
+          "shading": "0/5",
+          "soiling": "0/6",
+          "string_failure": "0/7"
+        },
+        "recall": 0.351,
+        "seed": 202
+      },
+      {
+        "detected": 6,
+        "events": 33,
+        "false_alert_days_per_100": 0.0,
+        "false_episodes": 0,
+        "false_episodes_per_site_year": 0.0,
+        "healthy_site_days": 7947,
+        "mean_delay_days": 0,
+        "median_delay_days": 0.0,
+        "per_cause_recall": {
+          "derate": "0/3",
+          "outage": "6/6",
+          "shading": "0/3",
+          "soiling": "0/11",
+          "string_failure": "0/10"
+        },
+        "recall": 0.182,
+        "seed": 303
+      },
+      {
+        "detected": 14,
+        "events": 37,
+        "false_alert_days_per_100": 0.0,
+        "false_episodes": 0,
+        "false_episodes_per_site_year": 0.0,
+        "healthy_site_days": 7893,
+        "mean_delay_days": 0,
+        "median_delay_days": 0.0,
+        "per_cause_recall": {
+          "derate": "0/2",
+          "outage": "14/14",
+          "shading": "0/5",
+          "soiling": "0/7",
+          "string_failure": "0/9"
+        },
+        "recall": 0.378,
+        "seed": 404
+      }
+    ]
+  },
+  "test_pooled": {
+    "ml": {
+      "cause_accuracy": 0.885,
+      "cause_confusion": {
+        "derate->derate": 4,
+        "outage->outage": 33,
+        "shading->shading": 9,
+        "soiling->shading": 3,
+        "soiling->soiling": 14,
+        "soiling->string_failure": 7,
+        "string_failure->soiling": 1,
+        "string_failure->string_failure": 25
+      },
+      "detected": 96,
+      "events": 107,
+      "false_alert_days_per_100": 0.11,
+      "false_episodes": 8,
+      "false_episodes_per_site_year": 0.124,
+      "healthy_site_days": 23610,
+      "mean_delay_days": 3.71,
+      "median_delay_days": 2.0,
+      "per_cause_recall": {
+        "derate": "4/11",
+        "outage": "33/33",
+        "shading": "9/13",
+        "soiling": "24/24",
+        "string_failure": "26/26"
+      },
+      "recall": 0.897
+    },
+    "peer": {
+      "detected": 86,
+      "events": 107,
+      "false_alert_days_per_100": 0.394,
+      "false_episodes": 13,
+      "false_episodes_per_site_year": 0.201,
+      "healthy_site_days": 23610,
+      "mean_delay_days": 8.57,
+      "median_delay_days": 2.0,
+      "per_cause_recall": {
+        "derate": "1/11",
+        "outage": "33/33",
+        "shading": "6/13",
+        "soiling": "23/24",
+        "string_failure": "23/26"
+      },
+      "recall": 0.804
+    },
+    "prior": {
+      "detected": 100,
+      "events": 107,
+      "false_alert_days_per_100": 0.402,
+      "false_episodes": 25,
+      "false_episodes_per_site_year": 0.386,
+      "healthy_site_days": 23610,
+      "mean_delay_days": 4.18,
+      "median_delay_days": 1.0,
+      "per_cause_recall": {
+        "derate": "6/11",
+        "outage": "33/33",
+        "shading": "11/13",
+        "soiling": "24/24",
+        "string_failure": "26/26"
+      },
+      "recall": 0.935
+    },
+    "zero_only": {
+      "detected": 33,
+      "events": 107,
+      "false_alert_days_per_100": 0.0,
+      "false_episodes": 0,
+      "false_episodes_per_site_year": 0.0,
+      "healthy_site_days": 23610,
+      "mean_delay_days": 0,
+      "median_delay_days": 0,
+      "per_cause_recall": {
+        "derate": "0/11",
+        "outage": "33/33",
+        "shading": "0/13",
+        "soiling": "0/24",
+        "string_failure": "0/26"
+      },
+      "recall": 0.308
+    }
+  },
+  "tuned_params": {
+    "ml": {
+      "close_days": 2,
+      "k": 3,
+      "margin": 0.03,
+      "outage_thr": 0.2,
+      "thr": 0.92
+    },
+    "peer": {
+      "close_days": 2,
+      "k": 3,
+      "margin": 0.03,
+      "outage_thr": 0.2,
+      "thr": 0.88
+    },
+    "prior": {
+      "close_days": 2,
+      "k": 2,
+      "margin": 0.03,
+      "outage_thr": 0.2,
+      "thr": 0.89
+    }
+  },
+  "validation": {
+    "ml": {
+      "detected": 29,
+      "events": 30,
+      "false_alert_days_per_100": 0.076,
+      "false_episodes": 2,
+      "false_episodes_per_site_year": 0.092,
+      "healthy_site_days": 7893,
+      "mean_delay_days": 3.93,
+      "median_delay_days": 2,
+      "per_cause_recall": {
+        "derate": "2/3",
+        "outage": "3/3",
+        "shading": "7/7",
+        "soiling": "6/6",
+        "string_failure": "11/11"
+      },
+      "recall": 0.967
+    },
+    "peer": {
+      "detected": 24,
+      "events": 30,
+      "false_alert_days_per_100": 0.101,
+      "false_episodes": 2,
+      "false_episodes_per_site_year": 0.092,
+      "healthy_site_days": 7893,
+      "mean_delay_days": 6.79,
+      "median_delay_days": 2.0,
+      "per_cause_recall": {
+        "derate": "1/3",
+        "outage": "3/3",
+        "shading": "4/7",
+        "soiling": "6/6",
+        "string_failure": "10/11"
+      },
+      "recall": 0.8
+    },
+    "prior": {
+      "detected": 29,
+      "events": 30,
+      "false_alert_days_per_100": 0.127,
+      "false_episodes": 4,
+      "false_episodes_per_site_year": 0.185,
+      "healthy_site_days": 7893,
+      "mean_delay_days": 2.93,
+      "median_delay_days": 1,
+      "per_cause_recall": {
+        "derate": "2/3",
+        "outage": "3/3",
+        "shading": "7/7",
+        "soiling": "6/6",
+        "string_failure": "11/11"
+      },
+      "recall": 0.967
+    }
+  }
+}

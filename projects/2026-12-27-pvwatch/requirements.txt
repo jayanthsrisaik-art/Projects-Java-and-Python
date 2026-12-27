@@ -1,0 +1,6 @@
+# Runtime (Python 3.11+; tested on 3.13)
+numpy==2.3.5
+scikit-learn==1.7.2
+fastapi==0.118.0
+pydantic==2.14.4
+uvicorn==0.37.0

@@ -1,0 +1,108 @@
+[
+  {
+    "cause": "soiling",
+    "end_date": null,
+    "evidence": {
+      "ceiling_kw_vs_ac": 0.771,
+      "flatness": 1.122,
+      "low_power_ratio": 0.882,
+      "other_hours_ratio": 0.884,
+      "peak_kw_vs_ac": 0.87,
+      "ramp_slope": -0.0062,
+      "ramp_sse": 0.0602,
+      "ratio": 0.883,
+      "step_sse": 0.0629,
+      "window_days": 7,
+      "worst3_loss_share": 0.375,
+      "worst_hours": [
+        9,
+        12,
+        13
+      ]
+    },
+    "id": 8,
+    "lost_kwh": 105.5,
+    "method": "ml",
+    "min_score": 0.777,
+    "site_id": "S002",
+    "start_date": "2025-06-14",
+    "status": "open"
+  },
+  {
+    "cause": "string_failure",
+    "end_date": "2025-06-14",
+    "evidence": {
+      "other_hours_ratio": 0.887,
+      "peak_kw_vs_ac": 0.947,
+      "ramp_slope": -0.0106,
+      "ramp_sse": 0.0601,
+      "ratio": 0.889,
+      "step_sse": 0.04,
+      "window_days": 7,
+      "worst3_loss_share": 0.39,
+      "worst_hours": [
+        10,
+        13,
+        14
+      ]
+    },
+    "id": 9,
+    "lost_kwh": 44.3,
+    "method": "ml",
+    "min_score": 0.858,
+    "site_id": "S003",
+    "start_date": "2025-05-31",
+    "status": "closed"
+  },
+  {
+    "cause": "outage",
+    "end_date": "2025-05-22",
+    "evidence": {
+      "near_zero_days": [
+        "2025-05-18",
+        "2025-05-19",
+        "2025-05-20",
+        "2025-05-21",
+        "2025-05-22"
+      ],
+      "ratio": 0.0,
+      "window_days": 5
+    },
+    "id": 10,
+    "lost_kwh": 186.4,
+    "method": "ml",
+    "min_score": 0.0,
+    "site_id": "S005",
+    "start_date": "2025-05-18",
+    "status": "closed"
+  },
+  {
+    "cause": "string_failure",
+    "end_date": "2025-06-20",
+    "evidence": {
+      "ceiling_kw_vs_ac": 0.811,
+      "flatness": 2.614,
+      "low_power_ratio": 0.889,
+      "other_hours_ratio": 0.886,
+      "peak_kw_vs_ac": 0.901,
+      "ramp_slope": -0.0032,
+      "ramp_sse": 4.3361,
+      "ratio": 0.872,
+      "step_sse": 3.7121,
+      "window_days": 7,
+      "worst3_loss_share": 0.414,
+      "worst_hours": [
+        10,
+        11,
+        12
+      ]
+    },
+    "id": 11,
+    "lost_kwh": 59.2,
+    "method": "ml",
+    "min_score": 0.853,
+    "site_id": "S005",
+    "start_date": "2025-06-04",
+    "status": "closed"
+  }
+]
