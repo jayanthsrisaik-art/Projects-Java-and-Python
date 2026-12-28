@@ -1,0 +1,36 @@
+{
+  "load": {
+    "rows": 42,
+    "inserted": 40,
+    "already_loaded_or_exact_duplicate": 0,
+    "rejected": 2
+  },
+  "core": {
+    "punches": 40,
+    "employees": 5,
+    "debounced": 3,
+    "inferred_kinds": 5,
+    "tz_status": {
+      "ambiguous_guess": 1,
+      "ambiguous_resolved": 1,
+      "offset": 2,
+      "ok": 36
+    },
+    "segments": 18,
+    "shifts": 11,
+    "exceptions": 1,
+    "open_at_end": 0
+  },
+  "weeks": 5,
+  "weeks_needing_review": 2,
+  "rejects": [
+    {
+      "line": 40,
+      "reason": "unknown site_tz 'Mars/Olympus_Mons'"
+    },
+    {
+      "line": 41,
+      "reason": "bad local_time '2026-10-29 25:00'"
+    }
+  ]
+}

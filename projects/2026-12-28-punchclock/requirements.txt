@@ -1,0 +1,4 @@
+# The library, CLI and evaluation use only the Python standard library (3.11+, zoneinfo).
+# On Windows, where the OS has no IANA tz database, also install: tzdata==2025.2
+# Tests:
+pytest==8.3.4

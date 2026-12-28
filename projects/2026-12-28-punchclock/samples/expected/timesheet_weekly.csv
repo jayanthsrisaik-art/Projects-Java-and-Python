@@ -1,0 +1,6 @@
+employee_id,week_start,days,worked_hours,regular_hours,overtime_hours,doubletime_hours,exceptions,blocking_warnings,compliance_warnings,needs_review
+E01,2026-10-26,6,48.50,40.00,8.50,0.00,0,0,0,0
+E02,2026-10-26,2,17.00,16.00,1.00,0.00,1,1,2,1
+E03,2026-10-19,1,6.25,6.25,0.00,0.00,0,0,0,0
+E04,2026-10-26,1,13.25,8.00,4.00,1.25,0,0,2,0
+E05,2026-10-19,1,4.83,4.83,0.00,0.00,0,1,0,1

@@ -1,0 +1,694 @@
+{
+ "policy": {
+  "debounce_seconds": 180,
+  "max_segment_seconds": 50400,
+  "break_join_seconds": 7200,
+  "meal_after_seconds": 21600,
+  "meal_min_seconds": 1800,
+  "long_shift_seconds": 46800,
+  "daily_ot_seconds": 28800,
+  "daily_dt_seconds": 43200,
+  "weekly_ot_seconds": 144000,
+  "attribution": "shift_start",
+  "week_start": 0
+ },
+ "seeds": [
+  1,
+  2,
+  3
+ ],
+ "seasons": [
+  "fall",
+  "spring"
+ ],
+ "employees": 60,
+ "runs": [
+  {
+   "season": "fall",
+   "seed": 1,
+   "method": "punchclock",
+   "weeks": 240,
+   "broken_weeks": 64,
+   "clean_exact_rate": 0.9886,
+   "clean_dst_weeks": 45,
+   "clean_dst_exact_rate": 0.9556,
+   "broken_recall": 0.9844,
+   "clean_review_rate": 0.0227,
+   "auto_approved": 173,
+   "auto_approved_wrong_rate": 0.0058,
+   "auto_overpaid_premium_hours": 0.0,
+   "auto_underpaid_premium_hours": 9.55
+  },
+  {
+   "season": "fall",
+   "seed": 1,
+   "method": "naive_pairs",
+   "weeks": 249,
+   "broken_weeks": 64,
+   "clean_exact_rate": 0.227,
+   "clean_dst_weeks": 45,
+   "clean_dst_exact_rate": 0.2889,
+   "broken_recall": 0.5938,
+   "clean_review_rate": 0.4486,
+   "auto_approved": 128,
+   "auto_approved_wrong_rate": 0.7734,
+   "auto_overpaid_premium_hours": 7462.92,
+   "auto_underpaid_premium_hours": 47.35
+  },
+  {
+   "season": "fall",
+   "seed": 1,
+   "method": "ablation_wall_clock",
+   "weeks": 240,
+   "broken_weeks": 64,
+   "clean_exact_rate": 0.9602,
+   "clean_dst_weeks": 45,
+   "clean_dst_exact_rate": 0.8444,
+   "broken_recall": 0.9844,
+   "clean_review_rate": 0.017,
+   "auto_approved": 174,
+   "auto_approved_wrong_rate": 0.0345,
+   "auto_overpaid_premium_hours": 0.0,
+   "auto_underpaid_premium_hours": 17.55
+  },
+  {
+   "season": "fall",
+   "seed": 1,
+   "method": "ablation_no_debounce",
+   "weeks": 240,
+   "broken_weeks": 64,
+   "clean_exact_rate": 0.6932,
+   "clean_dst_weeks": 45,
+   "clean_dst_exact_rate": 0.6222,
+   "broken_recall": 0.9844,
+   "clean_review_rate": 0.4432,
+   "auto_approved": 99,
+   "auto_approved_wrong_rate": 0.0202,
+   "auto_overpaid_premium_hours": 0.85,
+   "auto_underpaid_premium_hours": 9.55
+  },
+  {
+   "season": "fall",
+   "seed": 1,
+   "method": "ablation_ignore_kinds",
+   "weeks": 240,
+   "broken_weeks": 64,
+   "clean_exact_rate": 0.983,
+   "clean_dst_weeks": 45,
+   "clean_dst_exact_rate": 0.9556,
+   "broken_recall": 0.9531,
+   "clean_review_rate": 0.0398,
+   "auto_approved": 172,
+   "auto_approved_wrong_rate": 0.0174,
+   "auto_overpaid_premium_hours": 0.0,
+   "auto_underpaid_premium_hours": 19.01
+  },
+  {
+   "season": "fall",
+   "seed": 2,
+   "method": "punchclock",
+   "weeks": 240,
+   "broken_weeks": 67,
+   "clean_exact_rate": 0.9942,
+   "clean_dst_weeks": 44,
+   "clean_dst_exact_rate": 0.9773,
+   "broken_recall": 1.0,
+   "clean_review_rate": 0.0173,
+   "auto_approved": 170,
+   "auto_approved_wrong_rate": 0.0,
+   "auto_overpaid_premium_hours": 0.0,
+   "auto_underpaid_premium_hours": 0.0
+  },
+  {
+   "season": "fall",
+   "seed": 2,
+   "method": "naive_pairs",
+   "weeks": 248,
+   "broken_weeks": 67,
+   "clean_exact_rate": 0.232,
+   "clean_dst_weeks": 44,
+   "clean_dst_exact_rate": 0.3636,
+   "broken_recall": 0.5373,
+   "clean_review_rate": 0.4475,
+   "auto_approved": 131,
+   "auto_approved_wrong_rate": 0.7405,
+   "auto_overpaid_premium_hours": 6689.83,
+   "auto_underpaid_premium_hours": 31.26
+  },
+  {
+   "season": "fall",
+   "seed": 2,
+   "method": "ablation_wall_clock",
+   "weeks": 240,
+   "broken_weeks": 67,
+   "clean_exact_rate": 0.9364,
+   "clean_dst_weeks": 44,
+   "clean_dst_exact_rate": 0.75,
+   "broken_recall": 1.0,
+   "clean_review_rate": 0.0058,
+   "auto_approved": 172,
+   "auto_approved_wrong_rate": 0.0581,
+   "auto_overpaid_premium_hours": 0.0,
+   "auto_underpaid_premium_hours": 15.2
+  },
+  {
+   "season": "fall",
+   "seed": 2,
+   "method": "ablation_no_debounce",
+   "weeks": 240,
+   "broken_weeks": 67,
+   "clean_exact_rate": 0.7225,
+   "clean_dst_weeks": 44,
+   "clean_dst_exact_rate": 0.5682,
+   "broken_recall": 0.9851,
+   "clean_review_rate": 0.474,
+   "auto_approved": 92,
+   "auto_approved_wrong_rate": 0.0217,
+   "auto_overpaid_premium_hours": 0.0,
+   "auto_underpaid_premium_hours": 13.99
+  },
+  {
+   "season": "fall",
+   "seed": 2,
+   "method": "ablation_ignore_kinds",
+   "weeks": 240,
+   "broken_weeks": 67,
+   "clean_exact_rate": 0.9827,
+   "clean_dst_weeks": 44,
+   "clean_dst_exact_rate": 0.9773,
+   "broken_recall": 0.9851,
+   "clean_review_rate": 0.0289,
+   "auto_approved": 169,
+   "auto_approved_wrong_rate": 0.0059,
+   "auto_overpaid_premium_hours": 0.93,
+   "auto_underpaid_premium_hours": 0.0
+  },
+  {
+   "season": "fall",
+   "seed": 3,
+   "method": "punchclock",
+   "weeks": 240,
+   "broken_weeks": 61,
+   "clean_exact_rate": 1.0,
+   "clean_dst_weeks": 44,
+   "clean_dst_exact_rate": 1.0,
+   "broken_recall": 1.0,
+   "clean_review_rate": 0.0279,
+   "auto_approved": 174,
+   "auto_approved_wrong_rate": 0.0,
+   "auto_overpaid_premium_hours": 0.0,
+   "auto_underpaid_premium_hours": 0.0
+  },
+  {
+   "season": "fall",
+   "seed": 3,
+   "method": "naive_pairs",
+   "weeks": 246,
+   "broken_weeks": 61,
+   "clean_exact_rate": 0.2973,
+   "clean_dst_weeks": 44,
+   "clean_dst_exact_rate": 0.4318,
+   "broken_recall": 0.4918,
+   "clean_review_rate": 0.4162,
+   "auto_approved": 139,
+   "auto_approved_wrong_rate": 0.6763,
+   "auto_overpaid_premium_hours": 5940.58,
+   "auto_underpaid_premium_hours": 72.63
+  },
+  {
+   "season": "fall",
+   "seed": 3,
+   "method": "ablation_wall_clock",
+   "weeks": 240,
+   "broken_weeks": 61,
+   "clean_exact_rate": 0.9721,
+   "clean_dst_weeks": 44,
+   "clean_dst_exact_rate": 0.8864,
+   "broken_recall": 1.0,
+   "clean_review_rate": 0.0223,
+   "auto_approved": 175,
+   "auto_approved_wrong_rate": 0.0229,
+   "auto_overpaid_premium_hours": 0.0,
+   "auto_underpaid_premium_hours": 4.58
+  },
+  {
+   "season": "fall",
+   "seed": 3,
+   "method": "ablation_no_debounce",
+   "weeks": 240,
+   "broken_weeks": 61,
+   "clean_exact_rate": 0.7039,
+   "clean_dst_weeks": 44,
+   "clean_dst_exact_rate": 0.75,
+   "broken_recall": 0.9836,
+   "clean_review_rate": 0.4358,
+   "auto_approved": 102,
+   "auto_approved_wrong_rate": 0.0294,
+   "auto_overpaid_premium_hours": 13.72,
+   "auto_underpaid_premium_hours": 0.0
+  },
+  {
+   "season": "fall",
+   "seed": 3,
+   "method": "ablation_ignore_kinds",
+   "weeks": 241,
+   "broken_weeks": 61,
+   "clean_exact_rate": 0.9944,
+   "clean_dst_weeks": 44,
+   "clean_dst_exact_rate": 1.0,
+   "broken_recall": 0.9672,
+   "clean_review_rate": 0.0333,
+   "auto_approved": 176,
+   "auto_approved_wrong_rate": 0.0114,
+   "auto_overpaid_premium_hours": 0.0,
+   "auto_underpaid_premium_hours": 12.46
+  },
+  {
+   "season": "spring",
+   "seed": 1,
+   "method": "punchclock",
+   "weeks": 300,
+   "broken_weeks": 73,
+   "clean_exact_rate": 1.0,
+   "clean_dst_weeks": 44,
+   "clean_dst_exact_rate": 1.0,
+   "broken_recall": 1.0,
+   "clean_review_rate": 0.0,
+   "auto_approved": 227,
+   "auto_approved_wrong_rate": 0.0,
+   "auto_overpaid_premium_hours": 0.0,
+   "auto_underpaid_premium_hours": 0.0
+  },
+  {
+   "season": "spring",
+   "seed": 1,
+   "method": "naive_pairs",
+   "weeks": 305,
+   "broken_weeks": 73,
+   "clean_exact_rate": 0.3103,
+   "clean_dst_weeks": 44,
+   "clean_dst_exact_rate": 0.3636,
+   "broken_recall": 0.5205,
+   "clean_review_rate": 0.4612,
+   "auto_approved": 160,
+   "auto_approved_wrong_rate": 0.6625,
+   "auto_overpaid_premium_hours": 8197.57,
+   "auto_underpaid_premium_hours": 48.39
+  },
+  {
+   "season": "spring",
+   "seed": 1,
+   "method": "ablation_wall_clock",
+   "weeks": 300,
+   "broken_weeks": 73,
+   "clean_exact_rate": 0.9648,
+   "clean_dst_weeks": 44,
+   "clean_dst_exact_rate": 0.8182,
+   "broken_recall": 1.0,
+   "clean_review_rate": 0.0,
+   "auto_approved": 227,
+   "auto_approved_wrong_rate": 0.0352,
+   "auto_overpaid_premium_hours": 12.5,
+   "auto_underpaid_premium_hours": 0.0
+  },
+  {
+   "season": "spring",
+   "seed": 1,
+   "method": "ablation_no_debounce",
+   "weeks": 301,
+   "broken_weeks": 73,
+   "clean_exact_rate": 0.7061,
+   "clean_dst_weeks": 44,
+   "clean_dst_exact_rate": 0.7273,
+   "broken_recall": 1.0,
+   "clean_review_rate": 0.4342,
+   "auto_approved": 129,
+   "auto_approved_wrong_rate": 0.0233,
+   "auto_overpaid_premium_hours": 0.88,
+   "auto_underpaid_premium_hours": 5.07
+  },
+  {
+   "season": "spring",
+   "seed": 1,
+   "method": "ablation_ignore_kinds",
+   "weeks": 300,
+   "broken_weeks": 73,
+   "clean_exact_rate": 1.0,
+   "clean_dst_weeks": 44,
+   "clean_dst_exact_rate": 1.0,
+   "broken_recall": 0.9863,
+   "clean_review_rate": 0.0132,
+   "auto_approved": 225,
+   "auto_approved_wrong_rate": 0.0044,
+   "auto_overpaid_premium_hours": 4.43,
+   "auto_underpaid_premium_hours": 0.0
+  },
+  {
+   "season": "spring",
+   "seed": 2,
+   "method": "punchclock",
+   "weeks": 301,
+   "broken_weeks": 99,
+   "clean_exact_rate": 0.995,
+   "clean_dst_weeks": 41,
+   "clean_dst_exact_rate": 1.0,
+   "broken_recall": 0.9798,
+   "clean_review_rate": 0.0099,
+   "auto_approved": 202,
+   "auto_approved_wrong_rate": 0.0099,
+   "auto_overpaid_premium_hours": 0.0,
+   "auto_underpaid_premium_hours": 11.73
+  },
+  {
+   "season": "spring",
+   "seed": 2,
+   "method": "naive_pairs",
+   "weeks": 311,
+   "broken_weeks": 99,
+   "clean_exact_rate": 0.2264,
+   "clean_dst_weeks": 41,
+   "clean_dst_exact_rate": 0.3171,
+   "broken_recall": 0.4848,
+   "clean_review_rate": 0.434,
+   "auto_approved": 171,
+   "auto_approved_wrong_rate": 0.7602,
+   "auto_overpaid_premium_hours": 10433.25,
+   "auto_underpaid_premium_hours": 30.27
+  },
+  {
+   "season": "spring",
+   "seed": 2,
+   "method": "ablation_wall_clock",
+   "weeks": 301,
+   "broken_weeks": 99,
+   "clean_exact_rate": 0.9653,
+   "clean_dst_weeks": 41,
+   "clean_dst_exact_rate": 0.8537,
+   "broken_recall": 0.9798,
+   "clean_review_rate": 0.0099,
+   "auto_approved": 202,
+   "auto_approved_wrong_rate": 0.0396,
+   "auto_overpaid_premium_hours": 9.5,
+   "auto_underpaid_premium_hours": 11.73
+  },
+  {
+   "season": "spring",
+   "seed": 2,
+   "method": "ablation_no_debounce",
+   "weeks": 301,
+   "broken_weeks": 99,
+   "clean_exact_rate": 0.7129,
+   "clean_dst_weeks": 41,
+   "clean_dst_exact_rate": 0.7561,
+   "broken_recall": 0.9697,
+   "clean_review_rate": 0.4356,
+   "auto_approved": 117,
+   "auto_approved_wrong_rate": 0.0427,
+   "auto_overpaid_premium_hours": 19.02,
+   "auto_underpaid_premium_hours": 23.88
+  },
+  {
+   "season": "spring",
+   "seed": 2,
+   "method": "ablation_ignore_kinds",
+   "weeks": 301,
+   "broken_weeks": 99,
+   "clean_exact_rate": 0.9851,
+   "clean_dst_weeks": 41,
+   "clean_dst_exact_rate": 1.0,
+   "broken_recall": 0.9192,
+   "clean_review_rate": 0.0198,
+   "auto_approved": 206,
+   "auto_approved_wrong_rate": 0.0388,
+   "auto_overpaid_premium_hours": 24.04,
+   "auto_underpaid_premium_hours": 29.37
+  },
+  {
+   "season": "spring",
+   "seed": 3,
+   "method": "punchclock",
+   "weeks": 300,
+   "broken_weeks": 74,
+   "clean_exact_rate": 1.0,
+   "clean_dst_weeks": 45,
+   "clean_dst_exact_rate": 1.0,
+   "broken_recall": 0.9865,
+   "clean_review_rate": 0.0088,
+   "auto_approved": 225,
+   "auto_approved_wrong_rate": 0.0044,
+   "auto_overpaid_premium_hours": 9.26,
+   "auto_underpaid_premium_hours": 0.0
+  },
+  {
+   "season": "spring",
+   "seed": 3,
+   "method": "naive_pairs",
+   "weeks": 309,
+   "broken_weeks": 74,
+   "clean_exact_rate": 0.2213,
+   "clean_dst_weeks": 45,
+   "clean_dst_exact_rate": 0.3111,
+   "broken_recall": 0.527,
+   "clean_review_rate": 0.4213,
+   "auto_approved": 171,
+   "auto_approved_wrong_rate": 0.731,
+   "auto_overpaid_premium_hours": 9288.77,
+   "auto_underpaid_premium_hours": 96.27
+  },
+  {
+   "season": "spring",
+   "seed": 3,
+   "method": "ablation_wall_clock",
+   "weeks": 300,
+   "broken_weeks": 74,
+   "clean_exact_rate": 0.9646,
+   "clean_dst_weeks": 45,
+   "clean_dst_exact_rate": 0.8222,
+   "broken_recall": 0.9865,
+   "clean_review_rate": 0.0088,
+   "auto_approved": 225,
+   "auto_approved_wrong_rate": 0.04,
+   "auto_overpaid_premium_hours": 21.76,
+   "auto_underpaid_premium_hours": 0.0
+  },
+  {
+   "season": "spring",
+   "seed": 3,
+   "method": "ablation_no_debounce",
+   "weeks": 300,
+   "broken_weeks": 74,
+   "clean_exact_rate": 0.7035,
+   "clean_dst_weeks": 45,
+   "clean_dst_exact_rate": 0.7556,
+   "broken_recall": 1.0,
+   "clean_review_rate": 0.4602,
+   "auto_approved": 122,
+   "auto_approved_wrong_rate": 0.0,
+   "auto_overpaid_premium_hours": 0.0,
+   "auto_underpaid_premium_hours": 0.0
+  },
+  {
+   "season": "spring",
+   "seed": 3,
+   "method": "ablation_ignore_kinds",
+   "weeks": 300,
+   "broken_weeks": 74,
+   "clean_exact_rate": 0.9867,
+   "clean_dst_weeks": 45,
+   "clean_dst_exact_rate": 1.0,
+   "broken_recall": 0.9459,
+   "clean_review_rate": 0.0177,
+   "auto_approved": 226,
+   "auto_approved_wrong_rate": 0.0177,
+   "auto_overpaid_premium_hours": 9.26,
+   "auto_underpaid_premium_hours": 15.38
+  }
+ ],
+ "summary": {
+  "punchclock": {
+   "clean_exact_rate": {
+    "mean": 0.9963,
+    "min": 0.9886,
+    "max": 1.0
+   },
+   "clean_dst_exact_rate": {
+    "mean": 0.9888,
+    "min": 0.9556,
+    "max": 1.0
+   },
+   "broken_recall": {
+    "mean": 0.9918,
+    "min": 0.9798,
+    "max": 1.0
+   },
+   "clean_review_rate": {
+    "mean": 0.0144,
+    "min": 0.0,
+    "max": 0.0279
+   },
+   "auto_approved_wrong_rate": {
+    "mean": 0.0034,
+    "min": 0.0,
+    "max": 0.0099
+   },
+   "auto_overpaid_premium_hours": {
+    "mean": 1.5433,
+    "min": 0.0,
+    "max": 9.26
+   },
+   "auto_underpaid_premium_hours": {
+    "mean": 3.5467,
+    "min": 0.0,
+    "max": 11.73
+   }
+  },
+  "naive_pairs": {
+   "clean_exact_rate": {
+    "mean": 0.2524,
+    "min": 0.2213,
+    "max": 0.3103
+   },
+   "clean_dst_exact_rate": {
+    "mean": 0.346,
+    "min": 0.2889,
+    "max": 0.4318
+   },
+   "broken_recall": {
+    "mean": 0.5259,
+    "min": 0.4848,
+    "max": 0.5938
+   },
+   "clean_review_rate": {
+    "mean": 0.4381,
+    "min": 0.4162,
+    "max": 0.4612
+   },
+   "auto_approved_wrong_rate": {
+    "mean": 0.724,
+    "min": 0.6625,
+    "max": 0.7734
+   },
+   "auto_overpaid_premium_hours": {
+    "mean": 8002.1533,
+    "min": 5940.58,
+    "max": 10433.25
+   },
+   "auto_underpaid_premium_hours": {
+    "mean": 54.3617,
+    "min": 30.27,
+    "max": 96.27
+   }
+  },
+  "ablation_wall_clock": {
+   "clean_exact_rate": {
+    "mean": 0.9606,
+    "min": 0.9364,
+    "max": 0.9721
+   },
+   "clean_dst_exact_rate": {
+    "mean": 0.8291,
+    "min": 0.75,
+    "max": 0.8864
+   },
+   "broken_recall": {
+    "mean": 0.9918,
+    "min": 0.9798,
+    "max": 1.0
+   },
+   "clean_review_rate": {
+    "mean": 0.0106,
+    "min": 0.0,
+    "max": 0.0223
+   },
+   "auto_approved_wrong_rate": {
+    "mean": 0.0384,
+    "min": 0.0229,
+    "max": 0.0581
+   },
+   "auto_overpaid_premium_hours": {
+    "mean": 7.2933,
+    "min": 0.0,
+    "max": 21.76
+   },
+   "auto_underpaid_premium_hours": {
+    "mean": 8.1767,
+    "min": 0.0,
+    "max": 17.55
+   }
+  },
+  "ablation_no_debounce": {
+   "clean_exact_rate": {
+    "mean": 0.707,
+    "min": 0.6932,
+    "max": 0.7225
+   },
+   "clean_dst_exact_rate": {
+    "mean": 0.6966,
+    "min": 0.5682,
+    "max": 0.7561
+   },
+   "broken_recall": {
+    "mean": 0.9871,
+    "min": 0.9697,
+    "max": 1.0
+   },
+   "clean_review_rate": {
+    "mean": 0.4472,
+    "min": 0.4342,
+    "max": 0.474
+   },
+   "auto_approved_wrong_rate": {
+    "mean": 0.0229,
+    "min": 0.0,
+    "max": 0.0427
+   },
+   "auto_overpaid_premium_hours": {
+    "mean": 5.745,
+    "min": 0.0,
+    "max": 19.02
+   },
+   "auto_underpaid_premium_hours": {
+    "mean": 8.7483,
+    "min": 0.0,
+    "max": 23.88
+   }
+  },
+  "ablation_ignore_kinds": {
+   "clean_exact_rate": {
+    "mean": 0.9886,
+    "min": 0.9827,
+    "max": 1.0
+   },
+   "clean_dst_exact_rate": {
+    "mean": 0.9888,
+    "min": 0.9556,
+    "max": 1.0
+   },
+   "broken_recall": {
+    "mean": 0.9595,
+    "min": 0.9192,
+    "max": 0.9863
+   },
+   "clean_review_rate": {
+    "mean": 0.0255,
+    "min": 0.0132,
+    "max": 0.0398
+   },
+   "auto_approved_wrong_rate": {
+    "mean": 0.0159,
+    "min": 0.0044,
+    "max": 0.0388
+   },
+   "auto_overpaid_premium_hours": {
+    "mean": 6.4433,
+    "min": 0.0,
+    "max": 24.04
+   },
+   "auto_underpaid_premium_hours": {
+    "mean": 12.7033,
+    "min": 0.0,
+    "max": 29.37
+   }
+  }
+ }
+}

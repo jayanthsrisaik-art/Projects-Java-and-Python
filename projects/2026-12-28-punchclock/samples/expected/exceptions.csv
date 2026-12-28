@@ -1,0 +1,2 @@
+employee_id,kind,local_time,utc,source,line,detail
+E02,missing_out,2026-10-28 08:00:00-0500,2026-10-28T13:00:00+00:00,badge,30,IN followed by another IN

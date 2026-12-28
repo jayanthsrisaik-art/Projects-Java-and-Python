@@ -1,0 +1,19 @@
+[project]
+name = "punchclock"
+version = "0.1.0"
+description = "Timeclock punches -> DST-correct shifts, exceptions and overtime timesheets"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest==8.3.4"]
+
+[project.scripts]
+punchclock = "punchclock.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["punchclock"]
