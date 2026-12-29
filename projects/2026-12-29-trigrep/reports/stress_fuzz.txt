@@ -1,0 +1,1 @@
+patterns=124101 pairs=12399300 re_matches=5264976 filtered_out=3255075 unsound=0 skipped_slow_re=108

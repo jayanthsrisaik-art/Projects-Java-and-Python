@@ -1,0 +1,47 @@
+$ trigrep search deadline exceeded
+api/payments.ts:3:  if (!res.ok) throw new Error("deadline exceeded");
+docs/README.md:3:Retries on "deadline exceeded" up to 3 times.
+[exit 0]
+
+$ trigrep search -i deadline exceeded
+api/payments.ts:3:  if (!res.ok) throw new Error("deadline exceeded");
+docs/README.md:3:Retries on "deadline exceeded" up to 3 times.
+jobs/reconcile.go:12:	return errors.New("Deadline Exceeded")
+[exit 0]
+
+$ trigrep search TODO|FIXME
+api/orders.py:7:    # TODO(sam): cache negative lookups
+api/orders.py:15:    # FIXME: refund is not idempotent yet
+api/payments.ts:8:  // TODO: add retry with backoff
+[exit 0]
+
+$ trigrep search (refund|fetch)_?[Pp]ayment\(
+api/orders.py:16:    return refund_payment(order_id, timeout_ms=3000)
+api/payments.ts:1:export async function fetchPayment(paymentId: string): Promise<Payment> {
+api/payments.ts:7:export async function refundPayment(paymentId: string): Promise<Refund> {
+[exit 0]
+
+$ trigrep search /api/v[12]/\w+/
+api/payments.ts:2:  const res = await fetch(`/api/v2/payments/${paymentId}`);
+api/payments.ts:9:  const res = await fetch(`/api/v1/refunds/${paymentId}`, { method: "POST" });
+[exit 0]
+
+$ trigrep search UPDATE (ledger|audit) SET
+jobs/reconcile.go:9:	if err := db.ExecContext(ctx, "UPDATE ledger SET status = $1 WHERE id = $2", id); err != nil {
+[exit 0]
+
+$ trigrep search [A-Z]+_TIMEOUT_MS=\d+
+docs/README.md:4:Set `PAYMENT_TIMEOUT_MS=2000` in production.
+[exit 0]
+
+$ trigrep search -i straße
+docs/README.md:5:Localized strings: Straße, café, ſtrasse.
+[exit 0]
+
+$ trigrep search -i -l STRASSE|order_id
+api/orders.py
+docs/README.md
+[exit 0]
+
+$ trigrep search this_does_not_exist
+[exit 1]

@@ -1,0 +1,11 @@
+# One query per line: "<flags> <pattern>", flags "-" for none or comma-separated (e.g. -i,-l).
+- deadline exceeded
+-i deadline exceeded
+- TODO|FIXME
+- (refund|fetch)_?[Pp]ayment\(
+- /api/v[12]/\w+/
+- UPDATE (ledger|audit) SET
+- [A-Z]+_TIMEOUT_MS=\d+
+-i straße
+-i,-l STRASSE|order_id
+- this_does_not_exist

@@ -1,0 +1,19 @@
+[project]
+name = "trigrep"
+version = "0.1.0"
+description = "Trigram-indexed regex code search that is never wrong: sound regex-to-trigram planning, incremental binary index, stale-safe verification"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+
+[project.scripts]
+trigrep = "trigrep.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["trigrep"]
