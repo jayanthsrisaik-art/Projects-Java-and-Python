@@ -1,0 +1,19 @@
+[project]
+name = "mrrbridge"
+version = "0.1.0"
+description = "Monthly MRR bridge (new, expansion, contraction, churn, reactivation, FX) from a messy subscription event log, in SQL with a Python reference engine"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=8.3,<10"]
+
+[project.scripts]
+mrrbridge = "mrrbridge.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["mrrbridge"]

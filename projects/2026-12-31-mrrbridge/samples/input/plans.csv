@@ -1,0 +1,4 @@
+plan_id,billing_period,list_price,currency
+basic_m,month,50.00,USD
+team_y,year,1200.00,USD
+euro_m,month,40.00,EUR

@@ -1,0 +1,8 @@
+row,event_id,reason
+6,ev05,superseded_duplicate
+15,ev13,subscription_customer_conflict
+16,ev14,subscription_customer_conflict
+17,ev15,bad_effective_date
+18,ev16,unknown_plan
+19,ev17,bad_quantity
+20,ev18,bad_event_type
