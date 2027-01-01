@@ -1,0 +1,103 @@
+{
+ "about": "Two phones edit offline; ben's clock is 2 minutes slow. Run: python -m cartsync materialize samples/two_phones_offline.json",
+ "ops": [
+  {
+   "id": "ana:1",
+   "item": "ana:1",
+   "hlc": "001767258000000-00000-ana",
+   "kind": "set",
+   "field": "name",
+   "value": "milk"
+  },
+  {
+   "id": "ana:2",
+   "item": "ana:1",
+   "hlc": "001767258000000-00001-ana",
+   "kind": "add",
+   "delta": 1
+  },
+  {
+   "id": "ana:3",
+   "item": "ana:2",
+   "hlc": "001767258000000-00002-ana",
+   "kind": "set",
+   "field": "name",
+   "value": "eggs"
+  },
+  {
+   "id": "ana:4",
+   "item": "ana:2",
+   "hlc": "001767258000000-00003-ana",
+   "kind": "add",
+   "delta": 1
+  },
+  {
+   "id": "ana:5",
+   "item": "ana:1",
+   "hlc": "001767258300000-00000-ana",
+   "kind": "add",
+   "delta": 1
+  },
+  {
+   "id": "ben:1",
+   "item": "ana:1",
+   "hlc": "001767258180000-00000-ben",
+   "kind": "add",
+   "delta": 1
+  },
+  {
+   "id": "ben:2",
+   "item": "ana:2",
+   "hlc": "001767258180000-00001-ben",
+   "kind": "set",
+   "field": "name",
+   "value": "eggs (x12)"
+  },
+  {
+   "id": "ana:6",
+   "item": "ana:2",
+   "hlc": "001767258301000-00000-ana",
+   "kind": "set",
+   "field": "note",
+   "value": "free range"
+  },
+  {
+   "id": "ana:7",
+   "item": "ana:2",
+   "hlc": "001767258301000-00001-ana",
+   "kind": "set",
+   "field": "checked",
+   "value": true
+  },
+  {
+   "id": "ben:3",
+   "item": "ben:1",
+   "hlc": "001767258181000-00000-ben",
+   "kind": "set",
+   "field": "name",
+   "value": "coffee"
+  },
+  {
+   "id": "ben:4",
+   "item": "ben:1",
+   "hlc": "001767258181000-00001-ben",
+   "kind": "add",
+   "delta": 1
+  },
+  {
+   "id": "ana:8",
+   "item": "ana:1",
+   "hlc": "001767258421000-00000-ana",
+   "kind": "set",
+   "field": "deleted",
+   "value": true
+  },
+  {
+   "id": "ben:5",
+   "item": "ana:1",
+   "hlc": "001767258481000-00000-ben",
+   "kind": "add",
+   "delta": 1
+  }
+ ]
+}

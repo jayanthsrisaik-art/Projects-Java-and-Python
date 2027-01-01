@@ -1,0 +1,492 @@
+{
+ "about": "Shared merge test vectors: every permutation of ops must give `expected` (Python and TypeScript).",
+ "cases": [
+  {
+   "name": "concurrent increments add up",
+   "ops": [
+    {
+     "id": "a:1",
+     "item": "a:1",
+     "hlc": "000000000001000-00000-a",
+     "kind": "set",
+     "field": "name",
+     "value": "milk"
+    },
+    {
+     "id": "a:2",
+     "item": "a:1",
+     "hlc": "000000000001000-00001-a",
+     "kind": "add",
+     "delta": 1
+    },
+    {
+     "id": "b:1",
+     "item": "a:1",
+     "hlc": "000000000002000-00000-b",
+     "kind": "add",
+     "delta": 1
+    },
+    {
+     "id": "c:1",
+     "item": "a:1",
+     "hlc": "000000000002000-00000-c",
+     "kind": "add",
+     "delta": 2
+    }
+   ],
+   "expected": [
+    {
+     "id": "a:1",
+     "name": "milk",
+     "note": "",
+     "qty": 4,
+     "checked": false
+    }
+   ]
+  },
+  {
+   "name": "same physical time and counter: higher node id wins",
+   "ops": [
+    {
+     "id": "a:1",
+     "item": "a:1",
+     "hlc": "000000000001000-00000-a",
+     "kind": "set",
+     "field": "name",
+     "value": "eggs"
+    },
+    {
+     "id": "a:2",
+     "item": "a:1",
+     "hlc": "000000000005000-00000-a",
+     "kind": "set",
+     "field": "name",
+     "value": "eggs (x6)"
+    },
+    {
+     "id": "b:1",
+     "item": "a:1",
+     "hlc": "000000000005000-00000-b",
+     "kind": "set",
+     "field": "name",
+     "value": "eggs (x12)"
+    }
+   ],
+   "expected": [
+    {
+     "id": "a:1",
+     "name": "eggs (x12)",
+     "note": "",
+     "qty": 0,
+     "checked": false
+    }
+   ]
+  },
+  {
+   "name": "counter orders events in the same millisecond",
+   "ops": [
+    {
+     "id": "b:1",
+     "item": "b:1",
+     "hlc": "000000000001000-00000-b",
+     "kind": "set",
+     "field": "name",
+     "value": "tea"
+    },
+    {
+     "id": "b:2",
+     "item": "b:1",
+     "hlc": "000000000007000-00001-b",
+     "kind": "set",
+     "field": "note",
+     "value": "green"
+    },
+    {
+     "id": "a:1",
+     "item": "b:1",
+     "hlc": "000000000007000-00000-a",
+     "kind": "set",
+     "field": "note",
+     "value": "black"
+    }
+   ],
+   "expected": [
+    {
+     "id": "b:1",
+     "name": "tea",
+     "note": "green",
+     "qty": 0,
+     "checked": false
+    }
+   ]
+  },
+  {
+   "name": "rename stamped after a delete brings the item back",
+   "ops": [
+    {
+     "id": "a:1",
+     "item": "a:1",
+     "hlc": "000000000001000-00000-a",
+     "kind": "set",
+     "field": "name",
+     "value": "bread"
+    },
+    {
+     "id": "a:2",
+     "item": "a:1",
+     "hlc": "000000000001000-00001-a",
+     "kind": "add",
+     "delta": 1
+    },
+    {
+     "id": "b:1",
+     "item": "a:1",
+     "hlc": "000000000003000-00000-b",
+     "kind": "set",
+     "field": "deleted",
+     "value": true
+    },
+    {
+     "id": "c:1",
+     "item": "a:1",
+     "hlc": "000000000004000-00000-c",
+     "kind": "set",
+     "field": "name",
+     "value": "bread (rye)"
+    }
+   ],
+   "expected": [
+    {
+     "id": "a:1",
+     "name": "bread (rye)",
+     "note": "",
+     "qty": 1,
+     "checked": false
+    }
+   ]
+  },
+  {
+   "name": "ticking off after a delete does not bring it back",
+   "ops": [
+    {
+     "id": "a:1",
+     "item": "a:1",
+     "hlc": "000000000001000-00000-a",
+     "kind": "set",
+     "field": "name",
+     "value": "bread"
+    },
+    {
+     "id": "b:1",
+     "item": "a:1",
+     "hlc": "000000000003000-00000-b",
+     "kind": "set",
+     "field": "deleted",
+     "value": true
+    },
+    {
+     "id": "c:1",
+     "item": "a:1",
+     "hlc": "000000000004000-00000-c",
+     "kind": "set",
+     "field": "checked",
+     "value": true
+    }
+   ],
+   "expected": []
+  },
+  {
+   "name": "edits older than the delete stay deleted",
+   "ops": [
+    {
+     "id": "a:1",
+     "item": "a:1",
+     "hlc": "000000000001000-00000-a",
+     "kind": "set",
+     "field": "name",
+     "value": "rice"
+    },
+    {
+     "id": "c:1",
+     "item": "a:1",
+     "hlc": "000000000002000-00000-c",
+     "kind": "add",
+     "delta": 1
+    },
+    {
+     "id": "b:1",
+     "item": "a:1",
+     "hlc": "000000000003000-00000-b",
+     "kind": "set",
+     "field": "deleted",
+     "value": true
+    }
+   ],
+   "expected": []
+  },
+  {
+   "name": "quantity tap after a delete brings it back with the full count",
+   "ops": [
+    {
+     "id": "a:1",
+     "item": "a:1",
+     "hlc": "000000000001000-00000-a",
+     "kind": "set",
+     "field": "name",
+     "value": "oats"
+    },
+    {
+     "id": "b:1",
+     "item": "a:1",
+     "hlc": "000000000002000-00000-b",
+     "kind": "add",
+     "delta": 1
+    },
+    {
+     "id": "b:2",
+     "item": "a:1",
+     "hlc": "000000000003000-00000-b",
+     "kind": "set",
+     "field": "deleted",
+     "value": true
+    },
+    {
+     "id": "c:1",
+     "item": "a:1",
+     "hlc": "000000000004000-00000-c",
+     "kind": "add",
+     "delta": 1
+    }
+   ],
+   "expected": [
+    {
+     "id": "a:1",
+     "name": "oats",
+     "note": "",
+     "qty": 2,
+     "checked": false
+    }
+   ]
+  },
+  {
+   "name": "duplicate op ids count once",
+   "ops": [
+    {
+     "id": "a:1",
+     "item": "a:1",
+     "hlc": "000000000001000-00000-a",
+     "kind": "set",
+     "field": "name",
+     "value": "apples"
+    },
+    {
+     "id": "a:2",
+     "item": "a:1",
+     "hlc": "000000000001000-00001-a",
+     "kind": "add",
+     "delta": 1
+    },
+    {
+     "id": "b:1",
+     "item": "a:1",
+     "hlc": "000000000002000-00000-b",
+     "kind": "add",
+     "delta": 1
+    },
+    {
+     "id": "b:1",
+     "item": "a:1",
+     "hlc": "000000000002000-00000-b",
+     "kind": "add",
+     "delta": 1
+    },
+    {
+     "id": "b:1",
+     "item": "a:1",
+     "hlc": "000000000002000-00000-b",
+     "kind": "add",
+     "delta": 1
+    }
+   ],
+   "expected": [
+    {
+     "id": "a:1",
+     "name": "apples",
+     "note": "",
+     "qty": 2,
+     "checked": false
+    }
+   ]
+  },
+  {
+   "name": "item is hidden until its name arrives",
+   "ops": [
+    {
+     "id": "b:1",
+     "item": "a:7",
+     "hlc": "000000000002000-00000-b",
+     "kind": "add",
+     "delta": 1
+    },
+    {
+     "id": "b:2",
+     "item": "a:7",
+     "hlc": "000000000002100-00000-b",
+     "kind": "set",
+     "field": "note",
+     "value": "ripe"
+    }
+   ],
+   "expected": []
+  },
+  {
+   "name": "quantity is shown clamped at zero",
+   "ops": [
+    {
+     "id": "a:1",
+     "item": "a:1",
+     "hlc": "000000000001000-00000-a",
+     "kind": "set",
+     "field": "name",
+     "value": "lemons"
+    },
+    {
+     "id": "a:2",
+     "item": "a:1",
+     "hlc": "000000000001000-00001-a",
+     "kind": "add",
+     "delta": 1
+    },
+    {
+     "id": "b:1",
+     "item": "a:1",
+     "hlc": "000000000002000-00000-b",
+     "kind": "add",
+     "delta": -1
+    },
+    {
+     "id": "c:1",
+     "item": "a:1",
+     "hlc": "000000000002000-00000-c",
+     "kind": "add",
+     "delta": -1
+    }
+   ],
+   "expected": [
+    {
+     "id": "a:1",
+     "name": "lemons",
+     "note": "",
+     "qty": 0,
+     "checked": false
+    }
+   ]
+  },
+  {
+   "name": "items sorted by first stamp, then id",
+   "ops": [
+    {
+     "id": "b:1",
+     "item": "b:1",
+     "hlc": "000000000003000-00000-b",
+     "kind": "set",
+     "field": "name",
+     "value": "pasta"
+    },
+    {
+     "id": "a:1",
+     "item": "a:1",
+     "hlc": "000000000002000-00000-a",
+     "kind": "set",
+     "field": "name",
+     "value": "cheese"
+    },
+    {
+     "id": "a:2",
+     "item": "a:1",
+     "hlc": "000000000009000-00000-a",
+     "kind": "set",
+     "field": "checked",
+     "value": true
+    },
+    {
+     "id": "c:1",
+     "item": "c:1",
+     "hlc": "000000000002000-00000-c",
+     "kind": "set",
+     "field": "name",
+     "value": "butter"
+    }
+   ],
+   "expected": [
+    {
+     "id": "a:1",
+     "name": "cheese",
+     "note": "",
+     "qty": 0,
+     "checked": true
+    },
+    {
+     "id": "c:1",
+     "name": "butter",
+     "note": "",
+     "qty": 0,
+     "checked": false
+    },
+    {
+     "id": "b:1",
+     "name": "pasta",
+     "note": "",
+     "qty": 0,
+     "checked": false
+    }
+   ]
+  },
+  {
+   "name": "fields merge independently",
+   "ops": [
+    {
+     "id": "a:1",
+     "item": "a:1",
+     "hlc": "000000000001000-00000-a",
+     "kind": "set",
+     "field": "name",
+     "value": "coffee"
+    },
+    {
+     "id": "a:2",
+     "item": "a:1",
+     "hlc": "000000000002000-00000-a",
+     "kind": "set",
+     "field": "checked",
+     "value": true
+    },
+    {
+     "id": "b:1",
+     "item": "a:1",
+     "hlc": "000000000002500-00000-b",
+     "kind": "set",
+     "field": "checked",
+     "value": false
+    },
+    {
+     "id": "a:3",
+     "item": "a:1",
+     "hlc": "000000000002400-00000-a",
+     "kind": "set",
+     "field": "note",
+     "value": "beans"
+    }
+   ],
+   "expected": [
+    {
+     "id": "a:1",
+     "name": "coffee",
+     "note": "beans",
+     "qty": 0,
+     "checked": false
+    }
+   ]
+  }
+ ]
+}

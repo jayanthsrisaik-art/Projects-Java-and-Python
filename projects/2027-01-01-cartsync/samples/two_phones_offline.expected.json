@@ -1,0 +1,23 @@
+[
+  {
+    "id": "ana:1",
+    "name": "milk",
+    "note": "",
+    "qty": 4,
+    "checked": false
+  },
+  {
+    "id": "ana:2",
+    "name": "eggs (x12)",
+    "note": "free range",
+    "qty": 1,
+    "checked": true
+  },
+  {
+    "id": "ben:1",
+    "name": "coffee",
+    "note": "",
+    "qty": 1,
+    "checked": false
+  }
+]

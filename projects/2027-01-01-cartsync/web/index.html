@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>cartsync</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1><span class="brand">cartsync</span> <span id="title"></span></h1>
+    </header>
+    <section id="setup" hidden>
+      <p>Shared shopping lists that keep working without signal. Edits made offline on several phones merge when they reconnect.</p>
+      <form id="create"><input id="list-title" placeholder="List name, e.g. Weekend shop" maxlength="100"><button>Create list</button></form>
+    </section>
+    <section id="app" hidden>
+      <div class="status">
+        <span id="net"></span>
+        <span id="pending" data-count="0"></span>
+        <span id="last"></span>
+        <button id="offline" type="button">Work offline</button>
+      </div>
+      <p id="dropped" class="warn" hidden></p>
+      <form id="add"><input id="new-name" placeholder="Add an item" maxlength="200" autocomplete="off"><button>Add</button></form>
+      <ul id="items"></ul>
+      <p id="empty" class="muted">Nothing on the list yet.</p>
+      <footer>
+        <button id="clear" type="button">Remove ticked items</button>
+        <p class="muted">Share this link: <code id="share"></code></p>
+      </footer>
+    </section>
+  </main>
+  <script type="module" src="/dist/src/app.js"></script>
+</body>
+</html>
