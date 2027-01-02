@@ -1,0 +1,8 @@
+{
+  "name": "cheap_model",
+  "system": "You are a careful assistant. Answer exactly in the format the user asks for.",
+  "prompt_template": "{input}",
+  "model": "claude-haiku-5-5",
+  "effort": "low",
+  "mock": {"skill": 1.0, "interaction_sd": 0.6, "format_noise": 0.3, "seed": 33}
+}

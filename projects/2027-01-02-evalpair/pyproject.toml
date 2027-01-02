@@ -1,0 +1,20 @@
+[project]
+name = "evalpair"
+version = "0.1.0"
+description = "Paired, case-clustered statistics for comparing two LLM prompt/model variants on an eval set"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7.4,<10"]
+anthropic = ["anthropic>=0.70"]
+
+[project.scripts]
+evalpair = "evalpair.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["evalpair"]

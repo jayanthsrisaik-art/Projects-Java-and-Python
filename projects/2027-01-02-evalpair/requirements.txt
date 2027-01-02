@@ -1,0 +1,4 @@
+# Core package: Python 3.10+ standard library only.
+pytest>=7.4,<10
+# Optional, only for `--backend anthropic`:
+# anthropic>=0.70

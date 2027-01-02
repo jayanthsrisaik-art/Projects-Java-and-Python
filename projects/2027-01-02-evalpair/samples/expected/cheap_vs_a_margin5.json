@@ -1,0 +1,320 @@
+{
+  "alpha": 0.05,
+  "buckets": {
+    "both_pass": [
+      "extract-01",
+      "math-03",
+      "math-13",
+      "math-14",
+      "route-01",
+      "route-02",
+      "route-12",
+      "route-14"
+    ],
+    "fix": [
+      "list-12"
+    ],
+    "regression": [
+      "date-00",
+      "math-06",
+      "route-00"
+    ],
+    "shift_down": [
+      "extract-06",
+      "extract-07",
+      "list-06",
+      "route-03",
+      "route-05",
+      "route-10"
+    ],
+    "shift_up": [
+      "date-01",
+      "date-03",
+      "date-04",
+      "date-13",
+      "date-14",
+      "date-15",
+      "extract-08",
+      "extract-10",
+      "extract-13",
+      "list-13",
+      "math-01",
+      "math-02",
+      "math-05",
+      "math-07",
+      "route-04"
+    ],
+    "similar": [
+      "date-02",
+      "date-05",
+      "date-06",
+      "date-07",
+      "date-08",
+      "date-09",
+      "date-10",
+      "date-11",
+      "date-12",
+      "extract-00",
+      "extract-02",
+      "extract-03",
+      "extract-04",
+      "extract-05",
+      "extract-09",
+      "extract-11",
+      "extract-12",
+      "extract-14",
+      "extract-15",
+      "list-00",
+      "list-01",
+      "list-02",
+      "list-03",
+      "list-04",
+      "list-05",
+      "list-07",
+      "list-08",
+      "list-09",
+      "list-10",
+      "list-11",
+      "list-14",
+      "list-15",
+      "math-00",
+      "math-04",
+      "math-08",
+      "math-09",
+      "math-10",
+      "math-11",
+      "math-12",
+      "math-15",
+      "route-06",
+      "route-07",
+      "route-08",
+      "route-09",
+      "route-11",
+      "route-13",
+      "route-15"
+    ]
+  },
+  "by_tag": {
+    "classification": {
+      "ci": [
+        -0.2875,
+        0.0375
+      ],
+      "diff": -0.125,
+      "n_cases": 16,
+      "p": 0.189453,
+      "p_holm": 0.947266,
+      "rate_a": 0.8,
+      "rate_b": 0.675
+    },
+    "dates": {
+      "ci": [
+        -0.1375,
+        0.2
+      ],
+      "diff": 0.0375,
+      "n_cases": 16,
+      "p": 0.780518,
+      "p_holm": 1.0,
+      "rate_a": 0.65,
+      "rate_b": 0.6875
+    },
+    "extraction": {
+      "ci": [
+        -0.1503,
+        0.1625
+      ],
+      "diff": 0.0,
+      "n_cases": 16,
+      "p": 1.0,
+      "p_holm": 1.0,
+      "rate_a": 0.675,
+      "rate_b": 0.675
+    },
+    "lists": {
+      "ci": [
+        -0.0503,
+        0.225
+      ],
+      "diff": 0.075,
+      "n_cases": 16,
+      "p": 0.42334,
+      "p_holm": 1.0,
+      "rate_a": 0.7125,
+      "rate_b": 0.7875
+    },
+    "math": {
+      "ci": [
+        -0.0875,
+        0.225
+      ],
+      "diff": 0.075,
+      "n_cases": 16,
+      "p": 0.464844,
+      "p_holm": 1.0,
+      "rate_a": 0.75,
+      "rate_b": 0.825
+    }
+  },
+  "cases_needed_for_mde": {
+    "cases": 345,
+    "mde": 0.05
+  },
+  "ci": [
+    -0.0575,
+    0.0825
+  ],
+  "diff": 0.0125,
+  "discordant_cases": 65,
+  "flaky_cases": {
+    "A": [
+      "date-00",
+      "date-01",
+      "date-03",
+      "date-04",
+      "date-05",
+      "date-06",
+      "date-07",
+      "date-08",
+      "date-09",
+      "date-10",
+      "date-11",
+      "date-12",
+      "date-13",
+      "date-14",
+      "date-15",
+      "extract-03",
+      "extract-04",
+      "extract-05",
+      "extract-06",
+      "extract-08",
+      "extract-12",
+      "extract-14",
+      "list-00",
+      "list-02",
+      "list-04",
+      "list-07",
+      "list-08",
+      "list-09",
+      "list-10",
+      "list-11",
+      "list-14",
+      "list-15",
+      "math-00",
+      "math-01",
+      "math-02",
+      "math-04",
+      "math-05",
+      "math-06",
+      "math-07",
+      "math-09",
+      "math-11",
+      "math-12",
+      "math-15",
+      "route-00",
+      "route-03",
+      "route-04",
+      "route-06",
+      "route-07",
+      "route-08",
+      "route-10",
+      "route-11",
+      "route-13",
+      "route-15"
+    ],
+    "B": [
+      "date-00",
+      "date-02",
+      "date-03",
+      "date-05",
+      "date-07",
+      "date-08",
+      "date-09",
+      "date-10",
+      "date-11",
+      "date-12",
+      "extract-00",
+      "extract-02",
+      "extract-03",
+      "extract-04",
+      "extract-05",
+      "extract-07",
+      "extract-09",
+      "extract-10",
+      "extract-11",
+      "extract-13",
+      "extract-14",
+      "extract-15",
+      "list-00",
+      "list-01",
+      "list-02",
+      "list-03",
+      "list-05",
+      "list-06",
+      "list-09",
+      "list-12",
+      "list-13",
+      "list-14",
+      "list-15",
+      "math-00",
+      "math-04",
+      "math-06",
+      "math-08",
+      "math-09",
+      "math-10",
+      "math-12",
+      "math-15",
+      "route-00",
+      "route-03",
+      "route-05",
+      "route-06",
+      "route-08",
+      "route-09",
+      "route-10",
+      "route-11",
+      "route-13"
+    ]
+  },
+  "margin": 0.05,
+  "missing_cases": {},
+  "n_cases": 80,
+  "naive_pooled": {
+    "ci": [
+      -0.0495,
+      0.0745
+    ],
+    "diff": 0.0125,
+    "p": 0.692586
+  },
+  "noninferior": false,
+  "per_case_diff_sd": 0.3312,
+  "rate_a": 0.7175,
+  "rate_b": 0.73,
+  "run_health": {
+    "A": {
+      "errors": 0,
+      "served_by": {
+        "mock": 400
+      }
+    },
+    "B": {
+      "errors": 0,
+      "served_by": {
+        "mock": 400
+      }
+    }
+  },
+  "samples_per_case": {
+    "A": [
+      5
+    ],
+    "B": [
+      5
+    ]
+  },
+  "signflip_method": "exact",
+  "signflip_p": 0.787362,
+  "variant_a": "prompt_a",
+  "variant_b": "cheap_model",
+  "verdict": "NO_DETECTABLE_DIFFERENCE"
+}

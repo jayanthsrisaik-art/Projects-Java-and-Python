@@ -1,0 +1,400 @@
+{"case_id": "math-00", "error": null, "output": "Working through it step by step, the total comes to 220.", "passed": false, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-00", "error": null, "output": "220", "passed": false, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-00", "error": null, "output": "180", "passed": false, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-00", "error": null, "output": "200", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-00", "error": null, "output": "180", "passed": false, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-01", "error": null, "output": "2682", "passed": false, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-01", "error": null, "output": "2682", "passed": false, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-01", "error": null, "output": "Working through it step by step, the total comes to 2,980.", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-01", "error": null, "output": "2980", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-01", "error": null, "output": "Working through it step by step, the total comes to 2,980.", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-02", "error": null, "output": "Working through it step by step, the total comes to 685.", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-02", "error": null, "output": "Working through it step by step, the total comes to 685.", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-02", "error": null, "output": "753", "passed": false, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-02", "error": null, "output": "617", "passed": false, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-02", "error": null, "output": "617", "passed": false, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-03", "error": null, "output": "925", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-03", "error": null, "output": "Working through it step by step, the total comes to 925.", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-03", "error": null, "output": "Working through it step by step, the total comes to 925.", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-03", "error": null, "output": "925", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-03", "error": null, "output": "925", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-04", "error": null, "output": "426", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-04", "error": null, "output": "426", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-04", "error": null, "output": "Working through it step by step, the total comes to 469.", "passed": false, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-04", "error": null, "output": "426", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-04", "error": null, "output": "426", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-05", "error": null, "output": "Working through it step by step, the total comes to 2,887.", "passed": false, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-05", "error": null, "output": "2887", "passed": false, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-05", "error": null, "output": "2625", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-05", "error": null, "output": "2625", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-05", "error": null, "output": "Working through it step by step, the total comes to 2,625.", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-06", "error": null, "output": "3297", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-06", "error": null, "output": "3297", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-06", "error": null, "output": "3627", "passed": false, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-06", "error": null, "output": "Working through it step by step, the total comes to 3,297.", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-06", "error": null, "output": "3297", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-07", "error": null, "output": "Working through it step by step, the total comes to 3,142.", "passed": false, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-07", "error": null, "output": "Working through it step by step, the total comes to 2,570.", "passed": false, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-07", "error": null, "output": "Working through it step by step, the total comes to 2,856.", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-07", "error": null, "output": "3142", "passed": false, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-07", "error": null, "output": "2856", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-08", "error": null, "output": "1386", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-08", "error": null, "output": "1386", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-08", "error": null, "output": "1386", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-08", "error": null, "output": "Working through it step by step, the total comes to 1,386.", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-08", "error": null, "output": "1386", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-09", "error": null, "output": "462", "passed": false, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-09", "error": null, "output": "Working through it step by step, the total comes to 420.", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-09", "error": null, "output": "420", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-09", "error": null, "output": "Working through it step by step, the total comes to 420.", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-09", "error": null, "output": "420", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-10", "error": null, "output": "1404", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-10", "error": null, "output": "1404", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-10", "error": null, "output": "1404", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-10", "error": null, "output": "1404", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-10", "error": null, "output": "1404", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-11", "error": null, "output": "Working through it step by step, the total comes to 600.", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-11", "error": null, "output": "Working through it step by step, the total comes to 540.", "passed": false, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-11", "error": null, "output": "600", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-11", "error": null, "output": "600", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-11", "error": null, "output": "600", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-12", "error": null, "output": "Working through it step by step, the total comes to 893.", "passed": false, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-12", "error": null, "output": "992", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-12", "error": null, "output": "992", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-12", "error": null, "output": "992", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-12", "error": null, "output": "992", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-13", "error": null, "output": "Working through it step by step, the total comes to 993.", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-13", "error": null, "output": "993", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-13", "error": null, "output": "993", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-13", "error": null, "output": "Working through it step by step, the total comes to 993.", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-13", "error": null, "output": "Working through it step by step, the total comes to 993.", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-14", "error": null, "output": "2226", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-14", "error": null, "output": "2226", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-14", "error": null, "output": "2226", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-14", "error": null, "output": "Working through it step by step, the total comes to 2,226.", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-14", "error": null, "output": "2226", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-15", "error": null, "output": "3145", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-15", "error": null, "output": "3145", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-15", "error": null, "output": "3145", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-15", "error": null, "output": "3459", "passed": false, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "math-15", "error": null, "output": "3145", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-00", "error": null, "output": "Sure, here is the extraction:\n```json\n{\"invoice_number\": \"INV-7444\", \"vendor\": \"Nordwind GmbH\", \"total\": 5609.15, \"currency\": \"USD\"}\n```", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-00", "error": null, "output": "Sure, here is the extraction:\n```json\n{\"invoice_number\": \"INV-7444\", \"vendor\": \"Nordwind GmbH\", \"total\": 5609.15, \"currency\": \"USD\"}\n```", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-00", "error": null, "output": "{\"invoice_number\": \"INV-7444\", \"vendor\": \"Nordwind GmbH\", \"total\": 5609.15, \"currency\": \"USD\"}", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-00", "error": null, "output": "{\"invoice_number\": \"INV-7444\", \"vendor\": \"Nordwind GmbH\", \"total\": 5609.15, \"currency\": \"USD\"}", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-00", "error": null, "output": "{\"invoice_number\": \"INV-7444\", \"vendor\": \"Nordwind GmbH\", \"total\": 5609.15, \"currency\": \"USD\"}", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-01", "error": null, "output": "Sure, here is the extraction:\n```json\n{\"invoice_number\": \"INV-6023\", \"vendor\": \"Kestrel Supplies\", \"total\": 7889.49, \"currency\": \"USD\"}\n```", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-01", "error": null, "output": "{\"invoice_number\": \"INV-6023\", \"vendor\": \"Kestrel Supplies\", \"total\": 7889.49, \"currency\": \"USD\"}", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-01", "error": null, "output": "{\"invoice_number\": \"INV-6023\", \"vendor\": \"Kestrel Supplies\", \"total\": 7889.49, \"currency\": \"USD\"}", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-01", "error": null, "output": "Sure, here is the extraction:\n```json\n{\"invoice_number\": \"INV-6023\", \"vendor\": \"Kestrel Supplies\", \"total\": 7889.49, \"currency\": \"USD\"}\n```", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-01", "error": null, "output": "Sure, here is the extraction:\n```json\n{\"invoice_number\": \"INV-6023\", \"vendor\": \"Kestrel Supplies\", \"total\": 7889.49, \"currency\": \"USD\"}\n```", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-02", "error": null, "output": "{\"invoice_number\": \"INV-1729\", \"vendor\": \"Nordwind GmbH\", \"total\": 1924.9, \"currency\": \"USD\"}", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-02", "error": null, "output": "{\"invoice_number\": \"INV-1729\", \"vendor\": \"Nordwind GmbH\", \"total\": 1924.9, \"currency\": \"USD\"}", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-02", "error": null, "output": "Sure, here is the extraction:\n```json\n{\"invoice_number\": \"INV-1729\", \"vendor\": \"Nordwind GmbH\", \"total\": 1924.9, \"currency\": \"USD\"}\n```", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-02", "error": null, "output": "{\"invoice_number\": \"INV-1729\", \"vendor\": \"Nordwind GmbH\", \"total\": 1924.9, \"currency\": \"USD\"}", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-02", "error": null, "output": "{\"invoice_number\": \"INV-1729\", \"vendor\": \"Nordwind GmbH\", \"total\": 1924.9, \"currency\": \"USD\"}", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-03", "error": null, "output": "{\"invoice_number\": \"INV-6166\", \"vendor\": \"Acme Ltd\", \"total\": 3467.53, \"currency\": \"USD\"}", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-03", "error": null, "output": "{\"invoice_number\": \"INV-6166\", \"vendor\": \"Acme Ltd\", \"total\": 3467.53, \"currency\": \"USD Holdings\"}", "passed": false, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-03", "error": null, "output": "{\"invoice_number\": \"INV-6166\", \"vendor\": \"Acme Ltd\", \"total\": 3467.53, \"currency\": \"USD\"}", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-03", "error": null, "output": "{\"invoice_number\": \"INV-6166\", \"vendor\": \"Acme Ltd\", \"total\": 3467.53, \"currency\": \"USD Holdings\"}", "passed": false, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-03", "error": null, "output": "{\"invoice_number\": \"INV-6166\", \"vendor\": \"Acme Ltd\", \"total\": 3467.53, \"currency\": \"USD\"}", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-04", "error": null, "output": "{\"invoice_number\": \"INV-2655\", \"vendor\": \"Kestrel Supplies\", \"total\": 3755.53, \"currency\": \"USD\"}", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-04", "error": null, "output": "Sure, here is the extraction:\n```json\n{\"invoice_number\": \"INV-2655 Holdings\", \"vendor\": \"Kestrel Supplies\", \"total\": 3755.53, \"currency\": \"USD\"}\n```", "passed": false, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-04", "error": null, "output": "{\"invoice_number\": \"INV-2655\", \"vendor\": \"Kestrel Supplies\", \"total\": 3755.53, \"currency\": \"USD\"}", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-04", "error": null, "output": "Sure, here is the extraction:\n```json\n{\"invoice_number\": \"INV-2655\", \"vendor\": \"Kestrel Supplies\", \"total\": 3755.53, \"currency\": \"USD\"}\n```", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-04", "error": null, "output": "Sure, here is the extraction:\n```json\n{\"invoice_number\": \"INV-2655\", \"vendor\": \"Kestrel Supplies\", \"total\": 3755.53, \"currency\": \"USD Holdings\"}\n```", "passed": false, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-05", "error": null, "output": "Sure, here is the extraction:\n```json\n{\"invoice_number\": \"INV-8361\", \"vendor\": \"Kestrel Supplies\", \"total\": 7560.69, \"currency\": \"EUR\"}\n```", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-05", "error": null, "output": "{\"invoice_number\": \"INV-8361\", \"vendor\": \"Kestrel Supplies\", \"total\": 7560.69, \"currency\": \"EUR Holdings\"}", "passed": false, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-05", "error": null, "output": "Sure, here is the extraction:\n```json\n{\"invoice_number\": \"INV-8361\", \"vendor\": \"Kestrel Supplies\", \"total\": 7560.69, \"currency\": \"EUR\"}\n```", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-05", "error": null, "output": "{\"invoice_number\": \"INV-8361\", \"vendor\": \"Kestrel Supplies\", \"total\": 7560.69, \"currency\": \"EUR\"}", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-05", "error": null, "output": "{\"invoice_number\": \"INV-8361 Holdings\", \"vendor\": \"Kestrel Supplies\", \"total\": 7560.69, \"currency\": \"EUR\"}", "passed": false, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-06", "error": null, "output": "Sure, here is the extraction:\n```json\n{\"invoice_number\": \"INV-6218\", \"vendor\": \"Nordwind GmbH\", \"total\": 321.76, \"currency\": \"EUR Holdings\"}\n```", "passed": false, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-06", "error": null, "output": "{\"invoice_number\": \"INV-6218\", \"vendor\": \"Nordwind GmbH\", \"total\": 321.76, \"currency\": \"EUR\"}", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-06", "error": null, "output": "{\"invoice_number\": \"INV-6218\", \"vendor\": \"Nordwind GmbH\", \"total\": 321.76, \"currency\": \"EUR\"}", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-06", "error": null, "output": "Sure, here is the extraction:\n```json\n{\"invoice_number\": \"INV-6218\", \"vendor\": \"Nordwind GmbH\", \"total\": 321.76, \"currency\": \"EUR\"}\n```", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-06", "error": null, "output": "{\"invoice_number\": \"INV-6218\", \"vendor\": \"Nordwind GmbH\", \"total\": 322.76, \"currency\": \"EUR\"}", "passed": false, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-07", "error": null, "output": "{\"invoice_number\": \"INV-6428\", \"vendor\": \"Acme Ltd\", \"total\": 6784.89, \"currency\": \"EUR\"}", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-07", "error": null, "output": "Sure, here is the extraction:\n```json\n{\"invoice_number\": \"INV-6428\", \"vendor\": \"Acme Ltd\", \"total\": 6784.89, \"currency\": \"EUR\"}\n```", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-07", "error": null, "output": "{\"invoice_number\": \"INV-6428\", \"vendor\": \"Acme Ltd\", \"total\": 6784.89, \"currency\": \"EUR\"}", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-07", "error": null, "output": "Sure, here is the extraction:\n```json\n{\"invoice_number\": \"INV-6428\", \"vendor\": \"Acme Ltd\", \"total\": 6784.89, \"currency\": \"EUR\"}\n```", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-07", "error": null, "output": "{\"invoice_number\": \"INV-6428\", \"vendor\": \"Acme Ltd\", \"total\": 6784.89, \"currency\": \"EUR\"}", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-08", "error": null, "output": "{\"invoice_number\": \"INV-3733\", \"vendor\": \"Kestrel Supplies\", \"total\": 3788.39, \"currency\": \"GBP\"}", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-08", "error": null, "output": "{\"invoice_number\": \"INV-3733\", \"vendor\": \"Kestrel Supplies\", \"total\": 3789.39, \"currency\": \"GBP\"}", "passed": false, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-08", "error": null, "output": "Sure, here is the extraction:\n```json\n{\"invoice_number\": \"INV-3733\", \"vendor\": \"Kestrel Supplies Holdings\", \"total\": 3788.39, \"currency\": \"GBP\"}\n```", "passed": false, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-08", "error": null, "output": "{\"invoice_number\": \"INV-3733\", \"vendor\": \"Kestrel Supplies Holdings\", \"total\": 3788.39, \"currency\": \"GBP\"}", "passed": false, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-08", "error": null, "output": "{\"invoice_number\": \"INV-3733\", \"vendor\": \"Kestrel Supplies\", \"total\": 3788.39, \"currency\": \"GBP\"}", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-09", "error": null, "output": "{\"invoice_number\": \"INV-2469\", \"vendor\": \"Acme Ltd\", \"total\": 4089.64, \"currency\": \"GBP\"}", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-09", "error": null, "output": "{\"invoice_number\": \"INV-2469\", \"vendor\": \"Acme Ltd\", \"total\": 4089.64, \"currency\": \"GBP\"}", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-09", "error": null, "output": "{\"invoice_number\": \"INV-2469\", \"vendor\": \"Acme Ltd\", \"total\": 4089.64, \"currency\": \"GBP\"}", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-09", "error": null, "output": "{\"invoice_number\": \"INV-2469\", \"vendor\": \"Acme Ltd\", \"total\": 4089.64, \"currency\": \"GBP\"}", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-09", "error": null, "output": "{\"invoice_number\": \"INV-2469\", \"vendor\": \"Acme Ltd\", \"total\": 4089.64, \"currency\": \"GBP\"}", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-10", "error": null, "output": "Sure, here is the extraction:\n```json\n{\"invoice_number\": \"INV-2213\", \"vendor\": \"Orbit Foods\", \"total\": 8865.73, \"currency\": \"EUR Holdings\"}\n```", "passed": false, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-10", "error": null, "output": "{\"invoice_number\": \"INV-2213\", \"vendor\": \"Orbit Foods Holdings\", \"total\": 8865.73, \"currency\": \"EUR\"}", "passed": false, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-10", "error": null, "output": "{\"invoice_number\": \"INV-2213\", \"vendor\": \"Orbit Foods Holdings\", \"total\": 8865.73, \"currency\": \"EUR\"}", "passed": false, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-10", "error": null, "output": "{\"invoice_number\": \"INV-2213 Holdings\", \"vendor\": \"Orbit Foods\", \"total\": 8865.73, \"currency\": \"EUR\"}", "passed": false, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-10", "error": null, "output": "{\"invoice_number\": \"INV-2213\", \"vendor\": \"Orbit Foods Holdings\", \"total\": 8865.73, \"currency\": \"EUR\"}", "passed": false, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-11", "error": null, "output": "Sure, here is the extraction:\n```json\n{\"invoice_number\": \"INV-2394\", \"vendor\": \"Orbit Foods\", \"total\": 7034.03, \"currency\": \"EUR\"}\n```", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-11", "error": null, "output": "Sure, here is the extraction:\n```json\n{\"invoice_number\": \"INV-2394\", \"vendor\": \"Orbit Foods\", \"total\": 7034.03, \"currency\": \"EUR\"}\n```", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-11", "error": null, "output": "{\"invoice_number\": \"INV-2394\", \"vendor\": \"Orbit Foods\", \"total\": 7034.03, \"currency\": \"EUR\"}", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-11", "error": null, "output": "Sure, here is the extraction:\n```json\n{\"invoice_number\": \"INV-2394\", \"vendor\": \"Orbit Foods\", \"total\": 7034.03, \"currency\": \"EUR\"}\n```", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-11", "error": null, "output": "{\"invoice_number\": \"INV-2394\", \"vendor\": \"Orbit Foods\", \"total\": 7034.03, \"currency\": \"EUR\"}", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-12", "error": null, "output": "Sure, here is the extraction:\n```json\n{\"invoice_number\": \"INV-2611\", \"vendor\": \"Orbit Foods\", \"total\": 4825.43, \"currency\": \"GBP Holdings\"}\n```", "passed": false, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-12", "error": null, "output": "Sure, here is the extraction:\n```json\n{\"invoice_number\": \"INV-2611\", \"vendor\": \"Orbit Foods\", \"total\": 4825.43, \"currency\": \"GBP\"}\n```", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-12", "error": null, "output": "{\"invoice_number\": \"INV-2611\", \"vendor\": \"Orbit Foods\", \"total\": 4825.43, \"currency\": \"GBP\"}", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-12", "error": null, "output": "{\"invoice_number\": \"INV-2611\", \"vendor\": \"Orbit Foods\", \"total\": 4825.43, \"currency\": \"GBP\"}", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-12", "error": null, "output": "{\"invoice_number\": \"INV-2611\", \"vendor\": \"Orbit Foods\", \"total\": 4825.43, \"currency\": \"GBP\"}", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-13", "error": null, "output": "Sure, here is the extraction:\n```json\n{\"invoice_number\": \"INV-3578\", \"vendor\": \"Blue Heron Co\", \"total\": 7800.24, \"currency\": \"GBP\"}\n```", "passed": false, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-13", "error": null, "output": "{\"invoice_number\": \"INV-3578\", \"vendor\": \"Blue Heron Co\", \"total\": 7800.24, \"currency\": \"GBP\"}", "passed": false, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-13", "error": null, "output": "{\"invoice_number\": \"INV-3578\", \"vendor\": \"Blue Heron Co Holdings\", \"total\": 7799.24, \"currency\": \"GBP\"}", "passed": false, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-13", "error": null, "output": "Sure, here is the extraction:\n```json\n{\"invoice_number\": \"INV-3578 Holdings\", \"vendor\": \"Blue Heron Co\", \"total\": 7799.24, \"currency\": \"GBP\"}\n```", "passed": false, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-13", "error": null, "output": "{\"invoice_number\": \"INV-3578 Holdings\", \"vendor\": \"Blue Heron Co\", \"total\": 7799.24, \"currency\": \"GBP\"}", "passed": false, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-14", "error": null, "output": "{\"invoice_number\": \"INV-1846 Holdings\", \"vendor\": \"Kestrel Supplies\", \"total\": 8233.48, \"currency\": \"EUR\"}", "passed": false, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-14", "error": null, "output": "{\"invoice_number\": \"INV-1846\", \"vendor\": \"Kestrel Supplies Holdings\", \"total\": 8233.48, \"currency\": \"EUR\"}", "passed": false, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-14", "error": null, "output": "{\"invoice_number\": \"INV-1846\", \"vendor\": \"Kestrel Supplies\", \"total\": 8233.48, \"currency\": \"EUR\"}", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-14", "error": null, "output": "{\"invoice_number\": \"INV-1846\", \"vendor\": \"Kestrel Supplies\", \"total\": 8234.48, \"currency\": \"EUR\"}", "passed": false, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-14", "error": null, "output": "{\"invoice_number\": \"INV-1846 Holdings\", \"vendor\": \"Kestrel Supplies\", \"total\": 8233.48, \"currency\": \"EUR\"}", "passed": false, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-15", "error": null, "output": "{\"invoice_number\": \"INV-3182\", \"vendor\": \"Kestrel Supplies\", \"total\": 1243.61, \"currency\": \"EUR\"}", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-15", "error": null, "output": "{\"invoice_number\": \"INV-3182\", \"vendor\": \"Kestrel Supplies\", \"total\": 1243.61, \"currency\": \"EUR\"}", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-15", "error": null, "output": "Sure, here is the extraction:\n```json\n{\"invoice_number\": \"INV-3182\", \"vendor\": \"Kestrel Supplies\", \"total\": 1243.61, \"currency\": \"EUR\"}\n```", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-15", "error": null, "output": "{\"invoice_number\": \"INV-3182\", \"vendor\": \"Kestrel Supplies\", \"total\": 1243.61, \"currency\": \"EUR\"}", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "extract-15", "error": null, "output": "Sure, here is the extraction:\n```json\n{\"invoice_number\": \"INV-3182\", \"vendor\": \"Kestrel Supplies\", \"total\": 1243.61, \"currency\": \"EUR\"}\n```", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-00", "error": null, "output": "Category: BILLING", "passed": false, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-00", "error": null, "output": "account", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-00", "error": null, "output": "Category: ACCOUNT", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-00", "error": null, "output": "account", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-00", "error": null, "output": "account", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-01", "error": null, "output": "billing", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-01", "error": null, "output": "billing", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-01", "error": null, "output": "billing", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-01", "error": null, "output": "billing", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-01", "error": null, "output": "Category: BILLING", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-02", "error": null, "output": "Category: BILLING", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-02", "error": null, "output": "billing", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-02", "error": null, "output": "billing", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-02", "error": null, "output": "Category: BILLING", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-02", "error": null, "output": "billing", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-03", "error": null, "output": "account", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-03", "error": null, "output": "account", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-03", "error": null, "output": "account", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-03", "error": null, "output": "bug", "passed": false, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-03", "error": null, "output": "account", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-04", "error": null, "output": "Category: BILLING", "passed": false, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-04", "error": null, "output": "account", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-04", "error": null, "output": "account", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-04", "error": null, "output": "account", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-04", "error": null, "output": "billing", "passed": false, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-05", "error": null, "output": "account", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-05", "error": null, "output": "account", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-05", "error": null, "output": "account", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-05", "error": null, "output": "account", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-05", "error": null, "output": "account", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-06", "error": null, "output": "Category: BUG", "passed": false, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-06", "error": null, "output": "Category: BILLING", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-06", "error": null, "output": "billing", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-06", "error": null, "output": "bug", "passed": false, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-06", "error": null, "output": "billing", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-07", "error": null, "output": "bug", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-07", "error": null, "output": "bug", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-07", "error": null, "output": "bug", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-07", "error": null, "output": "account", "passed": false, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-07", "error": null, "output": "bug", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-08", "error": null, "output": "Category: ACCOUNT", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-08", "error": null, "output": "Category: ACCOUNT", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-08", "error": null, "output": "bug", "passed": false, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-08", "error": null, "output": "account", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-08", "error": null, "output": "account", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-09", "error": null, "output": "bug", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-09", "error": null, "output": "bug", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-09", "error": null, "output": "bug", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-09", "error": null, "output": "Category: BUG", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-09", "error": null, "output": "bug", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-10", "error": null, "output": "account", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-10", "error": null, "output": "account", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-10", "error": null, "output": "Category: ACCOUNT", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-10", "error": null, "output": "bug", "passed": false, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-10", "error": null, "output": "account", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-11", "error": null, "output": "account", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-11", "error": null, "output": "Category: BILLING", "passed": false, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-11", "error": null, "output": "billing", "passed": false, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-11", "error": null, "output": "account", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-11", "error": null, "output": "account", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-12", "error": null, "output": "bug", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-12", "error": null, "output": "Category: BUG", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-12", "error": null, "output": "Category: BUG", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-12", "error": null, "output": "bug", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-12", "error": null, "output": "bug", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-13", "error": null, "output": "billing", "passed": false, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-13", "error": null, "output": "bug", "passed": false, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-13", "error": null, "output": "Category: BILLING", "passed": false, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-13", "error": null, "output": "Category: BUG", "passed": false, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-13", "error": null, "output": "account", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-14", "error": null, "output": "billing", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-14", "error": null, "output": "billing", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-14", "error": null, "output": "billing", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-14", "error": null, "output": "billing", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-14", "error": null, "output": "Category: BILLING", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-15", "error": null, "output": "bug", "passed": false, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-15", "error": null, "output": "Category: ACCOUNT", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-15", "error": null, "output": "account", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-15", "error": null, "output": "account", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "route-15", "error": null, "output": "account", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-00", "error": null, "output": "The answer is 2026-05-13.", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-00", "error": null, "output": "2026-05-13", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-00", "error": null, "output": "2026-05-13", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-00", "error": null, "output": "2026-05-13", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-00", "error": null, "output": "2026-05-14", "passed": false, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-01", "error": null, "output": "2025-09-25", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-01", "error": null, "output": "The answer is 2025-09-26.", "passed": false, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-01", "error": null, "output": "2025-09-25", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-01", "error": null, "output": "The answer is 2025-09-26.", "passed": false, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-01", "error": null, "output": "2025-09-25", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-02", "error": null, "output": "The answer is 2026-11-08.", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-02", "error": null, "output": "2026-11-08", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-02", "error": null, "output": "2026-11-08", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-02", "error": null, "output": "2026-11-08", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-02", "error": null, "output": "2026-11-08", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-03", "error": null, "output": "2025-07-09", "passed": false, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-03", "error": null, "output": "2025-07-09", "passed": false, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-03", "error": null, "output": "2025-09-07", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-03", "error": null, "output": "2025-07-09", "passed": false, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-03", "error": null, "output": "2025-09-07", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-04", "error": null, "output": "2026-03-28", "passed": false, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-04", "error": null, "output": "The answer is 2026-03-28.", "passed": false, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-04", "error": null, "output": "2026-03-28", "passed": false, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-04", "error": null, "output": "2026-03-27", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-04", "error": null, "output": "The answer is 2026-03-27.", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-05", "error": null, "output": "The answer is 2026-12-04.", "passed": false, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-05", "error": null, "output": "2026-04-12", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-05", "error": null, "output": "2026-04-12", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-05", "error": null, "output": "2026-04-12", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-05", "error": null, "output": "The answer is 2026-04-12.", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-06", "error": null, "output": "2026-09-17", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-06", "error": null, "output": "The answer is 2026-09-17.", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-06", "error": null, "output": "2026-09-17", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-06", "error": null, "output": "2026-09-17", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-06", "error": null, "output": "The answer is 2026-09-18.", "passed": false, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-07", "error": null, "output": "2025-03-08", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-07", "error": null, "output": "2025-03-08", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-07", "error": null, "output": "2025-03-08", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-07", "error": null, "output": "2025-08-03", "passed": false, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-07", "error": null, "output": "The answer is 2025-08-03.", "passed": false, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-08", "error": null, "output": "2025-10-11", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-08", "error": null, "output": "2025-10-11", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-08", "error": null, "output": "The answer is 2025-11-10.", "passed": false, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-08", "error": null, "output": "2025-10-11", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-08", "error": null, "output": "2025-10-11", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-09", "error": null, "output": "2025-05-08", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-09", "error": null, "output": "2025-05-08", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-09", "error": null, "output": "2025-05-08", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-09", "error": null, "output": "2025-05-08", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-09", "error": null, "output": "2025-08-05", "passed": false, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-10", "error": null, "output": "2026-01-21", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-10", "error": null, "output": "The answer is 2026-01-22.", "passed": false, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-10", "error": null, "output": "2026-01-21", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-10", "error": null, "output": "2026-01-21", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-10", "error": null, "output": "2026-01-22", "passed": false, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-11", "error": null, "output": "The answer is 2026-06-26.", "passed": false, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-11", "error": null, "output": "2026-06-26", "passed": false, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-11", "error": null, "output": "2026-06-25", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-11", "error": null, "output": "2026-06-26", "passed": false, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-11", "error": null, "output": "2026-06-25", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-12", "error": null, "output": "2027-06-04", "passed": false, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-12", "error": null, "output": "The answer is 2027-04-06.", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-12", "error": null, "output": "The answer is 2027-04-06.", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-12", "error": null, "output": "2027-04-06", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-12", "error": null, "output": "2027-06-04", "passed": false, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-13", "error": null, "output": "2026-06-20", "passed": false, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-13", "error": null, "output": "2026-06-19", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-13", "error": null, "output": "2026-06-19", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-13", "error": null, "output": "2026-06-19", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-13", "error": null, "output": "2026-06-20", "passed": false, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-14", "error": null, "output": "The answer is 2026-12-25.", "passed": false, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-14", "error": null, "output": "2026-12-24", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-14", "error": null, "output": "The answer is 2026-12-24.", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-14", "error": null, "output": "2026-12-24", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-14", "error": null, "output": "2026-12-25", "passed": false, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-15", "error": null, "output": "2026-12-17", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-15", "error": null, "output": "2026-12-18", "passed": false, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-15", "error": null, "output": "2026-12-17", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-15", "error": null, "output": "2026-12-17", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "date-15", "error": null, "output": "The answer is 2026-12-18.", "passed": false, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-00", "error": null, "output": "slate, ochre", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-00", "error": null, "output": "slate", "passed": false, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-00", "error": null, "output": "slate, ochre", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-00", "error": null, "output": "slate, ochre", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-00", "error": null, "output": "slate", "passed": false, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-01", "error": null, "output": "Here are the items mentioned: coral, amber, ochre, olive.", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-01", "error": null, "output": "Here are the items mentioned: coral, amber, ochre, olive.", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-01", "error": null, "output": "coral, amber, ochre, olive", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-01", "error": null, "output": "coral, amber, ochre, olive", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-01", "error": null, "output": "Here are the items mentioned: coral, amber, ochre, olive.", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-02", "error": null, "output": "Here are the items mentioned: violet, slate.", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-02", "error": null, "output": "Here are the items mentioned: violet.", "passed": false, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-02", "error": null, "output": "violet, slate", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-02", "error": null, "output": "violet, slate", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-02", "error": null, "output": "violet, slate", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-03", "error": null, "output": "Here are the items mentioned: olive, crimson, teal.", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-03", "error": null, "output": "olive, crimson, teal", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-03", "error": null, "output": "olive, crimson, teal", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-03", "error": null, "output": "olive, crimson, teal", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-03", "error": null, "output": "olive, crimson, teal", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-04", "error": null, "output": "coral, crimson, olive", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-04", "error": null, "output": "coral, crimson, olive", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-04", "error": null, "output": "coral, crimson, olive", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-04", "error": null, "output": "coral, crimson, olive", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-04", "error": null, "output": "Here are the items mentioned: coral, crimson.", "passed": false, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-05", "error": null, "output": "amber, crimson, ochre, olive", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-05", "error": null, "output": "amber, crimson, ochre, olive", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-05", "error": null, "output": "amber, crimson, ochre, olive", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-05", "error": null, "output": "amber, crimson, ochre, olive", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-05", "error": null, "output": "amber, crimson, ochre, olive", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-06", "error": null, "output": "ochre, olive, amber", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-06", "error": null, "output": "ochre, olive, amber", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-06", "error": null, "output": "Here are the items mentioned: ochre, olive, amber.", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-06", "error": null, "output": "ochre, olive, amber", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-06", "error": null, "output": "ochre, olive, amber", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-07", "error": null, "output": "violet, crimson", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-07", "error": null, "output": "Here are the items mentioned: violet, crimson.", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-07", "error": null, "output": "violet, crimson", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-07", "error": null, "output": "violet, crimson", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-07", "error": null, "output": "violet", "passed": false, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-08", "error": null, "output": "Here are the items mentioned: coral, ochre, teal.", "passed": false, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-08", "error": null, "output": "coral, ochre, teal, crimson", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-08", "error": null, "output": "Here are the items mentioned: coral, ochre, teal, crimson.", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-08", "error": null, "output": "Here are the items mentioned: coral, ochre, teal, crimson.", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-08", "error": null, "output": "coral, ochre, teal, crimson", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-09", "error": null, "output": "Here are the items mentioned: coral.", "passed": false, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-09", "error": null, "output": "coral, amber", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-09", "error": null, "output": "coral, amber", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-09", "error": null, "output": "coral, amber", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-09", "error": null, "output": "coral, amber", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-10", "error": null, "output": "amber", "passed": false, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-10", "error": null, "output": "amber, ochre", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-10", "error": null, "output": "amber, ochre", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-10", "error": null, "output": "amber, ochre", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-10", "error": null, "output": "amber, ochre", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-11", "error": null, "output": "teal, coral, olive", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-11", "error": null, "output": "teal, coral, olive", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-11", "error": null, "output": "Here are the items mentioned: teal, coral.", "passed": false, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-11", "error": null, "output": "teal, coral, olive", "passed": true, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-11", "error": null, "output": "teal, coral, olive", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-12", "error": null, "output": "violet, ochre", "passed": false, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-12", "error": null, "output": "Here are the items mentioned: violet, ochre.", "passed": false, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-12", "error": null, "output": "violet, ochre", "passed": false, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-12", "error": null, "output": "violet, ochre", "passed": false, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-12", "error": null, "output": "Here are the items mentioned: violet, ochre.", "passed": false, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-13", "error": null, "output": "coral, ochre", "passed": false, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-13", "error": null, "output": "coral, ochre", "passed": false, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-13", "error": null, "output": "Here are the items mentioned: coral, ochre.", "passed": false, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-13", "error": null, "output": "coral, ochre", "passed": false, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-13", "error": null, "output": "Here are the items mentioned: coral, ochre.", "passed": false, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-14", "error": null, "output": "teal, coral, violet", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-14", "error": null, "output": "Here are the items mentioned: teal, coral, violet.", "passed": true, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-14", "error": null, "output": "Here are the items mentioned: teal, coral, violet.", "passed": true, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-14", "error": null, "output": "teal, coral", "passed": false, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-14", "error": null, "output": "teal, coral, violet", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-15", "error": null, "output": "teal, slate, crimson", "passed": true, "sample": 0, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-15", "error": null, "output": "teal, slate", "passed": false, "sample": 1, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-15", "error": null, "output": "teal, slate", "passed": false, "sample": 2, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-15", "error": null, "output": "teal, slate", "passed": false, "sample": 3, "served_by": "mock", "variant": "prompt_a"}
+{"case_id": "list-15", "error": null, "output": "teal, slate, crimson", "passed": true, "sample": 4, "served_by": "mock", "variant": "prompt_a"}

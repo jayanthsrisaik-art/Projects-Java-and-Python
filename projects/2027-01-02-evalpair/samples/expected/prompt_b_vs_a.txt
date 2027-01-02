@@ -1,0 +1,22 @@
+evalpair: prompt_b (B) vs prompt_a (A)
+cases: 80   samples per case: A=5 B=5
+pass rate (mean over cases): A 71.8%   B 75.0%
+difference B-A: +3.2 pp   95% CI [-4.0 pp, +10.8 pp] (case bootstrap)
+paired sign-flip p = 0.4336 (exact), discordant cases: 55
+VERDICT: NO_DETECTABLE_DIFFERENCE
+(naive pooled-sample z-test, for contrast: p = 0.2984, CI [-2.9 pp, +9.4 pp])
+cases needed to detect 5 pp at 80% power: ~364
+
+by tag (p: paired sign-flip; Holm: adjusted for the number of tags):
+  tag                   n     A       B      diff    CI                      p      Holm
+  classification       16   80.0%   73.8%    -6.2 pp  [-18.8 pp, +5.0 pp]    0.4414  0.8828
+  dates                16   65.0%   43.8%   -21.2 pp  [-36.2 pp, -6.2 pp]    0.0312  0.1250
+  extraction           16   67.5%   91.2%   +23.8 pp  [+10.0 pp, +38.8 pp]   0.0098  0.0488  *
+  lists                16   71.2%   86.2%   +15.0 pp  [+1.2 pp, +31.2 pp]    0.0898  0.2695
+  math                 16   75.0%   80.0%    +5.0 pp  [-11.2 pp, +21.2 pp]   0.6807  0.8828
+
+regressions (A reliable pass -> B reliable fail): 2  date-00, date-09
+fixes (A reliable fail -> B reliable pass): 6  extract-10, extract-13, extract-14, list-12, list-13, math-00
+shifted down >= 40 pp: 5  list-15, math-06, math-14, route-00, route-05
+shifted up >= 40 pp: 6  date-13, extract-03, extract-04, extract-06, math-02, math-07
+flaky cases (mixed outcomes across samples): A 53, B 45
